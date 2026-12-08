@@ -1,0 +1,19 @@
+{
+  "chain": "bianchi",
+  "name": "Бианчи",
+  "data_date": "2026-12-07",
+  "eiks": [
+    "205946095"
+  ],
+  "stores": 4,
+  "cities": {
+    "68134": 4
+  },
+  "groups": {
+    "mlyano-kafe": {
+      "68134": {"stores":4,"min_unit_price":19.2,"offers":[{"name":"БИАНЧИ НЕРО КРЕМА АРОМА 250 ГР ВАКУУМ","code":"0158211","qty":0.25,"qty_label":"250 г","price":4.8,"regular_price":4.8,"promo":false,"unit_price":19.2,"price_min":4.8,"price_max":4.8,"stores":4},{"name":"БИАНЧИ НЕРО ГРАНД АРОМА 250 ГР ВАКУУМ","code":"015811","qty":0.25,"qty_label":"250 г","price":6.2,"regular_price":6.2,"promo":false,"unit_price":24.8,"price_min":6.2,"price_max":6.2,"stores":4}],"unit_prices":[19.2,24.8]},
+      "BG": {"stores":4,"min_unit_price":19.2,"offers":[{"name":"БИАНЧИ НЕРО КРЕМА АРОМА 250 ГР ВАКУУМ","code":"0158211","qty":0.25,"qty_label":"250 г","price":4.8,"regular_price":4.8,"promo":false,"unit_price":19.2,"price_min":4.8,"price_max":4.8,"stores":4},{"name":"БИАНЧИ НЕРО ГРАНД АРОМА 250 ГР ВАКУУМ","code":"015811","qty":0.25,"qty_label":"250 г","price":6.2,"regular_price":6.2,"promo":false,"unit_price":24.8,"price_min":6.2,"price_max":6.2,"stores":4}],"unit_prices":[19.2,24.8]}
+    }
+  },
+  "review": []
+}

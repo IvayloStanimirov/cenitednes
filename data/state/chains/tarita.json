@@ -1,0 +1,167 @@
+{
+  "chain": "tarita",
+  "name": "Тарита",
+  "data_date": "2026-12-07",
+  "eiks": [
+    "822132610"
+  ],
+  "stores": 3,
+  "cities": {
+    "55155": 3
+  },
+  "groups": {
+    "banani": {
+      "55155": {"stores":3,"min_unit_price":1.8,"offers":[{"name":"Банани кг.","code":"30","qty":1.0,"qty_label":"1 кг","price":1.8,"regular_price":1.8,"promo":false,"unit_price":1.8,"price_min":1.8,"price_max":1.8,"stores":3}],"unit_prices":[1.8]},
+      "BG": {"stores":3,"min_unit_price":1.8,"offers":[{"name":"Банани кг.","code":"30","qty":1.0,"qty_label":"1 кг","price":1.8,"regular_price":1.8,"promo":false,"unit_price":1.8,"price_min":1.8,"price_max":1.8,"stores":3}],"unit_prices":[1.8]}
+    },
+    "bob": {
+      "55155": {"stores":3,"min_unit_price":2.43,"offers":[{"name":"ФИОРЕ Боб 1кг","code":"27911","qty":1.0,"qty_label":"1 кг","price":2.43,"regular_price":2.43,"promo":false,"unit_price":2.43,"price_min":2.43,"price_max":2.43,"stores":3}],"unit_prices":[2.43]},
+      "BG": {"stores":3,"min_unit_price":2.43,"offers":[{"name":"ФИОРЕ Боб 1кг","code":"27911","qty":1.0,"qty_label":"1 кг","price":2.43,"regular_price":2.43,"promo":false,"unit_price":2.43,"price_min":2.43,"price_max":2.43,"stores":3}],"unit_prices":[2.43]}
+    },
+    "brashno-tip-500": {
+      "55155": {"stores":3,"min_unit_price":1.19,"offers":[{"name":"Брашно Софимел Тип 500 / 1кг/1.1кг","code":"11575","qty":1.0,"qty_label":"1 кг","price":1.19,"regular_price":1.19,"promo":false,"unit_price":1.19,"price_min":1.19,"price_max":1.19,"stores":3}],"unit_prices":[1.19]},
+      "BG": {"stores":3,"min_unit_price":1.19,"offers":[{"name":"Брашно Софимел Тип 500 / 1кг/1.1кг","code":"11575","qty":1.0,"qty_label":"1 кг","price":1.19,"regular_price":1.19,"promo":false,"unit_price":1.19,"price_min":1.19,"price_max":1.19,"stores":3}],"unit_prices":[1.19]}
+    },
+    "byal-hlyab": {
+      "55155": {"stores":3,"min_unit_price":1.1286,"offers":[{"name":"БУЛТЕС ХЛЯБ ЗЛАТЕН КЛАС 700г","code":"117146","qty":0.7,"qty_label":"700 г","price":0.79,"regular_price":0.79,"promo":false,"unit_price":1.1286,"price_min":0.79,"price_max":0.79,"stores":3},{"name":"ЛОЗАНА ХЛЯБ БЯЛ 830г.","code":"49143","qty":0.83,"qty_label":"830 г","price":0.96,"regular_price":0.96,"promo":false,"unit_price":1.1566,"price_min":0.96,"price_max":0.96,"stores":3},{"name":"ХЛЯБ МИО УТВЪРДЕН СТАНДАРТ 650г","code":"110900","qty":0.65,"qty_label":"650 г","price":0.85,"regular_price":0.85,"promo":false,"unit_price":1.3077,"price_min":0.85,"price_max":0.85,"stores":3}],"unit_prices":[1.1286,1.1566,1.3077]},
+      "BG": {"stores":3,"min_unit_price":1.1286,"offers":[{"name":"БУЛТЕС ХЛЯБ ЗЛАТЕН КЛАС 700г","code":"117146","qty":0.7,"qty_label":"700 г","price":0.79,"regular_price":0.79,"promo":false,"unit_price":1.1286,"price_min":0.79,"price_max":0.79,"stores":3},{"name":"ЛОЗАНА ХЛЯБ БЯЛ 830г.","code":"49143","qty":0.83,"qty_label":"830 г","price":0.96,"regular_price":0.96,"promo":false,"unit_price":1.1566,"price_min":0.96,"price_max":0.96,"stores":3},{"name":"ХЛЯБ МИО УТВЪРДЕН СТАНДАРТ 650г","code":"110900","qty":0.65,"qty_label":"650 г","price":0.85,"regular_price":0.85,"promo":false,"unit_price":1.3077,"price_min":0.85,"price_max":0.85,"stores":3}],"unit_prices":[1.1286,1.1566,1.3077]}
+    },
+    "byala-zahar": {
+      "55155": {"stores":3,"min_unit_price":0.95,"offers":[{"name":"ЗАХАР ФИОРЕ 1кг","code":"102797","qty":1.0,"qty_label":"1 кг","price":0.95,"regular_price":0.95,"promo":false,"unit_price":0.95,"price_min":0.95,"price_max":0.95,"stores":3}],"unit_prices":[0.95]},
+      "BG": {"stores":3,"min_unit_price":0.95,"offers":[{"name":"ЗАХАР ФИОРЕ 1кг","code":"102797","qty":1.0,"qty_label":"1 кг","price":0.95,"regular_price":0.95,"promo":false,"unit_price":0.95,"price_min":0.95,"price_max":0.95,"stores":3}],"unit_prices":[0.95]}
+    },
+    "domati": {
+      "55155": {"stores":3,"min_unit_price":2.35,"offers":[{"name":"Червени Домати кг.","code":"32","qty":1.0,"qty_label":"1 кг","price":2.35,"regular_price":2.35,"promo":false,"unit_price":2.35,"price_min":2.35,"price_max":2.35,"stores":3}],"unit_prices":[2.35]},
+      "BG": {"stores":3,"min_unit_price":2.35,"offers":[{"name":"Червени Домати кг.","code":"32","qty":1.0,"qty_label":"1 кг","price":2.35,"regular_price":2.35,"promo":false,"unit_price":2.35,"price_min":2.35,"price_max":2.35,"stores":3}],"unit_prices":[2.35]}
+    },
+    "kartofi": {
+      "55155": {"stores":3,"min_unit_price":0.87,"offers":[{"name":"Картоф кг","code":"6221","qty":1.0,"qty_label":"1 кг","price":0.87,"regular_price":0.87,"promo":false,"unit_price":0.87,"price_min":0.87,"price_max":0.87,"stores":3}],"unit_prices":[0.87]},
+      "BG": {"stores":3,"min_unit_price":0.87,"offers":[{"name":"Картоф кг","code":"6221","qty":1.0,"qty_label":"1 кг","price":0.87,"regular_price":0.87,"promo":false,"unit_price":0.87,"price_min":0.87,"price_max":0.87,"stores":3}],"unit_prices":[0.87]}
+    },
+    "kashkaval-paketiran": {
+      "55155": {"stores":3,"min_unit_price":11.4,"offers":[{"name":"Родопчанка Кашкавал Клин кг","code":"545","qty":1.0,"qty_label":"1 кг","price":11.4,"regular_price":11.4,"promo":false,"unit_price":11.4,"price_min":11.4,"price_max":11.4,"stores":3},{"name":"КАШКАВАЛ БОРИНО триъгълник кг","code":"816","qty":1.0,"qty_label":"1 кг","price":12.77,"regular_price":12.77,"promo":false,"unit_price":12.77,"price_min":12.77,"price_max":12.77,"stores":3}],"unit_prices":[11.4,12.77]},
+      "BG": {"stores":3,"min_unit_price":11.4,"offers":[{"name":"Родопчанка Кашкавал Клин кг","code":"545","qty":1.0,"qty_label":"1 кг","price":11.4,"regular_price":11.4,"promo":false,"unit_price":11.4,"price_min":11.4,"price_max":11.4,"stores":3},{"name":"КАШКАВАЛ БОРИНО триъгълник кг","code":"816","qty":1.0,"qty_label":"1 кг","price":12.77,"regular_price":12.77,"promo":false,"unit_price":12.77,"price_min":12.77,"price_max":12.77,"stores":3}],"unit_prices":[11.4,12.77]}
+    },
+    "kayma": {
+      "55155": {"stores":3,"min_unit_price":4.37,"offers":[{"name":"КАЙМА ЛУКСА 70-30 кг.","code":"1166","qty":1.0,"qty_label":"1 кг","price":4.37,"regular_price":4.37,"promo":false,"unit_price":4.37,"price_min":4.37,"price_max":4.37,"stores":3}],"unit_prices":[4.37]},
+      "BG": {"stores":3,"min_unit_price":4.37,"offers":[{"name":"КАЙМА ЛУКСА 70-30 кг.","code":"1166","qty":1.0,"qty_label":"1 кг","price":4.37,"regular_price":4.37,"promo":false,"unit_price":4.37,"price_min":4.37,"price_max":4.37,"stores":3}],"unit_prices":[4.37]}
+    },
+    "kiselo-mlyako": {
+      "55155": {"stores":3,"min_unit_price":1.25,"offers":[{"name":"Кисело Мляко Бор Чвор 400гр. 2%","code":"14206","qty":0.4,"qty_label":"400 г","price":0.5,"regular_price":0.5,"promo":false,"unit_price":1.25,"price_min":0.5,"price_max":0.5,"stores":3},{"name":"КИСЕЛО МЛЯКО РОДОПСКО 3.6% 500г","code":"42818","qty":0.5,"qty_label":"500 г","price":0.67,"regular_price":0.67,"promo":false,"unit_price":1.34,"price_min":0.67,"price_max":0.67,"stores":3}],"unit_prices":[1.25,1.34]},
+      "BG": {"stores":3,"min_unit_price":1.25,"offers":[{"name":"Кисело Мляко Бор Чвор 400гр. 2%","code":"14206","qty":0.4,"qty_label":"400 г","price":0.5,"regular_price":0.5,"promo":false,"unit_price":1.25,"price_min":0.5,"price_max":0.5,"stores":3},{"name":"КИСЕЛО МЛЯКО РОДОПСКО 3.6% 500г","code":"42818","qty":0.5,"qty_label":"500 г","price":0.67,"regular_price":0.67,"promo":false,"unit_price":1.34,"price_min":0.67,"price_max":0.67,"stores":3}],"unit_prices":[1.25,1.34]}
+    },
+    "kolbasi-presni": {
+      "55155": {"stores":3,"min_unit_price":5.9,"offers":[{"name":"Малотраен НАРОДЕН 300г ТЕЛЕШКИ ХАМБУРГСКИ КАМЧИЯ","code":"12674","qty":0.3,"qty_label":"300 г","price":1.77,"regular_price":1.77,"promo":false,"unit_price":5.9,"price_min":1.77,"price_max":1.77,"stores":3}],"unit_prices":[5.9]},
+      "BG": {"stores":3,"min_unit_price":5.9,"offers":[{"name":"Малотраен НАРОДЕН 300г ТЕЛЕШКИ ХАМБУРГСКИ КАМЧИЯ","code":"12674","qty":0.3,"qty_label":"300 г","price":1.77,"regular_price":1.77,"promo":false,"unit_price":5.9,"price_min":1.77,"price_max":1.77,"stores":3}],"unit_prices":[5.9]}
+    },
+    "konservirani-domati": {
+      "55155": {"stores":3,"min_unit_price":2.675,"offers":[{"name":"КРИНА ДОМАТИ БЕЛЕНИ РЯЗАНИ 400гр.","code":"102546","qty":0.4,"qty_label":"400 г","price":1.07,"regular_price":1.07,"promo":false,"unit_price":2.675,"price_min":1.07,"price_max":1.07,"stores":3}],"unit_prices":[2.675]},
+      "BG": {"stores":3,"min_unit_price":2.675,"offers":[{"name":"КРИНА ДОМАТИ БЕЛЕНИ РЯЗАНИ 400гр.","code":"102546","qty":0.4,"qty_label":"400 г","price":1.07,"regular_price":1.07,"promo":false,"unit_price":2.675,"price_min":1.07,"price_max":1.07,"stores":3}],"unit_prices":[2.675]}
+    },
+    "krastavitsi": {
+      "55155": {"stores":3,"min_unit_price":2.6,"offers":[{"name":"Краставица кг","code":"258","qty":1.0,"qty_label":"1 кг","price":2.6,"regular_price":2.6,"promo":false,"unit_price":2.6,"price_min":2.6,"price_max":2.6,"stores":3}],"unit_prices":[2.6]},
+      "BG": {"stores":3,"min_unit_price":2.6,"offers":[{"name":"Краставица кг","code":"258","qty":1.0,"qty_label":"1 кг","price":2.6,"regular_price":2.6,"promo":false,"unit_price":2.6,"price_min":2.6,"price_max":2.6,"stores":3}],"unit_prices":[2.6]}
+    },
+    "krave-maslo": {
+      "55155": {"stores":3,"min_unit_price":10.0,"offers":[{"name":"Краве Масло МАРКЕНБУТЕР 250гр.","code":"14995","qty":0.25,"qty_label":"250 г","price":2.5,"regular_price":2.5,"promo":false,"unit_price":10.0,"price_min":2.5,"price_max":2.5,"stores":3},{"name":"Краве Масло Родопчанка 180гр","code":"25133","qty":0.18,"qty_label":"180 г","price":2.43,"regular_price":2.43,"promo":false,"unit_price":13.5,"price_min":2.43,"price_max":2.43,"stores":3}],"unit_prices":[10.0,13.5]},
+      "BG": {"stores":3,"min_unit_price":10.0,"offers":[{"name":"Краве Масло МАРКЕНБУТЕР 250гр.","code":"14995","qty":0.25,"qty_label":"250 г","price":2.5,"regular_price":2.5,"promo":false,"unit_price":10.0,"price_min":2.5,"price_max":2.5,"stores":3},{"name":"Краве Масло Родопчанка 180гр","code":"25133","qty":0.18,"qty_label":"180 г","price":2.43,"regular_price":2.43,"promo":false,"unit_price":13.5,"price_min":2.43,"price_max":2.43,"stores":3}],"unit_prices":[10.0,13.5]}
+    },
+    "krenvirshi": {
+      "55155": {"stores":3,"min_unit_price":6.36,"offers":[{"name":"КРЕНВИРШ КЕН кг","code":"10","qty":1.0,"qty_label":"1 кг","price":6.36,"regular_price":6.36,"promo":false,"unit_price":6.36,"price_min":6.36,"price_max":6.36,"stores":3}],"unit_prices":[6.36]},
+      "BG": {"stores":3,"min_unit_price":6.36,"offers":[{"name":"КРЕНВИРШ КЕН кг","code":"10","qty":1.0,"qty_label":"1 кг","price":6.36,"regular_price":6.36,"promo":false,"unit_price":6.36,"price_min":6.36,"price_max":6.36,"stores":3}],"unit_prices":[6.36]}
+    },
+    "leshta": {
+      "55155": {"stores":3,"min_unit_price":1.65,"offers":[{"name":"ФИОРЕ ЛЕЩА ЕКСТРА 1кг.","code":"40377","qty":1.0,"qty_label":"1 кг","price":1.65,"regular_price":1.65,"promo":false,"unit_price":1.65,"price_min":1.65,"price_max":1.65,"stores":3}],"unit_prices":[1.65]},
+      "BG": {"stores":3,"min_unit_price":1.65,"offers":[{"name":"ФИОРЕ ЛЕЩА ЕКСТРА 1кг.","code":"40377","qty":1.0,"qty_label":"1 кг","price":1.65,"regular_price":1.65,"promo":false,"unit_price":1.65,"price_min":1.65,"price_max":1.65,"stores":3}],"unit_prices":[1.65]}
+    },
+    "luk": {
+      "55155": {"stores":3,"min_unit_price":0.88,"offers":[{"name":"Кромид Лук кг.","code":"103","qty":1.0,"qty_label":"1 кг","price":0.88,"regular_price":0.88,"promo":false,"unit_price":0.88,"price_min":0.88,"price_max":0.88,"stores":3}],"unit_prices":[0.88]},
+      "BG": {"stores":3,"min_unit_price":0.88,"offers":[{"name":"Кромид Лук кг.","code":"103","qty":1.0,"qty_label":"1 кг","price":0.88,"regular_price":0.88,"promo":false,"unit_price":0.88,"price_min":0.88,"price_max":0.88,"stores":3}],"unit_prices":[0.88]}
+    },
+    "lyutenitsa": {
+      "55155": {"stores":3,"min_unit_price":4.713,"offers":[{"name":"ЛЮТЕНИЦА ТОДОРКА ТРАДИЦИОННА 575г","code":"12853","qty":0.575,"qty_label":"575 г","price":2.71,"regular_price":2.71,"promo":false,"unit_price":4.713,"price_min":2.71,"price_max":2.71,"stores":3}],"unit_prices":[4.713]},
+      "BG": {"stores":3,"min_unit_price":4.713,"offers":[{"name":"ЛЮТЕНИЦА ТОДОРКА ТРАДИЦИОННА 575г","code":"12853","qty":0.575,"qty_label":"575 г","price":2.71,"regular_price":2.71,"promo":false,"unit_price":4.713,"price_min":2.71,"price_max":2.71,"stores":3}],"unit_prices":[4.713]}
+    },
+    "makaroni": {
+      "55155": {"stores":3,"min_unit_price":1.95,"offers":[{"name":"МАЕСТРО МАКАРОНЕНИ ИЗДЕЛИЯ 400g/250г","code":"60466","qty":0.4,"qty_label":"400 г","price":0.78,"regular_price":0.78,"promo":false,"unit_price":1.95,"price_min":0.78,"price_max":0.78,"stores":3}],"unit_prices":[1.95]},
+      "BG": {"stores":3,"min_unit_price":1.95,"offers":[{"name":"МАЕСТРО МАКАРОНЕНИ ИЗДЕЛИЯ 400g/250г","code":"60466","qty":0.4,"qty_label":"400 г","price":0.78,"regular_price":0.78,"promo":false,"unit_price":1.95,"price_min":0.78,"price_max":0.78,"stores":3}],"unit_prices":[1.95]}
+    },
+    "mlyano-kafe": {
+      "55155": {"stores":3,"min_unit_price":11.92,"offers":[{"name":"Кафе Wiener Extra 250g","code":"30874","qty":0.25,"qty_label":"250 г","price":2.98,"regular_price":2.98,"promo":false,"unit_price":11.92,"price_min":2.98,"price_max":2.98,"stores":3}],"unit_prices":[11.92]},
+      "BG": {"stores":3,"min_unit_price":11.92,"offers":[{"name":"Кафе Wiener Extra 250g","code":"30874","qty":0.25,"qty_label":"250 г","price":2.98,"regular_price":2.98,"promo":false,"unit_price":11.92,"price_min":2.98,"price_max":2.98,"stores":3}],"unit_prices":[11.92]}
+    },
+    "morkovi": {
+      "55155": {"stores":3,"min_unit_price":0.98,"offers":[{"name":"Морков кг.","code":"333","qty":1.0,"qty_label":"1 кг","price":0.98,"regular_price":0.98,"promo":false,"unit_price":0.98,"price_min":0.98,"price_max":0.98,"stores":3}],"unit_prices":[0.98]},
+      "BG": {"stores":3,"min_unit_price":0.98,"offers":[{"name":"Морков кг.","code":"333","qty":1.0,"qty_label":"1 кг","price":0.98,"regular_price":0.98,"promo":false,"unit_price":0.98,"price_min":0.98,"price_max":0.98,"stores":3}],"unit_prices":[0.98]}
+    },
+    "olio": {
+      "55155": {"stores":3,"min_unit_price":1.7,"offers":[{"name":"ОЛИО КАРИНА 1л.","code":"3444","qty":1.0,"qty_label":"1 л","price":1.7,"regular_price":1.7,"promo":false,"unit_price":1.7,"price_min":1.7,"price_max":1.7,"stores":3}],"unit_prices":[1.7]},
+      "BG": {"stores":3,"min_unit_price":1.7,"offers":[{"name":"ОЛИО КАРИНА 1л.","code":"3444","qty":1.0,"qty_label":"1 л","price":1.7,"regular_price":1.7,"promo":false,"unit_price":1.7,"price_min":1.7,"price_max":1.7,"stores":3}],"unit_prices":[1.7]}
+    },
+    "oriz": {
+      "55155": {"stores":3,"min_unit_price":1.52,"offers":[{"name":"ФИОРЕ Ориз Бисерен 1кг.","code":"27568","qty":1.0,"qty_label":"1 кг","price":1.52,"regular_price":1.52,"promo":false,"unit_price":1.52,"price_min":1.52,"price_max":1.52,"stores":3}],"unit_prices":[1.52]},
+      "BG": {"stores":3,"min_unit_price":1.52,"offers":[{"name":"ФИОРЕ Ориз Бисерен 1кг.","code":"27568","qty":1.0,"qty_label":"1 кг","price":1.52,"regular_price":1.52,"promo":false,"unit_price":1.52,"price_min":1.52,"price_max":1.52,"stores":3}],"unit_prices":[1.52]}
+    },
+    "pileshko-file": {
+      "55155": {"stores":3,"min_unit_price":6.35,"offers":[{"name":"Охладено Пилешко Филе кг","code":"693","qty":1.0,"qty_label":"1 кг","price":6.35,"regular_price":6.35,"promo":false,"unit_price":6.35,"price_min":6.35,"price_max":6.35,"stores":3}],"unit_prices":[6.35]},
+      "BG": {"stores":3,"min_unit_price":6.35,"offers":[{"name":"Охладено Пилешко Филе кг","code":"693","qty":1.0,"qty_label":"1 кг","price":6.35,"regular_price":6.35,"promo":false,"unit_price":6.35,"price_min":6.35,"price_max":6.35,"stores":3}],"unit_prices":[6.35]}
+    },
+    "portokali": {
+      "55155": {"stores":3,"min_unit_price":2.25,"offers":[{"name":"Плод Портокал кг.","code":"708","qty":1.0,"qty_label":"1 кг","price":2.25,"regular_price":2.25,"promo":false,"unit_price":2.25,"price_min":2.25,"price_max":2.25,"stores":3},{"name":"Плод Портокал кг","code":"31","qty":1.0,"qty_label":"1 кг","price":2.32,"regular_price":2.32,"promo":false,"unit_price":2.32,"price_min":2.32,"price_max":2.32,"stores":3}],"unit_prices":[2.25,2.32]},
+      "BG": {"stores":3,"min_unit_price":2.25,"offers":[{"name":"Плод Портокал кг.","code":"708","qty":1.0,"qty_label":"1 кг","price":2.25,"regular_price":2.25,"promo":false,"unit_price":2.25,"price_min":2.25,"price_max":2.25,"stores":3},{"name":"Плод Портокал кг","code":"31","qty":1.0,"qty_label":"1 кг","price":2.32,"regular_price":2.32,"promo":false,"unit_price":2.32,"price_min":2.32,"price_max":2.32,"stores":3}],"unit_prices":[2.25,2.32]}
+    },
+    "prasno-mlyako": {
+      "55155": {"stores":3,"min_unit_price":1.07,"offers":[{"name":"ПРЯСНО МЛЯКО БОР-ЧВОР ВАРЕНО 3% 1л","code":"44123","qty":1.0,"qty_label":"1 л","price":1.07,"regular_price":1.07,"promo":false,"unit_price":1.07,"price_min":1.07,"price_max":1.07,"stores":3},{"name":"UHT МЛЯКО БОЖАНА 3% 1л","code":"113995","qty":1.0,"qty_label":"1 л","price":1.32,"regular_price":1.32,"promo":false,"unit_price":1.32,"price_min":1.32,"price_max":1.32,"stores":3},{"name":"РОДОПСКО МЛЯКО 3.2% UHT 1l","code":"58387","qty":1.0,"qty_label":"1 л","price":1.32,"regular_price":1.32,"promo":false,"unit_price":1.32,"price_min":1.32,"price_max":1.32,"stores":3}],"unit_prices":[1.07,1.32,1.32]},
+      "BG": {"stores":3,"min_unit_price":1.07,"offers":[{"name":"ПРЯСНО МЛЯКО БОР-ЧВОР ВАРЕНО 3% 1л","code":"44123","qty":1.0,"qty_label":"1 л","price":1.07,"regular_price":1.07,"promo":false,"unit_price":1.07,"price_min":1.07,"price_max":1.07,"stores":3},{"name":"UHT МЛЯКО БОЖАНА 3% 1л","code":"113995","qty":1.0,"qty_label":"1 л","price":1.32,"regular_price":1.32,"promo":false,"unit_price":1.32,"price_min":1.32,"price_max":1.32,"stores":3},{"name":"РОДОПСКО МЛЯКО 3.2% UHT 1l","code":"58387","qty":1.0,"qty_label":"1 л","price":1.32,"regular_price":1.32,"promo":false,"unit_price":1.32,"price_min":1.32,"price_max":1.32,"stores":3}],"unit_prices":[1.07,1.32,1.32]}
+    },
+    "preparat-za-sadove": {
+      "55155": {"stores":3,"min_unit_price":2.525,"offers":[{"name":"ЕХО ПРЕПАРАТ ЗА СЪДОВЕ 400ml ВИДОВЕ","code":"115133","qty":0.4,"qty_label":"400 мл","price":1.01,"regular_price":1.01,"promo":false,"unit_price":2.525,"price_min":1.01,"price_max":1.01,"stores":3},{"name":"МЕДИКС МАКС ПАУЪР ЗА СЪДОВЕ 415мл","code":"25286","qty":0.415,"qty_label":"415 мл","price":1.1,"regular_price":1.1,"promo":false,"unit_price":2.6506,"price_min":1.1,"price_max":1.1,"stores":3}],"unit_prices":[2.525,2.6506]},
+      "BG": {"stores":3,"min_unit_price":2.525,"offers":[{"name":"ЕХО ПРЕПАРАТ ЗА СЪДОВЕ 400ml ВИДОВЕ","code":"115133","qty":0.4,"qty_label":"400 мл","price":1.01,"regular_price":1.01,"promo":false,"unit_price":2.525,"price_min":1.01,"price_max":1.01,"stores":3},{"name":"МЕДИКС МАКС ПАУЪР ЗА СЪДОВЕ 415мл","code":"25286","qty":0.415,"qty_label":"415 мл","price":1.1,"regular_price":1.1,"promo":false,"unit_price":2.6506,"price_min":1.1,"price_max":1.1,"stores":3}],"unit_prices":[2.525,2.6506]}
+    },
+    "sirene-nasipno": {
+      "55155": {"stores":3,"min_unit_price":6.98,"offers":[{"name":"САЯНА Краве Сирене кг.","code":"6021","qty":1.0,"qty_label":"1 кг","price":6.98,"regular_price":6.98,"promo":false,"unit_price":6.98,"price_min":6.98,"price_max":6.98,"stores":3}],"unit_prices":[6.98]},
+      "BG": {"stores":3,"min_unit_price":6.98,"offers":[{"name":"САЯНА Краве Сирене кг.","code":"6021","qty":1.0,"qty_label":"1 кг","price":6.98,"regular_price":6.98,"promo":false,"unit_price":6.98,"price_min":6.98,"price_max":6.98,"stores":3}],"unit_prices":[6.98]}
+    },
+    "sirene-paketirano": {
+      "55155": {"stores":3,"min_unit_price":9.19,"offers":[{"name":"СИРЕНЕ ВАКУУМ Ситово КЛАСИК Краве кг.","code":"4647","qty":1.0,"qty_label":"1 кг","price":9.19,"regular_price":9.19,"promo":false,"unit_price":9.19,"price_min":9.19,"price_max":9.19,"stores":3},{"name":"Сигмен Краве Сирене Вакуум кг.","code":"7769","qty":1.0,"qty_label":"1 кг","price":10.65,"regular_price":10.65,"promo":false,"unit_price":10.65,"price_min":10.65,"price_max":10.65,"stores":3}],"unit_prices":[9.19,10.65]},
+      "BG": {"stores":3,"min_unit_price":9.19,"offers":[{"name":"СИРЕНЕ ВАКУУМ Ситово КЛАСИК Краве кг.","code":"4647","qty":1.0,"qty_label":"1 кг","price":9.19,"regular_price":9.19,"promo":false,"unit_price":9.19,"price_min":9.19,"price_max":9.19,"stores":3},{"name":"Сигмен Краве Сирене Вакуум кг.","code":"7769","qty":1.0,"qty_label":"1 кг","price":10.65,"regular_price":10.65,"promo":false,"unit_price":10.65,"price_min":10.65,"price_max":10.65,"stores":3}],"unit_prices":[9.19,10.65]}
+    },
+    "sol": {
+      "55155": {"stores":3,"min_unit_price":0.56,"offers":[{"name":"СОЛ ВАКУУМНО ИЗПАРЕНА МКМ 1кг.","code":"106276","qty":1.0,"qty_label":"1 кг","price":0.56,"regular_price":0.56,"promo":false,"unit_price":0.56,"price_min":0.56,"price_max":0.56,"stores":3}],"unit_prices":[0.56]},
+      "BG": {"stores":3,"min_unit_price":0.56,"offers":[{"name":"СОЛ ВАКУУМНО ИЗПАРЕНА МКМ 1кг.","code":"106276","qty":1.0,"qty_label":"1 кг","price":0.56,"regular_price":0.56,"promo":false,"unit_price":0.56,"price_min":0.56,"price_max":0.56,"stores":3}],"unit_prices":[0.56]}
+    },
+    "svinska-pleshka": {
+      "55155": {"stores":3,"min_unit_price":3.98,"offers":[{"name":"СВИНСКА ПЛЕШКА И БУТ","code":"232","qty":1.0,"qty_label":"1 кг","price":3.98,"regular_price":3.98,"promo":false,"unit_price":3.98,"price_min":3.98,"price_max":3.98,"stores":3}],"unit_prices":[3.98]},
+      "BG": {"stores":3,"min_unit_price":3.98,"offers":[{"name":"СВИНСКА ПЛЕШКА И БУТ","code":"232","qty":1.0,"qty_label":"1 кг","price":3.98,"regular_price":3.98,"promo":false,"unit_price":3.98,"price_min":3.98,"price_max":3.98,"stores":3}],"unit_prices":[3.98]}
+    },
+    "svinski-vrat": {
+      "55155": {"stores":3,"min_unit_price":4.98,"offers":[{"name":"ОХЛАДЕН СВИНСКИ ВРАТ","code":"994","qty":1.0,"qty_label":"1 кг","price":4.98,"regular_price":4.98,"promo":false,"unit_price":4.98,"price_min":4.98,"price_max":4.98,"stores":3}],"unit_prices":[4.98]},
+      "BG": {"stores":3,"min_unit_price":4.98,"offers":[{"name":"ОХЛАДЕН СВИНСКИ ВРАТ","code":"994","qty":1.0,"qty_label":"1 кг","price":4.98,"regular_price":4.98,"promo":false,"unit_price":4.98,"price_min":4.98,"price_max":4.98,"stores":3}],"unit_prices":[4.98]}
+    },
+    "tipov-hlyab": {
+      "55155": {"stores":3,"min_unit_price":2.02,"offers":[{"name":"БУЛТЕС ХЛЯБ ТИПОВ С ТИКВЕНИ СЕМКИ 500г","code":"60526","qty":0.5,"qty_label":"500 г","price":1.01,"regular_price":1.01,"promo":false,"unit_price":2.02,"price_min":1.01,"price_max":1.01,"stores":3}],"unit_prices":[2.02]},
+      "BG": {"stores":3,"min_unit_price":2.02,"offers":[{"name":"БУЛТЕС ХЛЯБ ТИПОВ С ТИКВЕНИ СЕМКИ 500г","code":"60526","qty":0.5,"qty_label":"500 г","price":1.01,"regular_price":1.01,"promo":false,"unit_price":2.02,"price_min":1.01,"price_max":1.01,"stores":3}],"unit_prices":[2.02]}
+    },
+    "toaletna-hartiya": {
+      "55155": {"stores":3,"min_unit_price":0.2663,"offers":[{"name":"Т.Х. ЕМЕКА 8 бр. ВИДОВЕ","code":"112785","qty":8.0,"qty_label":"8 бр.","price":2.13,"regular_price":2.13,"promo":false,"unit_price":0.2663,"price_min":2.13,"price_max":2.13,"stores":3}],"unit_prices":[0.2663]},
+      "BG": {"stores":3,"min_unit_price":0.2663,"offers":[{"name":"Т.Х. ЕМЕКА 8 бр. ВИДОВЕ","code":"112785","qty":8.0,"qty_label":"8 бр.","price":2.13,"regular_price":2.13,"promo":false,"unit_price":0.2663,"price_min":2.13,"price_max":2.13,"stores":3}],"unit_prices":[0.2663]}
+    },
+    "tsyalo-pile": {
+      "55155": {"stores":3,"min_unit_price":4.32,"offers":[{"name":"ПИЛЕ ОХЛАДЕНО кг.","code":"445","qty":1.0,"qty_label":"1 кг","price":4.32,"regular_price":4.32,"promo":false,"unit_price":4.32,"price_min":4.32,"price_max":4.32,"stores":3}],"unit_prices":[4.32]},
+      "BG": {"stores":3,"min_unit_price":4.32,"offers":[{"name":"ПИЛЕ ОХЛАДЕНО кг.","code":"445","qty":1.0,"qty_label":"1 кг","price":4.32,"regular_price":4.32,"promo":false,"unit_price":4.32,"price_min":4.32,"price_max":4.32,"stores":3}],"unit_prices":[4.32]}
+    },
+    "yabalki": {
+      "55155": {"stores":3,"min_unit_price":0.98,"offers":[{"name":"Ябълки кг.","code":"370","qty":1.0,"qty_label":"1 кг","price":0.98,"regular_price":0.98,"promo":false,"unit_price":0.98,"price_min":0.98,"price_max":0.98,"stores":3}],"unit_prices":[0.98]},
+      "BG": {"stores":3,"min_unit_price":0.98,"offers":[{"name":"Ябълки кг.","code":"370","qty":1.0,"qty_label":"1 кг","price":0.98,"regular_price":0.98,"promo":false,"unit_price":0.98,"price_min":0.98,"price_max":0.98,"stores":3}],"unit_prices":[0.98]}
+    },
+    "yaytsa-l": {
+      "55155": {"stores":3,"min_unit_price":0.207,"offers":[{"name":"ЯЙЦА 10бр","code":"111010","qty":10.0,"qty_label":"10 бр.","price":2.07,"regular_price":2.07,"promo":false,"unit_price":0.207,"price_min":2.07,"price_max":2.07,"stores":3}],"unit_prices":[0.207]},
+      "BG": {"stores":3,"min_unit_price":0.207,"offers":[{"name":"ЯЙЦА 10бр","code":"111010","qty":10.0,"qty_label":"10 бр.","price":2.07,"regular_price":2.07,"promo":false,"unit_price":0.207,"price_min":2.07,"price_max":2.07,"stores":3}],"unit_prices":[0.207]}
+    },
+    "zamrazena-riba": {
+      "55155": {"stores":3,"min_unit_price":8.6,"offers":[{"name":"СКУМРИЯ ЕДРА 4-6 БЛОК кг","code":"3521","qty":1.0,"qty_label":"1 кг","price":8.6,"regular_price":8.6,"promo":false,"unit_price":8.6,"price_min":8.6,"price_max":8.6,"stores":3}],"unit_prices":[8.6]},
+      "BG": {"stores":3,"min_unit_price":8.6,"offers":[{"name":"СКУМРИЯ ЕДРА 4-6 БЛОК кг","code":"3521","qty":1.0,"qty_label":"1 кг","price":8.6,"regular_price":8.6,"promo":false,"unit_price":8.6,"price_min":8.6,"price_max":8.6,"stores":3}],"unit_prices":[8.6]}
+    }
+  },
+  "review": []
+}

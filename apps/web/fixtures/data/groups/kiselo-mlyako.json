@@ -1,0 +1,2095 @@
+{
+  "contract_version": 2,
+  "slug": "kiselo-mlyako",
+  "name": "Кисело мляко",
+  "unit": "kg",
+  "unit_label": "кг",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 1.5,
+      "median_unit_price": 2.925,
+      "max_unit_price": 6,
+      "chains": 7,
+      "offers": 27
+    },
+    "chains": [
+      {
+        "chain": "metro",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 7,
+        "min_unit_price": 1.5,
+        "offers": [
+          {
+            "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+            "code": "535504155",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 0.75,
+            "regular_price": 0.92,
+            "promo": true,
+            "unit_price": 1.5,
+            "price_min": 0.75,
+            "price_max": 0.96,
+            "stores": 7
+          },
+          {
+            "name": "КИСЕЛО МЛЯКО DANONE АКТИВИА 2% 370 Г",
+            "code": "518726536",
+            "qty": 0.37,
+            "qty_label": "370 г",
+            "price": 1,
+            "regular_price": 1.22,
+            "promo": true,
+            "unit_price": 2.7027,
+            "price_min": 1,
+            "price_max": 1.31,
+            "stores": 6
+          }
+        ]
+      },
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 46,
+        "min_unit_price": 1.5,
+        "offers": [
+          {
+            "name": "Кисело мляко Pilos 3,6% 500 г",
+            "code": "846952136",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 0.75,
+            "regular_price": 0.91,
+            "promo": true,
+            "unit_price": 1.5,
+            "price_min": 0.75,
+            "price_max": 0.93,
+            "stores": 35
+          },
+          {
+            "name": "Кисело мляко Елена 3% 400 г",
+            "code": "897284993",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.89,
+            "regular_price": 0.89,
+            "promo": false,
+            "unit_price": 2.225,
+            "price_min": 0.89,
+            "price_max": 0.98,
+            "stores": 34
+          },
+          {
+            "name": "Кисело мляко Верея 3,6% 400 г",
+            "code": "880507374",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.89,
+            "regular_price": 1.08,
+            "promo": true,
+            "unit_price": 2.225,
+            "price_min": 0.89,
+            "price_max": 1.12,
+            "stores": 36
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 85,
+        "min_unit_price": 1.76,
+        "offers": [
+          {
+            "name": "Кисело мляко Pilos 3,6% 500 г",
+            "code": "188963273",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 0.88,
+            "regular_price": 0.88,
+            "promo": false,
+            "unit_price": 1.76,
+            "price_min": 0.88,
+            "price_max": 1.27,
+            "stores": 68
+          },
+          {
+            "name": "Кисело мляко Верея 3,6% 400 г",
+            "code": "155408035",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.9,
+            "regular_price": 1.09,
+            "promo": true,
+            "unit_price": 2.25,
+            "price_min": 0.9,
+            "price_max": 1.49,
+            "stores": 85
+          },
+          {
+            "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+            "code": "222518511",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 1.07,
+            "regular_price": 1.07,
+            "promo": false,
+            "unit_price": 2.675,
+            "price_min": 1.07,
+            "price_max": 1.72,
+            "stores": 69
+          }
+        ]
+      },
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 65,
+        "min_unit_price": 1.875,
+        "offers": [
+          {
+            "name": "Кисело мляко Елена 3% 400 г",
+            "code": "327364782",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.75,
+            "regular_price": 0.92,
+            "promo": true,
+            "unit_price": 1.875,
+            "price_min": 0.75,
+            "price_max": 0.97,
+            "stores": 64
+          },
+          {
+            "name": "Кисело мляко Верея 3,6% 400 г",
+            "code": "344142401",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.88,
+            "regular_price": 1.07,
+            "promo": true,
+            "unit_price": 2.2,
+            "price_min": 0.88,
+            "price_max": 1.09,
+            "stores": 58
+          },
+          {
+            "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+            "code": "277031925",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.94,
+            "regular_price": 1.15,
+            "promo": true,
+            "unit_price": 2.35,
+            "price_min": 0.94,
+            "price_max": 1.19,
+            "stores": 57
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 37,
+        "min_unit_price": 2,
+        "offers": [
+          {
+            "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+            "code": "212067824",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 1,
+            "regular_price": 1,
+            "promo": false,
+            "unit_price": 2,
+            "price_min": 1,
+            "price_max": 1.4,
+            "stores": 34
+          },
+          {
+            "name": "КИСЕЛО МЛЯКО ВЕРЕЯ 3,6% 400 Г",
+            "code": "245623062",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.93,
+            "regular_price": 1.14,
+            "promo": true,
+            "unit_price": 2.325,
+            "price_min": 0.93,
+            "price_max": 1.55,
+            "stores": 37
+          },
+          {
+            "name": "КИСЕЛО МЛЯКО ЕЛЕНА 3% 400 Г",
+            "code": "262400681",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 1.05,
+            "regular_price": 1.05,
+            "promo": false,
+            "unit_price": 2.625,
+            "price_min": 1.05,
+            "price_max": 1.52,
+            "stores": 29
+          }
+        ]
+      },
+      {
+        "chain": "kome-sva",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 15,
+        "min_unit_price": 2.08,
+        "offers": [
+          {
+            "name": "Кисело мляко Pilos 3,6% 500 г",
+            "code": "130507199",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 1.04,
+            "regular_price": 1.04,
+            "promo": false,
+            "unit_price": 2.08,
+            "price_min": 1.04,
+            "price_max": 1.45,
+            "stores": 14
+          },
+          {
+            "name": "Кисело мляко Елена 3% 400 г",
+            "code": "147284818",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.86,
+            "regular_price": 1.04,
+            "promo": true,
+            "unit_price": 2.15,
+            "price_min": 0.86,
+            "price_max": 1.51,
+            "stores": 15
+          },
+          {
+            "name": "Кисело мляко Верея 3,6% 400 г",
+            "code": "164062437",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 1.16,
+            "regular_price": 1.16,
+            "promo": false,
+            "unit_price": 2.9,
+            "price_min": 1.16,
+            "price_max": 1.65,
+            "stores": 13
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 39,
+        "min_unit_price": 2.325,
+        "offers": [
+          {
+            "name": "Кисело мляко Елена 3% 400 г",
+            "code": "980043624",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 0.93,
+            "regular_price": 1.14,
+            "promo": true,
+            "unit_price": 2.325,
+            "price_min": 0.93,
+            "price_max": 1.65,
+            "stores": 28
+          },
+          {
+            "name": "Кисело мляко Верея 3,6% 400 г",
+            "code": "996821243",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 1.13,
+            "regular_price": 1.13,
+            "promo": false,
+            "unit_price": 2.825,
+            "price_min": 1.13,
+            "price_max": 1.77,
+            "stores": 37
+          },
+          {
+            "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+            "code": "163931720",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 1.14,
+            "regular_price": 1.4,
+            "promo": true,
+            "unit_price": 2.85,
+            "price_min": 1.14,
+            "price_max": 1.98,
+            "stores": 32
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 60,
+        "min_unit_price": 1.92,
+        "offers": [
+          {
+            "name": "Кисело мляко Pilos 3,6% 500 г",
+            "code": "465259764",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 0.96,
+            "regular_price": 0.96,
+            "promo": false,
+            "unit_price": 1.92,
+            "price_min": 0.96,
+            "price_max": 1.1,
+            "stores": 50
+          },
+          {
+            "name": "Кисело мляко Елена 3% 400 г",
+            "code": "515592621",
+            "qty": 0.4,
+            "qty_label": "400 г",
+            "price": 1.04,
+            "regular_price": 1.04,
+            "promo": false,
+            "unit_price": 2.6,
+            "price_min": 1.04,
+            "price_max": 1.18,
+            "stores": 53
+          },
+          {
+            "name": "Кисело мляко Danone Активиа 2% 370 г",
+            "code": "482037383",
+            "qty": 0.37,
+            "qty_label": "370 г",
+            "price": 1.34,
+            "regular_price": 1.34,
+            "promo": false,
+            "unit_price": 3.6216,
+            "price_min": 1.34,
+            "price_max": 1.51,
+            "stores": 54
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 1.5,
+        "median_unit_price": 2.6368,
+        "max_unit_price": 6,
+        "chains": 4,
+        "offers": 15
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.5,
+          "offers": [
+            {
+              "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+              "code": "535504155",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.75,
+              "regular_price": 0.92,
+              "promo": true,
+              "unit_price": 1.5,
+              "price_min": 0.75,
+              "price_max": 0.75,
+              "stores": 1
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО DANONE АКТИВИА 2% 370 Г",
+              "code": "518726536",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.3,
+              "regular_price": 1.3,
+              "promo": false,
+              "unit_price": 3.5135,
+              "price_min": 1.3,
+              "price_max": 1.3,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 1.76,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "846952136",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.88,
+              "regular_price": 0.88,
+              "promo": false,
+              "unit_price": 1.76,
+              "price_min": 0.88,
+              "price_max": 0.88,
+              "stores": 5
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "947617850",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.9,
+              "regular_price": 1.1,
+              "promo": true,
+              "unit_price": 2.25,
+              "price_min": 0.9,
+              "price_max": 1.1,
+              "stores": 5
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "897284993",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.94,
+              "regular_price": 0.94,
+              "promo": false,
+              "unit_price": 2.35,
+              "price_min": 0.94,
+              "price_max": 0.94,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 9,
+          "min_unit_price": 2.275,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.91,
+              "regular_price": 0.91,
+              "promo": false,
+              "unit_price": 2.275,
+              "price_min": 0.91,
+              "price_max": 0.91,
+              "stores": 8
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 2.45,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "360920020",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 0.98,
+              "regular_price": 1.2,
+              "promo": true,
+              "unit_price": 2.6486,
+              "price_min": 0.98,
+              "price_max": 1.2,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 2.625,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "980043624",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.05,
+              "regular_price": 1.05,
+              "promo": false,
+              "unit_price": 2.625,
+              "price_min": 1.05,
+              "price_max": 1.49,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "163931720",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.14,
+              "regular_price": 1.4,
+              "promo": true,
+              "unit_price": 2.85,
+              "price_min": 1.14,
+              "price_max": 1.74,
+              "stores": 5
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "996821243",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.29,
+              "regular_price": 1.29,
+              "promo": false,
+              "unit_price": 3.225,
+              "price_min": 1.29,
+              "price_max": 1.7,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 8,
+          "min_unit_price": 2.2,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.1,
+              "regular_price": 1.1,
+              "promo": false,
+              "unit_price": 2.2,
+              "price_min": 1.1,
+              "price_max": 1.1,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 2.95,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 8
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.51,
+              "regular_price": 1.51,
+              "promo": false,
+              "unit_price": 4.0811,
+              "price_min": 1.51,
+              "price_max": 1.51,
+              "stores": 8
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 1.74,
+        "median_unit_price": 2.95,
+        "max_unit_price": 4.4595,
+        "chains": 5,
+        "offers": 18
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.74,
+          "offers": [
+            {
+              "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+              "code": "535504155",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.87,
+              "regular_price": 0.87,
+              "promo": false,
+              "unit_price": 1.74,
+              "price_min": 0.87,
+              "price_max": 0.87,
+              "stores": 1
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО DANONE АКТИВИА 2% 370 Г",
+              "code": "518726536",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.22,
+              "regular_price": 1.22,
+              "promo": false,
+              "unit_price": 3.2973,
+              "price_min": 1.22,
+              "price_max": 1.22,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 1.86,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "846952136",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.93,
+              "regular_price": 0.93,
+              "promo": false,
+              "unit_price": 1.86,
+              "price_min": 0.93,
+              "price_max": 0.93,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "880507374",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.89,
+              "regular_price": 1.08,
+              "promo": true,
+              "unit_price": 2.225,
+              "price_min": 0.89,
+              "price_max": 1.08,
+              "stores": 5
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "897284993",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.9,
+              "regular_price": 0.9,
+              "promo": false,
+              "unit_price": 2.25,
+              "price_min": 0.9,
+              "price_max": 0.9,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 11,
+          "min_unit_price": 1.875,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.75,
+              "regular_price": 0.92,
+              "promo": true,
+              "unit_price": 1.875,
+              "price_min": 0.75,
+              "price_max": 0.92,
+              "stores": 11
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.89,
+              "regular_price": 1.09,
+              "promo": true,
+              "unit_price": 2.225,
+              "price_min": 0.89,
+              "price_max": 1.09,
+              "stores": 10
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "277031925",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 2.95,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 10
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 1.92,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "188963273",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 1.92,
+              "price_min": 0.96,
+              "price_max": 1.2,
+              "stores": 5
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "155408035",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.9,
+              "regular_price": 1.09,
+              "promo": true,
+              "unit_price": 2.25,
+              "price_min": 0.9,
+              "price_max": 1.27,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "222518511",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.25,
+              "regular_price": 1.25,
+              "promo": false,
+              "unit_price": 3.125,
+              "price_min": 1.25,
+              "price_max": 1.72,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 3.05,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "980043624",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.22,
+              "regular_price": 1.22,
+              "promo": false,
+              "unit_price": 3.05,
+              "price_min": 1.22,
+              "price_max": 1.65,
+              "stores": 7
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "996821243",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.28,
+              "regular_price": 1.28,
+              "promo": false,
+              "unit_price": 3.2,
+              "price_min": 1.28,
+              "price_max": 1.77,
+              "stores": 8
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "163931720",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.31,
+              "regular_price": 1.31,
+              "promo": false,
+              "unit_price": 3.275,
+              "price_min": 1.31,
+              "price_max": 1.77,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 8,
+          "min_unit_price": 2.04,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 2.04,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.15,
+              "regular_price": 1.15,
+              "promo": false,
+              "unit_price": 2.875,
+              "price_min": 1.15,
+              "price_max": 1.15,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.36,
+              "regular_price": 1.36,
+              "promo": false,
+              "unit_price": 3.6757,
+              "price_min": 1.36,
+              "price_max": 1.36,
+              "stores": 8
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 1.8,
+        "median_unit_price": 2.8,
+        "max_unit_price": 5.4054,
+        "chains": 3,
+        "offers": 13
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.8,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "846952136",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.9,
+              "regular_price": 0.9,
+              "promo": false,
+              "unit_price": 1.8,
+              "price_min": 0.9,
+              "price_max": 0.9,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "897284993",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.89,
+              "regular_price": 0.89,
+              "promo": false,
+              "unit_price": 2.225,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 2
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "947617850",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.98,
+              "regular_price": 1.2,
+              "promo": true,
+              "unit_price": 2.45,
+              "price_min": 0.98,
+              "price_max": 1.2,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.95,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.78,
+              "regular_price": 0.95,
+              "promo": true,
+              "unit_price": 1.95,
+              "price_min": 0.78,
+              "price_max": 0.95,
+              "stores": 5
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "277031925",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.94,
+              "regular_price": 1.15,
+              "promo": true,
+              "unit_price": 2.35,
+              "price_min": 0.94,
+              "price_max": 1.15,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 2.5,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 3.025,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "980043624",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.21,
+              "regular_price": 1.21,
+              "promo": false,
+              "unit_price": 3.025,
+              "price_min": 1.21,
+              "price_max": 1.41,
+              "stores": 2
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "163931720",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.3,
+              "regular_price": 1.3,
+              "promo": false,
+              "unit_price": 3.25,
+              "price_min": 1.3,
+              "price_max": 1.63,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "996821243",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.5,
+              "regular_price": 1.5,
+              "promo": false,
+              "unit_price": 3.75,
+              "price_min": 1.5,
+              "price_max": 1.62,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 4,
+          "min_unit_price": 1.92,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 1.92,
+              "price_min": 0.96,
+              "price_max": 0.96,
+              "stores": 2
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 2.725,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 2
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.4,
+              "regular_price": 1.4,
+              "promo": false,
+              "unit_price": 3.7838,
+              "price_min": 1.4,
+              "price_max": 1.4,
+              "stores": 4
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 1.54,
+        "median_unit_price": 2.975,
+        "max_unit_price": 5.6757,
+        "chains": 7,
+        "offers": 27
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.54,
+          "offers": [
+            {
+              "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+              "code": "535504155",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.77,
+              "regular_price": 0.94,
+              "promo": true,
+              "unit_price": 1.54,
+              "price_min": 0.77,
+              "price_max": 0.94,
+              "stores": 3
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО DANONE АКТИВИА 2% 370 Г",
+              "code": "518726536",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1,
+              "regular_price": 1.22,
+              "promo": true,
+              "unit_price": 2.7027,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 79,
+          "min_unit_price": 1.76,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "188963273",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.88,
+              "regular_price": 0.88,
+              "promo": false,
+              "unit_price": 1.76,
+              "price_min": 0.88,
+              "price_max": 1.27,
+              "stores": 63
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "155408035",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 2.6,
+              "price_min": 1.04,
+              "price_max": 1.49,
+              "stores": 79
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "222518511",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.07,
+              "regular_price": 1.07,
+              "promo": false,
+              "unit_price": 2.675,
+              "price_min": 1.07,
+              "price_max": 1.55,
+              "stores": 65
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 21,
+          "min_unit_price": 1.78,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "846952136",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.89,
+              "regular_price": 0.89,
+              "promo": false,
+              "unit_price": 1.78,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 14
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "897284993",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.89,
+              "regular_price": 0.89,
+              "promo": false,
+              "unit_price": 2.225,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 12
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "880507374",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.07,
+              "regular_price": 1.07,
+              "promo": false,
+              "unit_price": 2.675,
+              "price_min": 1.07,
+              "price_max": 1.07,
+              "stores": 16
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 37,
+          "min_unit_price": 2,
+          "offers": [
+            {
+              "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+              "code": "212067824",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 2,
+              "price_min": 1,
+              "price_max": 1.4,
+              "stores": 34
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО ВЕРЕЯ 3,6% 400 Г",
+              "code": "245623062",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.93,
+              "regular_price": 1.14,
+              "promo": true,
+              "unit_price": 2.325,
+              "price_min": 0.93,
+              "price_max": 1.55,
+              "stores": 37
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО ЕЛЕНА 3% 400 Г",
+              "code": "262400681",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.05,
+              "regular_price": 1.05,
+              "promo": false,
+              "unit_price": 2.625,
+              "price_min": 1.05,
+              "price_max": 1.52,
+              "stores": 29
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 14,
+          "min_unit_price": 2.08,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "130507199",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 2.08,
+              "price_min": 1.04,
+              "price_max": 1.45,
+              "stores": 13
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "147284818",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.86,
+              "regular_price": 1.04,
+              "promo": true,
+              "unit_price": 2.15,
+              "price_min": 0.86,
+              "price_max": 1.43,
+              "stores": 14
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "164062437",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.16,
+              "regular_price": 1.16,
+              "promo": false,
+              "unit_price": 2.9,
+              "price_min": 1.16,
+              "price_max": 1.65,
+              "stores": 12
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 30,
+          "min_unit_price": 2.15,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.86,
+              "regular_price": 0.86,
+              "promo": false,
+              "unit_price": 2.15,
+              "price_min": 0.86,
+              "price_max": 0.86,
+              "stores": 30
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 2.5,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 28
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "277031925",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.19,
+              "regular_price": 1.19,
+              "promo": false,
+              "unit_price": 2.975,
+              "price_min": 1.19,
+              "price_max": 1.19,
+              "stores": 25
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 23,
+          "min_unit_price": 2.325,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "980043624",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.93,
+              "regular_price": 1.14,
+              "promo": true,
+              "unit_price": 2.325,
+              "price_min": 0.93,
+              "price_max": 1.42,
+              "stores": 16
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "996821243",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.13,
+              "regular_price": 1.13,
+              "promo": false,
+              "unit_price": 2.825,
+              "price_min": 1.13,
+              "price_max": 1.6,
+              "stores": 23
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "163931720",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.39,
+              "regular_price": 1.39,
+              "promo": false,
+              "unit_price": 3.475,
+              "price_min": 1.39,
+              "price_max": 1.98,
+              "stores": 16
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 29,
+          "min_unit_price": 1.92,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 1.92,
+              "price_min": 0.96,
+              "price_max": 0.96,
+              "stores": 25
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 2.85,
+              "price_min": 1.14,
+              "price_max": 1.14,
+              "stores": 29
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.37,
+              "regular_price": 1.37,
+              "promo": false,
+              "unit_price": 3.7027,
+              "price_min": 1.37,
+              "price_max": 1.37,
+              "stores": 26
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 1.5,
+        "median_unit_price": 2.425,
+        "max_unit_price": 3.5405,
+        "chains": 3,
+        "offers": 11
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.5,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "846952136",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.75,
+              "regular_price": 0.91,
+              "promo": true,
+              "unit_price": 1.5,
+              "price_min": 0.75,
+              "price_max": 0.91,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "897284993",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.89,
+              "regular_price": 0.89,
+              "promo": false,
+              "unit_price": 2.225,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 2
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "947617850",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.9,
+              "regular_price": 1.1,
+              "promo": true,
+              "unit_price": 2.25,
+              "price_min": 0.9,
+              "price_max": 0.9,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.92,
+          "offers": [
+            {
+              "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+              "code": "535504155",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 1.92,
+              "price_min": 0.96,
+              "price_max": 0.96,
+              "stores": 1
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО DANONE АКТИВИА 2% 370 Г",
+              "code": "518726536",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.31,
+              "regular_price": 1.31,
+              "promo": false,
+              "unit_price": 3.5405,
+              "price_min": 1.31,
+              "price_max": 1.31,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 2.2,
+          "offers": [
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.88,
+              "regular_price": 1.07,
+              "promo": true,
+              "unit_price": 2.2,
+              "price_min": 0.88,
+              "price_max": 1.07,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.97,
+              "regular_price": 0.97,
+              "promo": false,
+              "unit_price": 2.425,
+              "price_min": 0.97,
+              "price_max": 0.97,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "277031925",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 2.8,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 1.94,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.97,
+              "regular_price": 0.97,
+              "promo": false,
+              "unit_price": 1.94,
+              "price_min": 0.97,
+              "price_max": 0.97,
+              "stores": 3
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 2.85,
+              "price_min": 1.14,
+              "price_max": 1.14,
+              "stores": 2
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.34,
+              "regular_price": 1.34,
+              "promo": false,
+              "unit_price": 3.6216,
+              "price_min": 1.34,
+              "price_max": 1.34,
+              "stores": 2
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 1.76,
+        "median_unit_price": 2.45,
+        "max_unit_price": 3.775,
+        "chains": 4,
+        "offers": 15
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 1.76,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "846952136",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.88,
+              "regular_price": 0.88,
+              "promo": false,
+              "unit_price": 1.76,
+              "price_min": 0.88,
+              "price_max": 0.88,
+              "stores": 4
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "947617850",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.93,
+              "regular_price": 1.14,
+              "promo": true,
+              "unit_price": 2.325,
+              "price_min": 0.93,
+              "price_max": 1.14,
+              "stores": 4
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "897284993",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 2.45,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.78,
+          "offers": [
+            {
+              "name": "КИСЕЛО МЛЯКО PILOS 3,6% 500 Г",
+              "code": "535504155",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.89,
+              "regular_price": 0.89,
+              "promo": false,
+              "unit_price": 1.78,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 1
+            },
+            {
+              "name": "КИСЕЛО МЛЯКО DANONE АКТИВИА 2% 370 Г",
+              "code": "518726536",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.31,
+              "regular_price": 1.31,
+              "promo": false,
+              "unit_price": 3.5405,
+              "price_min": 1.31,
+              "price_max": 1.31,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.12,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "130507199",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.06,
+              "regular_price": 1.29,
+              "promo": true,
+              "unit_price": 2.12,
+              "price_min": 1.06,
+              "price_max": 1.06,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "113729580",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.22,
+              "regular_price": 1.48,
+              "promo": true,
+              "unit_price": 3.2973,
+              "price_min": 1.22,
+              "price_max": 1.22,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "164062437",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.44,
+              "regular_price": 1.44,
+              "promo": false,
+              "unit_price": 3.6,
+              "price_min": 1.44,
+              "price_max": 1.44,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 2.25,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.9,
+              "regular_price": 0.9,
+              "promo": false,
+              "unit_price": 2.25,
+              "price_min": 0.9,
+              "price_max": 0.9,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.94,
+              "regular_price": 0.94,
+              "promo": false,
+              "unit_price": 2.35,
+              "price_min": 0.94,
+              "price_max": 0.94,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "277031925",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 2.95,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 6,
+          "min_unit_price": 2.18,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 2.18,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 6
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.1,
+              "regular_price": 1.1,
+              "promo": false,
+              "unit_price": 2.75,
+              "price_min": 1.1,
+              "price_max": 1.1,
+              "stores": 4
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.34,
+              "regular_price": 1.34,
+              "promo": false,
+              "unit_price": 3.6216,
+              "price_min": 1.34,
+              "price_max": 1.34,
+              "stores": 4
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 2.08,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 2.08,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.17,
+              "regular_price": 1.17,
+              "promo": false,
+              "unit_price": 2.925,
+              "price_min": 1.17,
+              "price_max": 1.17,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.49,
+              "regular_price": 1.49,
+              "promo": false,
+              "unit_price": 4.027,
+              "price_min": 1.49,
+              "price_max": 1.49,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 2.375,
+        "median_unit_price": 2.6,
+        "max_unit_price": 2.7838,
+        "chains": 1,
+        "offers": 4
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.375,
+          "offers": [
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "327364782",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.95,
+              "regular_price": 0.95,
+              "promo": false,
+              "unit_price": 2.375,
+              "price_min": 0.95,
+              "price_max": 0.95,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Верея 3,6% 400 г",
+              "code": "344142401",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 0.99,
+              "regular_price": 0.99,
+              "promo": false,
+              "unit_price": 2.475,
+              "price_min": 0.99,
+              "price_max": 0.99,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Бор Чвор 3,6% 400 г",
+              "code": "277031925",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 2.725,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 2.04,
+          "offers": [
+            {
+              "name": "Кисело мляко Pilos 3,6% 500 г",
+              "code": "465259764",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 2.04,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Елена 3% 400 г",
+              "code": "515592621",
+              "qty": 0.4,
+              "qty_label": "400 г",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 2.6,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 1
+            },
+            {
+              "name": "Кисело мляко Danone Активиа 2% 370 г",
+              "code": "482037383",
+              "qty": 0.37,
+              "qty_label": "370 г",
+              "price": 1.36,
+              "regular_price": 1.36,
+              "promo": false,
+              "unit_price": 3.6757,
+              "price_min": 1.36,
+              "price_max": 1.36,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "cenitednes-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Цените днес — статичен сайт за сравнение на цени (Next.js static export)",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "prepare-data": "node scripts/prepare-data.mjs",
+    "predev": "node scripts/prepare-data.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/prepare-data.mjs",
+    "build": "next build",
+    "start": "node scripts/serve-out.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "fixture": "node scripts/generate-fixture.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.7",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "eslint": "9.39.5",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,2108 @@
+{
+  "contract_version": 2,
+  "slug": "yaytsa-m",
+  "name": "Яйца размер M",
+  "unit": "pc",
+  "unit_label": "бр.",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 0.216,
+      "median_unit_price": 0.313,
+      "max_unit_price": 0.5383,
+      "chains": 7,
+      "offers": 23
+    },
+    "chains": [
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 66,
+        "min_unit_price": 0.216,
+        "offers": [
+          {
+            "name": "Яйца М 10 бр. подово отглеждане",
+            "code": "559662659",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.16,
+            "regular_price": 2.63,
+            "promo": true,
+            "unit_price": 0.216,
+            "price_min": 2.16,
+            "price_max": 2.87,
+            "stores": 56
+          },
+          {
+            "name": "Яйца Ферма Здраве М 10 бр.",
+            "code": "593217897",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.27,
+            "regular_price": 2.77,
+            "promo": true,
+            "unit_price": 0.227,
+            "price_min": 2.27,
+            "price_max": 3.07,
+            "stores": 58
+          },
+          {
+            "name": "Яйца кокоши M 10 бр. кутия",
+            "code": "576440278",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.29,
+            "regular_price": 2.29,
+            "promo": false,
+            "unit_price": 0.229,
+            "price_min": 2.29,
+            "price_max": 2.59,
+            "stores": 61
+          }
+        ]
+      },
+      {
+        "chain": "metro",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 8,
+        "min_unit_price": 0.22,
+        "offers": [
+          {
+            "name": "ЯЙЦА КОКОШИ M 10 БР. КУТИЯ",
+            "code": "944734787",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.2,
+            "regular_price": 2.68,
+            "promo": true,
+            "unit_price": 0.22,
+            "price_min": 2.2,
+            "price_max": 2.71,
+            "stores": 8
+          },
+          {
+            "name": "ЯЙЦА ФЕРМА ЗДРАВЕ М 10 БР.",
+            "code": "961512406",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.36,
+            "regular_price": 2.88,
+            "promo": true,
+            "unit_price": 0.236,
+            "price_min": 2.36,
+            "price_max": 3.37,
+            "stores": 7
+          },
+          {
+            "name": "ЯЙЦА М 10 БР. ПОДОВО ОТГЛЕЖДАНЕ",
+            "code": "927957168",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.39,
+            "regular_price": 2.92,
+            "promo": true,
+            "unit_price": 0.239,
+            "price_min": 2.39,
+            "price_max": 2.89,
+            "stores": 7
+          }
+        ]
+      },
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 39,
+        "min_unit_price": 0.234,
+        "offers": [
+          {
+            "name": "Яйца М 10 бр. подово отглеждане",
+            "code": "839517886",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.34,
+            "regular_price": 2.85,
+            "promo": true,
+            "unit_price": 0.234,
+            "price_min": 2.34,
+            "price_max": 3.02,
+            "stores": 37
+          },
+          {
+            "name": "Яйца Свежест M 6 бр.",
+            "code": "856295505",
+            "qty": 6,
+            "qty_label": "6 бр.",
+            "price": 1.71,
+            "regular_price": 1.71,
+            "promo": false,
+            "unit_price": 0.285,
+            "price_min": 1.71,
+            "price_max": 1.97,
+            "stores": 32
+          },
+          {
+            "name": "Яйца Ферма Здраве М 10 бр.",
+            "code": "873073124",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.88,
+            "regular_price": 2.88,
+            "promo": false,
+            "unit_price": 0.288,
+            "price_min": 2.88,
+            "price_max": 3.01,
+            "stores": 32
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 95,
+        "min_unit_price": 0.245,
+        "offers": [
+          {
+            "name": "Яйца Ферма Здраве М 10 бр.",
+            "code": "113269223",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.45,
+            "regular_price": 2.99,
+            "promo": true,
+            "unit_price": 0.245,
+            "price_min": 2.45,
+            "price_max": 4.49,
+            "stores": 88
+          },
+          {
+            "name": "Яйца кокоши M 10 бр. кутия",
+            "code": "996491603",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.5,
+            "regular_price": 2.5,
+            "promo": false,
+            "unit_price": 0.25,
+            "price_min": 2.5,
+            "price_max": 3.63,
+            "stores": 95
+          },
+          {
+            "name": "Яйца М 10 бр. подово отглеждане",
+            "code": "979713984",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.96,
+            "regular_price": 2.96,
+            "promo": false,
+            "unit_price": 0.296,
+            "price_min": 2.96,
+            "price_max": 4.22,
+            "stores": 70
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 33,
+        "min_unit_price": 0.254,
+        "offers": [
+          {
+            "name": "Яйца кокоши M 10 бр. кутия",
+            "code": "580336958",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.54,
+            "regular_price": 3.1,
+            "promo": true,
+            "unit_price": 0.254,
+            "price_min": 2.54,
+            "price_max": 4.22,
+            "stores": 32
+          },
+          {
+            "name": "Яйца Свежест M 6 бр.",
+            "code": "546781720",
+            "qty": 6,
+            "qty_label": "6 бр.",
+            "price": 1.61,
+            "regular_price": 1.97,
+            "promo": true,
+            "unit_price": 0.2683,
+            "price_min": 1.61,
+            "price_max": 3.23,
+            "stores": 29
+          },
+          {
+            "name": "Яйца М 10 бр. подово отглеждане",
+            "code": "563559339",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.96,
+            "regular_price": 2.96,
+            "promo": false,
+            "unit_price": 0.296,
+            "price_min": 2.96,
+            "price_max": 4.59,
+            "stores": 30
+          }
+        ]
+      },
+      {
+        "chain": "kome-sva",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 20,
+        "min_unit_price": 0.293,
+        "offers": [
+          {
+            "name": "Яйца кокоши M 10 бр. кутия",
+            "code": "294284752",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.93,
+            "regular_price": 2.93,
+            "promo": false,
+            "unit_price": 0.293,
+            "price_min": 2.93,
+            "price_max": 3.97,
+            "stores": 16
+          },
+          {
+            "name": "Яйца Ферма Здраве М 10 бр.",
+            "code": "311062371",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 3.15,
+            "regular_price": 3.15,
+            "promo": false,
+            "unit_price": 0.315,
+            "price_min": 3.15,
+            "price_max": 4.34,
+            "stores": 20
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 35,
+        "min_unit_price": 0.338,
+        "offers": [
+          {
+            "name": "ЯЙЦА ФЕРМА ЗДРАВЕ М 10 БР.",
+            "code": "240822748",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 3.38,
+            "regular_price": 3.38,
+            "promo": false,
+            "unit_price": 0.338,
+            "price_min": 3.38,
+            "price_max": 4.77,
+            "stores": 31
+          },
+          {
+            "name": "ЯЙЦА СВЕЖЕСТ M 6 БР.",
+            "code": "224045129",
+            "qty": 6,
+            "qty_label": "6 бр.",
+            "price": 2.08,
+            "regular_price": 2.08,
+            "promo": false,
+            "unit_price": 0.3467,
+            "price_min": 2.08,
+            "price_max": 2.95,
+            "stores": 35
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 68,
+        "min_unit_price": 0.276,
+        "offers": [
+          {
+            "name": "Яйца М 10 бр. подово отглеждане",
+            "code": "383309495",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 2.76,
+            "regular_price": 2.76,
+            "promo": false,
+            "unit_price": 0.276,
+            "price_min": 2.76,
+            "price_max": 3.2,
+            "stores": 53
+          },
+          {
+            "name": "Яйца Ферма Здраве М 10 бр.",
+            "code": "416864733",
+            "qty": 10,
+            "qty_label": "10 бр.",
+            "price": 3.05,
+            "regular_price": 3.05,
+            "promo": false,
+            "unit_price": 0.305,
+            "price_min": 3.05,
+            "price_max": 3.49,
+            "stores": 63
+          },
+          {
+            "name": "Яйца Свежест M 6 бр.",
+            "code": "400087114",
+            "qty": 6,
+            "qty_label": "6 бр.",
+            "price": 1.89,
+            "regular_price": 1.89,
+            "promo": false,
+            "unit_price": 0.315,
+            "price_min": 1.89,
+            "price_max": 2.09,
+            "stores": 59
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 0.239,
+        "median_unit_price": 0.295,
+        "max_unit_price": 0.499,
+        "chains": 4,
+        "offers": 15
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.239,
+          "offers": [
+            {
+              "name": "ЯЙЦА М 10 БР. ПОДОВО ОТГЛЕЖДАНЕ",
+              "code": "927957168",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.39,
+              "regular_price": 2.92,
+              "promo": true,
+              "unit_price": 0.239,
+              "price_min": 2.39,
+              "price_max": 2.39,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА КОКОШИ M 10 БР. КУТИЯ",
+              "code": "944734787",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.52,
+              "regular_price": 2.52,
+              "promo": false,
+              "unit_price": 0.252,
+              "price_min": 2.52,
+              "price_max": 2.52,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА СВЕЖЕСТ M 6 БР.",
+              "code": "911179549",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.99,
+              "regular_price": 1.99,
+              "promo": false,
+              "unit_price": 0.3317,
+              "price_min": 1.99,
+              "price_max": 1.99,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 10,
+          "min_unit_price": 0.242,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "593217897",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.42,
+              "regular_price": 2.95,
+              "promo": true,
+              "unit_price": 0.242,
+              "price_min": 2.42,
+              "price_max": 2.95,
+              "stores": 6
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.56,
+              "regular_price": 2.56,
+              "promo": false,
+              "unit_price": 0.256,
+              "price_min": 2.56,
+              "price_max": 2.56,
+              "stores": 9
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.58,
+              "regular_price": 2.58,
+              "promo": false,
+              "unit_price": 0.258,
+              "price_min": 2.58,
+              "price_max": 2.58,
+              "stores": 10
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 0.254,
+          "offers": [
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "580336958",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.54,
+              "regular_price": 3.1,
+              "promo": true,
+              "unit_price": 0.254,
+              "price_min": 2.54,
+              "price_max": 4.05,
+              "stores": 6
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "563559339",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.04,
+              "regular_price": 3.04,
+              "promo": false,
+              "unit_price": 0.304,
+              "price_min": 3.04,
+              "price_max": 4.1,
+              "stores": 4
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "546781720",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2.27,
+              "regular_price": 2.27,
+              "promo": false,
+              "unit_price": 0.3783,
+              "price_min": 2.27,
+              "price_max": 2.98,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 0.297,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "873073124",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.97,
+              "regular_price": 2.97,
+              "promo": false,
+              "unit_price": 0.297,
+              "price_min": 2.97,
+              "price_max": 2.97,
+              "stores": 4
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "839517886",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.02,
+              "regular_price": 3.02,
+              "promo": false,
+              "unit_price": 0.302,
+              "price_min": 3.02,
+              "price_max": 3.02,
+              "stores": 6
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "856295505",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.82,
+              "regular_price": 1.82,
+              "promo": false,
+              "unit_price": 0.3033,
+              "price_min": 1.82,
+              "price_max": 1.82,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 9,
+          "min_unit_price": 0.301,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.01,
+              "regular_price": 3.01,
+              "promo": false,
+              "unit_price": 0.301,
+              "price_min": 3.01,
+              "price_max": 3.01,
+              "stores": 6
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.2,
+              "regular_price": 3.2,
+              "promo": false,
+              "unit_price": 0.32,
+              "price_min": 3.2,
+              "price_max": 3.2,
+              "stores": 9
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2.06,
+              "regular_price": 2.06,
+              "promo": false,
+              "unit_price": 0.3433,
+              "price_min": 2.06,
+              "price_max": 2.06,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 0.229,
+        "median_unit_price": 0.313,
+        "max_unit_price": 0.5083,
+        "chains": 5,
+        "offers": 19
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 11,
+          "min_unit_price": 0.229,
+          "offers": [
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.29,
+              "regular_price": 2.29,
+              "promo": false,
+              "unit_price": 0.229,
+              "price_min": 2.29,
+              "price_max": 2.29,
+              "stores": 7
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.35,
+              "regular_price": 2.87,
+              "promo": true,
+              "unit_price": 0.235,
+              "price_min": 2.35,
+              "price_max": 2.87,
+              "stores": 8
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "593217897",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.01,
+              "regular_price": 3.01,
+              "promo": false,
+              "unit_price": 0.301,
+              "price_min": 3.01,
+              "price_max": 3.01,
+              "stores": 11
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 0.234,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "839517886",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.34,
+              "regular_price": 2.85,
+              "promo": true,
+              "unit_price": 0.234,
+              "price_min": 2.34,
+              "price_max": 2.85,
+              "stores": 8
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "873073124",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.88,
+              "regular_price": 2.88,
+              "promo": false,
+              "unit_price": 0.288,
+              "price_min": 2.88,
+              "price_max": 2.88,
+              "stores": 5
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "856295505",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.79,
+              "regular_price": 1.79,
+              "promo": false,
+              "unit_price": 0.2983,
+              "price_min": 1.79,
+              "price_max": 1.79,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 0.25,
+          "offers": [
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "996491603",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.5,
+              "regular_price": 2.5,
+              "promo": false,
+              "unit_price": 0.25,
+              "price_min": 2.5,
+              "price_max": 3.45,
+              "stores": 6
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "962936365",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.92,
+              "regular_price": 1.92,
+              "promo": false,
+              "unit_price": 0.32,
+              "price_min": 1.92,
+              "price_max": 2.25,
+              "stores": 4
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "979713984",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.38,
+              "regular_price": 3.38,
+              "promo": false,
+              "unit_price": 0.338,
+              "price_min": 3.38,
+              "price_max": 3.79,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.269,
+          "offers": [
+            {
+              "name": "ЯЙЦА КОКОШИ M 10 БР. КУТИЯ",
+              "code": "944734787",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.69,
+              "regular_price": 2.69,
+              "promo": false,
+              "unit_price": 0.269,
+              "price_min": 2.69,
+              "price_max": 2.69,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА М 10 БР. ПОДОВО ОТГЛЕЖДАНЕ",
+              "code": "927957168",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.82,
+              "regular_price": 2.82,
+              "promo": false,
+              "unit_price": 0.282,
+              "price_min": 2.82,
+              "price_max": 2.82,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА СВЕЖЕСТ M 6 БР.",
+              "code": "911179549",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.99,
+              "regular_price": 1.99,
+              "promo": false,
+              "unit_price": 0.3317,
+              "price_min": 1.99,
+              "price_max": 1.99,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 0.308,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "597114577",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.08,
+              "regular_price": 3.75,
+              "promo": true,
+              "unit_price": 0.308,
+              "price_min": 3.08,
+              "price_max": 4.66,
+              "stores": 6
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "580336958",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.14,
+              "regular_price": 3.14,
+              "promo": false,
+              "unit_price": 0.314,
+              "price_min": 3.14,
+              "price_max": 4.03,
+              "stores": 7
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "563559339",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.43,
+              "regular_price": 3.43,
+              "promo": false,
+              "unit_price": 0.343,
+              "price_min": 3.43,
+              "price_max": 4.59,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 10,
+          "min_unit_price": 0.297,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.97,
+              "regular_price": 2.97,
+              "promo": false,
+              "unit_price": 0.297,
+              "price_min": 2.97,
+              "price_max": 2.97,
+              "stores": 10
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.08,
+              "regular_price": 3.08,
+              "promo": false,
+              "unit_price": 0.308,
+              "price_min": 3.08,
+              "price_max": 3.08,
+              "stores": 6
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.92,
+              "regular_price": 1.92,
+              "promo": false,
+              "unit_price": 0.32,
+              "price_min": 1.92,
+              "price_max": 1.92,
+              "stores": 8
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 0.246,
+        "median_unit_price": 0.295,
+        "max_unit_price": 0.467,
+        "chains": 3,
+        "offers": 11
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 0.246,
+          "offers": [
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.46,
+              "regular_price": 2.46,
+              "promo": false,
+              "unit_price": 0.246,
+              "price_min": 2.46,
+              "price_max": 2.46,
+              "stores": 5
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "593217897",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.5,
+              "regular_price": 3.05,
+              "promo": true,
+              "unit_price": 0.25,
+              "price_min": 2.5,
+              "price_max": 3.05,
+              "stores": 4
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.6,
+              "regular_price": 2.6,
+              "promo": false,
+              "unit_price": 0.26,
+              "price_min": 2.6,
+              "price_max": 2.6,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 0.2683,
+          "offers": [
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "546781720",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.61,
+              "regular_price": 1.97,
+              "promo": true,
+              "unit_price": 0.2683,
+              "price_min": 1.61,
+              "price_max": 1.9,
+              "stores": 2
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "580336958",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.3,
+              "regular_price": 3.3,
+              "promo": false,
+              "unit_price": 0.33,
+              "price_min": 3.3,
+              "price_max": 3.94,
+              "stores": 3
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "597114577",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.69,
+              "regular_price": 3.69,
+              "promo": false,
+              "unit_price": 0.369,
+              "price_min": 3.69,
+              "price_max": 4.67,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 0.295,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "839517886",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.95,
+              "regular_price": 2.95,
+              "promo": false,
+              "unit_price": 0.295,
+              "price_min": 2.95,
+              "price_max": 2.95,
+              "stores": 3
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "873073124",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.01,
+              "regular_price": 3.01,
+              "promo": false,
+              "unit_price": 0.301,
+              "price_min": 3.01,
+              "price_max": 3.01,
+              "stores": 3
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "856295505",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.89,
+              "regular_price": 1.89,
+              "promo": false,
+              "unit_price": 0.315,
+              "price_min": 1.89,
+              "price_max": 1.89,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 0.281,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.81,
+              "regular_price": 2.81,
+              "promo": false,
+              "unit_price": 0.281,
+              "price_min": 2.81,
+              "price_max": 2.81,
+              "stores": 3
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2,
+              "regular_price": 2,
+              "promo": false,
+              "unit_price": 0.3333,
+              "price_min": 2,
+              "price_max": 2,
+              "stores": 3
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.42,
+              "regular_price": 3.42,
+              "promo": false,
+              "unit_price": 0.342,
+              "price_min": 3.42,
+              "price_max": 3.42,
+              "stores": 3
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 0.216,
+        "median_unit_price": 0.3283,
+        "max_unit_price": 0.5383,
+        "chains": 7,
+        "offers": 23
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 28,
+          "min_unit_price": 0.216,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.16,
+              "regular_price": 2.63,
+              "promo": true,
+              "unit_price": 0.216,
+              "price_min": 2.16,
+              "price_max": 2.63,
+              "stores": 25
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "542885040",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.49,
+              "regular_price": 1.82,
+              "promo": true,
+              "unit_price": 0.2483,
+              "price_min": 1.49,
+              "price_max": 1.82,
+              "stores": 24
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.59,
+              "regular_price": 2.59,
+              "promo": false,
+              "unit_price": 0.259,
+              "price_min": 2.59,
+              "price_max": 2.59,
+              "stores": 28
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 0.222,
+          "offers": [
+            {
+              "name": "ЯЙЦА КОКОШИ M 10 БР. КУТИЯ",
+              "code": "944734787",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.22,
+              "regular_price": 2.71,
+              "promo": true,
+              "unit_price": 0.222,
+              "price_min": 2.22,
+              "price_max": 2.71,
+              "stores": 4
+            },
+            {
+              "name": "ЯЙЦА М 10 БР. ПОДОВО ОТГЛЕЖДАНЕ",
+              "code": "927957168",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.81,
+              "regular_price": 2.81,
+              "promo": false,
+              "unit_price": 0.281,
+              "price_min": 2.81,
+              "price_max": 2.81,
+              "stores": 3
+            },
+            {
+              "name": "ЯЙЦА ФЕРМА ЗДРАВЕ М 10 БР.",
+              "code": "961512406",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.22,
+              "regular_price": 3.22,
+              "promo": false,
+              "unit_price": 0.322,
+              "price_min": 3.22,
+              "price_max": 3.22,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 89,
+          "min_unit_price": 0.245,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "113269223",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.45,
+              "regular_price": 2.99,
+              "promo": true,
+              "unit_price": 0.245,
+              "price_min": 2.45,
+              "price_max": 4.3,
+              "stores": 83
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "996491603",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.54,
+              "regular_price": 2.54,
+              "promo": false,
+              "unit_price": 0.254,
+              "price_min": 2.54,
+              "price_max": 3.63,
+              "stores": 89
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "979713984",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.96,
+              "regular_price": 2.96,
+              "promo": false,
+              "unit_price": 0.296,
+              "price_min": 2.96,
+              "price_max": 4.22,
+              "stores": 67
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 14,
+          "min_unit_price": 0.261,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "839517886",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.61,
+              "regular_price": 2.61,
+              "promo": false,
+              "unit_price": 0.261,
+              "price_min": 2.61,
+              "price_max": 2.61,
+              "stores": 14
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "873073124",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.92,
+              "regular_price": 2.92,
+              "promo": false,
+              "unit_price": 0.292,
+              "price_min": 2.92,
+              "price_max": 2.92,
+              "stores": 14
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "856295505",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.97,
+              "regular_price": 1.97,
+              "promo": false,
+              "unit_price": 0.3283,
+              "price_min": 1.97,
+              "price_max": 1.97,
+              "stores": 13
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 18,
+          "min_unit_price": 0.293,
+          "offers": [
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "294284752",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.93,
+              "regular_price": 2.93,
+              "promo": false,
+              "unit_price": 0.293,
+              "price_min": 2.93,
+              "price_max": 3.97,
+              "stores": 15
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "311062371",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.17,
+              "regular_price": 3.17,
+              "promo": false,
+              "unit_price": 0.317,
+              "price_min": 3.17,
+              "price_max": 4.34,
+              "stores": 18
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 16,
+          "min_unit_price": 0.296,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "563559339",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.96,
+              "regular_price": 2.96,
+              "promo": false,
+              "unit_price": 0.296,
+              "price_min": 2.96,
+              "price_max": 4.21,
+              "stores": 16
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "580336958",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.04,
+              "regular_price": 3.04,
+              "promo": false,
+              "unit_price": 0.304,
+              "price_min": 3.04,
+              "price_max": 4.22,
+              "stores": 16
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "597114577",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.46,
+              "regular_price": 3.46,
+              "promo": false,
+              "unit_price": 0.346,
+              "price_min": 3.46,
+              "price_max": 4.71,
+              "stores": 15
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 35,
+          "min_unit_price": 0.338,
+          "offers": [
+            {
+              "name": "ЯЙЦА ФЕРМА ЗДРАВЕ М 10 БР.",
+              "code": "240822748",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.38,
+              "regular_price": 3.38,
+              "promo": false,
+              "unit_price": 0.338,
+              "price_min": 3.38,
+              "price_max": 4.77,
+              "stores": 31
+            },
+            {
+              "name": "ЯЙЦА СВЕЖЕСТ M 6 БР.",
+              "code": "224045129",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2.08,
+              "regular_price": 2.08,
+              "promo": false,
+              "unit_price": 0.3467,
+              "price_min": 2.08,
+              "price_max": 2.95,
+              "stores": 35
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 37,
+          "min_unit_price": 0.276,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.76,
+              "regular_price": 2.76,
+              "promo": false,
+              "unit_price": 0.276,
+              "price_min": 2.76,
+              "price_max": 2.76,
+              "stores": 25
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.89,
+              "regular_price": 1.89,
+              "promo": false,
+              "unit_price": 0.315,
+              "price_min": 1.89,
+              "price_max": 1.89,
+              "stores": 33
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.49,
+              "regular_price": 3.49,
+              "promo": false,
+              "unit_price": 0.349,
+              "price_min": 3.49,
+              "price_max": 3.49,
+              "stores": 37
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 0.22,
+        "median_unit_price": 0.2759,
+        "max_unit_price": 0.298,
+        "chains": 3,
+        "offers": 11
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.22,
+          "offers": [
+            {
+              "name": "ЯЙЦА КОКОШИ M 10 БР. КУТИЯ",
+              "code": "944734787",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.2,
+              "regular_price": 2.68,
+              "promo": true,
+              "unit_price": 0.22,
+              "price_min": 2.2,
+              "price_max": 2.2,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА ФЕРМА ЗДРАВЕ М 10 БР.",
+              "code": "961512406",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.36,
+              "regular_price": 2.88,
+              "promo": true,
+              "unit_price": 0.236,
+              "price_min": 2.36,
+              "price_max": 2.36,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА СВЕЖЕСТ M 6 БР.",
+              "code": "911179549",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.51,
+              "regular_price": 1.84,
+              "promo": true,
+              "unit_price": 0.2517,
+              "price_min": 1.51,
+              "price_max": 1.51,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 0.227,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "593217897",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.27,
+              "regular_price": 2.77,
+              "promo": true,
+              "unit_price": 0.227,
+              "price_min": 2.27,
+              "price_max": 2.77,
+              "stores": 3
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.44,
+              "regular_price": 2.44,
+              "promo": false,
+              "unit_price": 0.244,
+              "price_min": 2.44,
+              "price_max": 2.44,
+              "stores": 4
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.75,
+              "regular_price": 2.75,
+              "promo": false,
+              "unit_price": 0.275,
+              "price_min": 2.75,
+              "price_max": 2.75,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 0.285,
+          "offers": [
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "856295505",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.71,
+              "regular_price": 1.71,
+              "promo": false,
+              "unit_price": 0.285,
+              "price_min": 1.71,
+              "price_max": 1.71,
+              "stores": 2
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "873073124",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.93,
+              "regular_price": 2.93,
+              "promo": false,
+              "unit_price": 0.293,
+              "price_min": 2.93,
+              "price_max": 2.93,
+              "stores": 2
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "839517886",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.98,
+              "regular_price": 2.98,
+              "promo": false,
+              "unit_price": 0.298,
+              "price_min": 2.98,
+              "price_max": 2.98,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 2,
+          "min_unit_price": 0.305,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.05,
+              "regular_price": 3.05,
+              "promo": false,
+              "unit_price": 0.305,
+              "price_min": 3.05,
+              "price_max": 3.05,
+              "stores": 2
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.06,
+              "regular_price": 3.06,
+              "promo": false,
+              "unit_price": 0.306,
+              "price_min": 3.06,
+              "price_max": 3.06,
+              "stores": 2
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2.01,
+              "regular_price": 2.01,
+              "promo": false,
+              "unit_price": 0.335,
+              "price_min": 2.01,
+              "price_max": 2.01,
+              "stores": 2
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 0.237,
+        "median_unit_price": 0.292,
+        "max_unit_price": 0.38,
+        "chains": 4,
+        "offers": 13
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 0.237,
+          "offers": [
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.37,
+              "regular_price": 2.37,
+              "promo": false,
+              "unit_price": 0.237,
+              "price_min": 2.37,
+              "price_max": 2.37,
+              "stores": 6
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.55,
+              "regular_price": 2.55,
+              "promo": false,
+              "unit_price": 0.255,
+              "price_min": 2.55,
+              "price_max": 2.55,
+              "stores": 6
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "542885040",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.77,
+              "regular_price": 1.77,
+              "promo": false,
+              "unit_price": 0.295,
+              "price_min": 1.77,
+              "price_max": 1.77,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.24,
+          "offers": [
+            {
+              "name": "ЯЙЦА КОКОШИ M 10 БР. КУТИЯ",
+              "code": "944734787",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.4,
+              "regular_price": 2.4,
+              "promo": false,
+              "unit_price": 0.24,
+              "price_min": 2.4,
+              "price_max": 2.4,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА М 10 БР. ПОДОВО ОТГЛЕЖДАНЕ",
+              "code": "927957168",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.66,
+              "regular_price": 2.66,
+              "promo": false,
+              "unit_price": 0.266,
+              "price_min": 2.66,
+              "price_max": 2.66,
+              "stores": 1
+            },
+            {
+              "name": "ЯЙЦА СВЕЖЕСТ M 6 БР.",
+              "code": "911179549",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.75,
+              "regular_price": 1.75,
+              "promo": false,
+              "unit_price": 0.2917,
+              "price_min": 1.75,
+              "price_max": 1.75,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 0.292,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "839517886",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.92,
+              "regular_price": 2.92,
+              "promo": false,
+              "unit_price": 0.292,
+              "price_min": 2.92,
+              "price_max": 2.92,
+              "stores": 3
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "873073124",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.92,
+              "regular_price": 2.92,
+              "promo": false,
+              "unit_price": 0.292,
+              "price_min": 2.92,
+              "price_max": 2.92,
+              "stores": 4
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "856295505",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.77,
+              "regular_price": 1.77,
+              "promo": false,
+              "unit_price": 0.295,
+              "price_min": 1.77,
+              "price_max": 1.77,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 0.315,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "311062371",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.15,
+              "regular_price": 3.15,
+              "promo": false,
+              "unit_price": 0.315,
+              "price_min": 3.15,
+              "price_max": 3.8,
+              "stores": 2
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "294284752",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.58,
+              "regular_price": 3.58,
+              "promo": false,
+              "unit_price": 0.358,
+              "price_min": 3.58,
+              "price_max": 3.58,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 5,
+          "min_unit_price": 0.315,
+          "offers": [
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.15,
+              "regular_price": 3.15,
+              "promo": false,
+              "unit_price": 0.315,
+              "price_min": 3.15,
+              "price_max": 3.15,
+              "stores": 4
+            },
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.2,
+              "regular_price": 3.2,
+              "promo": false,
+              "unit_price": 0.32,
+              "price_min": 3.2,
+              "price_max": 3.2,
+              "stores": 5
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2.04,
+              "regular_price": 2.04,
+              "promo": false,
+              "unit_price": 0.34,
+              "price_min": 2.04,
+              "price_max": 2.04,
+              "stores": 5
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 0.284,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.84,
+              "regular_price": 2.84,
+              "promo": false,
+              "unit_price": 0.284,
+              "price_min": 2.84,
+              "price_max": 2.84,
+              "stores": 1
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.09,
+              "regular_price": 3.09,
+              "promo": false,
+              "unit_price": 0.309,
+              "price_min": 3.09,
+              "price_max": 3.09,
+              "stores": 1
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 2.09,
+              "regular_price": 2.09,
+              "promo": false,
+              "unit_price": 0.3483,
+              "price_min": 2.09,
+              "price_max": 2.09,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 0.217,
+        "median_unit_price": 0.271,
+        "max_unit_price": 0.3083,
+        "chains": 1,
+        "offers": 4
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.217,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "559662659",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.17,
+              "regular_price": 2.65,
+              "promo": true,
+              "unit_price": 0.217,
+              "price_min": 2.17,
+              "price_max": 2.17,
+              "stores": 1
+            },
+            {
+              "name": "Яйца кокоши M 10 бр. кутия",
+              "code": "576440278",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.59,
+              "regular_price": 2.59,
+              "promo": false,
+              "unit_price": 0.259,
+              "price_min": 2.59,
+              "price_max": 2.59,
+              "stores": 1
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "593217897",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.83,
+              "regular_price": 2.83,
+              "promo": false,
+              "unit_price": 0.283,
+              "price_min": 2.83,
+              "price_max": 2.83,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 0.289,
+          "offers": [
+            {
+              "name": "Яйца М 10 бр. подово отглеждане",
+              "code": "383309495",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 2.89,
+              "regular_price": 2.89,
+              "promo": false,
+              "unit_price": 0.289,
+              "price_min": 2.89,
+              "price_max": 2.89,
+              "stores": 1
+            },
+            {
+              "name": "Яйца Свежест M 6 бр.",
+              "code": "400087114",
+              "qty": 6,
+              "qty_label": "6 бр.",
+              "price": 1.95,
+              "regular_price": 1.95,
+              "promo": false,
+              "unit_price": 0.325,
+              "price_min": 1.95,
+              "price_max": 1.95,
+              "stores": 1
+            },
+            {
+              "name": "Яйца Ферма Здраве М 10 бр.",
+              "code": "416864733",
+              "qty": 10,
+              "qty_label": "10 бр.",
+              "price": 3.41,
+              "regular_price": 3.41,
+              "promo": false,
+              "unit_price": 0.341,
+              "price_min": 3.41,
+              "price_max": 3.41,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

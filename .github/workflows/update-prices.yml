@@ -1,0 +1,81 @@
+name: Update prices
+
+# KZP accepts retailer files until 12:00 Sofia time; the archive appears some time after.
+# 11:30 / 14:00 / 18:00 UTC = 13:30 / 16:00 / 20:00 Sofia (winter). Re-runs are safe: when there is
+# no new archive the job logs "nothing new" and exits 0; nothing is committed.
+# A push that changes the curation config (e.g. the admin page saving review decisions) re-runs the
+# newest processed date so the change shows up on the site within minutes.
+on:
+  schedule:
+    - cron: "30 11 * * *"
+    - cron: "0 14 * * *"
+    - cron: "0 18 * * *"
+  push:
+    branches: [main]
+    paths:
+      - config/review_decisions.json
+      - config/size_overrides.json
+      - config/tracked_groups.json
+  workflow_dispatch:
+    inputs:
+      reprocess:
+        description: "Re-run the newest processed date (apply config / review changes)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: services/ingestion/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r services/ingestion/requirements.txt
+
+      - name: Re-apply config to the newest processed date
+        if: github.event_name == 'push' || inputs.reprocess
+        env:
+          PYTHONPATH: services/ingestion
+          TZ: Europe/Sofia
+        run: python -m cenitednes_ingest site --reprocess
+
+      - name: Build site data from new KZP archive(s)
+        env:
+          PYTHONPATH: services/ingestion
+          TZ: Europe/Sofia
+        # Processes every listed archive newer than data/state/meta.json, oldest first.
+        # Exit 0 when nothing is new; non-zero on download, parse or validation errors.
+        run: python -m cenitednes_ingest site --latest
+
+      - name: Commit and push changes
+        run: |
+          git add -A apps/web/public/data data/history data/state  # -A: also stage files removed by the run
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          msg="data: KZP prices for $(jq -r .data_date apps/web/public/data/index.json)"
+          if [ "${GITHUB_EVENT_NAME}" = "push" ]; then msg="${msg} (config change ${GITHUB_SHA::7})"; fi
+          git commit -m "${msg}"
+          for attempt in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            echo "push attempt ${attempt} failed; retrying"
+            sleep 10
+          done
+          exit 1

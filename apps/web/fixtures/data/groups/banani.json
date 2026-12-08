@@ -1,0 +1,1781 @@
+{
+  "contract_version": 2,
+  "slug": "banani",
+  "name": "Банани",
+  "unit": "kg",
+  "unit_label": "кг",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 1.55,
+      "median_unit_price": 2.48,
+      "max_unit_price": 5,
+      "chains": 6,
+      "offers": 16
+    },
+    "chains": [
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 64,
+        "min_unit_price": 1.55,
+        "offers": [
+          {
+            "name": "Банани кг",
+            "code": "531319970",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.55,
+            "regular_price": 1.89,
+            "promo": true,
+            "unit_price": 1.55,
+            "price_min": 1.55,
+            "price_max": 1.89,
+            "stores": 52
+          },
+          {
+            "name": "Банани Chiquita кг",
+            "code": "514542351",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.86,
+            "regular_price": 2.27,
+            "promo": true,
+            "unit_price": 1.86,
+            "price_min": 1.86,
+            "price_max": 2.4,
+            "stores": 53
+          },
+          {
+            "name": "Банани био 1 кг",
+            "code": "564875208",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.22,
+            "regular_price": 2.71,
+            "promo": true,
+            "unit_price": 2.22,
+            "price_min": 2.22,
+            "price_max": 2.91,
+            "stores": 60
+          }
+        ]
+      },
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 45,
+        "min_unit_price": 1.71,
+        "offers": [
+          {
+            "name": "Банани кг",
+            "code": "444938721",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.71,
+            "regular_price": 1.71,
+            "promo": false,
+            "unit_price": 1.71,
+            "price_min": 1.71,
+            "price_max": 1.95,
+            "stores": 37
+          },
+          {
+            "name": "Банани Chiquita кг",
+            "code": "461716340",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.15,
+            "regular_price": 2.15,
+            "promo": false,
+            "unit_price": 2.15,
+            "price_min": 2.15,
+            "price_max": 2.4,
+            "stores": 37
+          },
+          {
+            "name": "Банани био 1 кг",
+            "code": "478493959",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.26,
+            "regular_price": 2.76,
+            "promo": true,
+            "unit_price": 2.26,
+            "price_min": 2.26,
+            "price_max": 3.05,
+            "stores": 43
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 102,
+        "min_unit_price": 1.77,
+        "offers": [
+          {
+            "name": "Банани кг",
+            "code": "416466772",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.77,
+            "regular_price": 1.77,
+            "promo": false,
+            "unit_price": 1.77,
+            "price_min": 1.77,
+            "price_max": 2.56,
+            "stores": 77
+          },
+          {
+            "name": "Банани Chiquita кг",
+            "code": "399689153",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.01,
+            "regular_price": 2.45,
+            "promo": true,
+            "unit_price": 2.01,
+            "price_min": 2.01,
+            "price_max": 3.47,
+            "stores": 94
+          },
+          {
+            "name": "Банани био 1 кг",
+            "code": "450022010",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.76,
+            "regular_price": 2.76,
+            "promo": false,
+            "unit_price": 2.76,
+            "price_min": 2.76,
+            "price_max": 4.43,
+            "stores": 102
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 40,
+        "min_unit_price": 1.91,
+        "offers": [
+          {
+            "name": "Банани кг",
+            "code": "296908939",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.91,
+            "regular_price": 1.91,
+            "promo": false,
+            "unit_price": 1.91,
+            "price_min": 1.91,
+            "price_max": 3.09,
+            "stores": 38
+          },
+          {
+            "name": "Банани био 1 кг",
+            "code": "330464177",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 3.22,
+            "regular_price": 3.92,
+            "promo": true,
+            "unit_price": 3.22,
+            "price_min": 3.22,
+            "price_max": 5,
+            "stores": 30
+          }
+        ]
+      },
+      {
+        "chain": "kome-sva",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 18,
+        "min_unit_price": 1.93,
+        "offers": [
+          {
+            "name": "Банани Chiquita кг",
+            "code": "419697561",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.93,
+            "regular_price": 2.36,
+            "promo": true,
+            "unit_price": 1.93,
+            "price_min": 1.93,
+            "price_max": 3.06,
+            "stores": 16
+          },
+          {
+            "name": "Банани био 1 кг",
+            "code": "402919942",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.68,
+            "regular_price": 3.28,
+            "promo": true,
+            "unit_price": 2.68,
+            "price_min": 2.68,
+            "price_max": 3.93,
+            "stores": 18
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 34,
+        "min_unit_price": 1.94,
+        "offers": [
+          {
+            "name": "БАНАНИ КГ",
+            "code": "677041834",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.94,
+            "regular_price": 1.94,
+            "promo": false,
+            "unit_price": 1.94,
+            "price_min": 1.94,
+            "price_max": 2.71,
+            "stores": 32
+          },
+          {
+            "name": "БАНАНИ CHIQUITA КГ",
+            "code": "693819453",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.03,
+            "regular_price": 2.47,
+            "promo": true,
+            "unit_price": 2.03,
+            "price_min": 2.03,
+            "price_max": 3.47,
+            "stores": 22
+          },
+          {
+            "name": "БАНАНИ БИО 1 КГ",
+            "code": "710597072",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 3.39,
+            "regular_price": 3.39,
+            "promo": false,
+            "unit_price": 3.39,
+            "price_min": 3.39,
+            "price_max": 4.84,
+            "stores": 34
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 66,
+        "min_unit_price": 1.88,
+        "offers": [
+          {
+            "name": "Банани кг",
+            "code": "629028268",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.88,
+            "regular_price": 1.88,
+            "promo": false,
+            "unit_price": 1.88,
+            "price_min": 1.88,
+            "price_max": 2.15,
+            "stores": 62
+          },
+          {
+            "name": "Банани Chiquita кг",
+            "code": "645805887",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.52,
+            "regular_price": 2.52,
+            "promo": false,
+            "unit_price": 2.52,
+            "price_min": 2.52,
+            "price_max": 2.73,
+            "stores": 59
+          },
+          {
+            "name": "Банани био 1 кг",
+            "code": "662583506",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.83,
+            "regular_price": 2.83,
+            "promo": false,
+            "unit_price": 2.83,
+            "price_min": 2.83,
+            "price_max": 3.27,
+            "stores": 49
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 1.63,
+        "median_unit_price": 2.4,
+        "max_unit_price": 4.09,
+        "chains": 3,
+        "offers": 8
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 9,
+          "min_unit_price": 1.63,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.63,
+              "regular_price": 1.63,
+              "promo": false,
+              "unit_price": 1.63,
+              "price_min": 1.63,
+              "price_max": 1.63,
+              "stores": 8
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.4,
+              "regular_price": 2.4,
+              "promo": false,
+              "unit_price": 2.4,
+              "price_min": 2.4,
+              "price_max": 2.4,
+              "stores": 7
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.65,
+              "regular_price": 2.65,
+              "promo": false,
+              "unit_price": 2.65,
+              "price_min": 2.65,
+              "price_max": 2.65,
+              "stores": 9
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 1.95,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "444938721",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.95,
+              "regular_price": 1.95,
+              "promo": false,
+              "unit_price": 1.95,
+              "price_min": 1.95,
+              "price_max": 1.95,
+              "stores": 6
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "461716340",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.15,
+              "regular_price": 2.15,
+              "promo": false,
+              "unit_price": 2.15,
+              "price_min": 2.15,
+              "price_max": 2.15,
+              "stores": 4
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "478493959",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.75,
+              "regular_price": 2.75,
+              "promo": false,
+              "unit_price": 2.75,
+              "price_min": 2.75,
+              "price_max": 2.75,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 2.19,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "296908939",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.19,
+              "regular_price": 2.19,
+              "promo": false,
+              "unit_price": 2.19,
+              "price_min": 2.19,
+              "price_max": 2.82,
+              "stores": 4
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "330464177",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.25,
+              "regular_price": 3.25,
+              "promo": false,
+              "unit_price": 3.25,
+              "price_min": 3.25,
+              "price_max": 4.09,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 6,
+          "min_unit_price": 2.13,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.13,
+              "regular_price": 2.13,
+              "promo": false,
+              "unit_price": 2.13,
+              "price_min": 2.13,
+              "price_max": 2.13,
+              "stores": 6
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.7,
+              "regular_price": 2.7,
+              "promo": false,
+              "unit_price": 2.7,
+              "price_min": 2.7,
+              "price_max": 2.7,
+              "stores": 5
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.22,
+              "regular_price": 3.22,
+              "promo": false,
+              "unit_price": 3.22,
+              "price_min": 3.22,
+              "price_max": 3.22,
+              "stores": 5
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 1.85,
+        "median_unit_price": 2.26,
+        "max_unit_price": 4.9,
+        "chains": 4,
+        "offers": 11
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 10,
+          "min_unit_price": 1.85,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.85,
+              "regular_price": 1.85,
+              "promo": false,
+              "unit_price": 1.85,
+              "price_min": 1.85,
+              "price_max": 1.85,
+              "stores": 10
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.16,
+              "regular_price": 2.16,
+              "promo": false,
+              "unit_price": 2.16,
+              "price_min": 2.16,
+              "price_max": 2.16,
+              "stores": 8
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.22,
+              "regular_price": 2.71,
+              "promo": true,
+              "unit_price": 2.22,
+              "price_min": 2.22,
+              "price_max": 2.71,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 1.91,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "444938721",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.91,
+              "regular_price": 1.91,
+              "promo": false,
+              "unit_price": 1.91,
+              "price_min": 1.91,
+              "price_max": 1.91,
+              "stores": 8
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "478493959",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.26,
+              "regular_price": 2.76,
+              "promo": true,
+              "unit_price": 2.26,
+              "price_min": 2.26,
+              "price_max": 2.76,
+              "stores": 8
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "461716340",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.4,
+              "regular_price": 2.4,
+              "promo": false,
+              "unit_price": 2.4,
+              "price_min": 2.4,
+              "price_max": 2.4,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.92,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "416466772",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.92,
+              "regular_price": 1.92,
+              "promo": false,
+              "unit_price": 1.92,
+              "price_min": 1.92,
+              "price_max": 2.49,
+              "stores": 4
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "399689153",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.33,
+              "regular_price": 2.33,
+              "promo": false,
+              "unit_price": 2.33,
+              "price_min": 2.33,
+              "price_max": 3.14,
+              "stores": 5
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "450022010",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.15,
+              "regular_price": 3.15,
+              "promo": false,
+              "unit_price": 3.15,
+              "price_min": 3.15,
+              "price_max": 4.43,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 9,
+          "min_unit_price": 2.33,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "296908939",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.33,
+              "regular_price": 2.33,
+              "promo": false,
+              "unit_price": 2.33,
+              "price_min": 2.33,
+              "price_max": 3.09,
+              "stores": 9
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "330464177",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.22,
+              "regular_price": 3.92,
+              "promo": true,
+              "unit_price": 3.22,
+              "price_min": 3.22,
+              "price_max": 4.9,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 9,
+          "min_unit_price": 2.01,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.01,
+              "regular_price": 2.01,
+              "promo": false,
+              "unit_price": 2.01,
+              "price_min": 2.01,
+              "price_max": 2.01,
+              "stores": 7
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.64,
+              "regular_price": 2.64,
+              "promo": false,
+              "unit_price": 2.64,
+              "price_min": 2.64,
+              "price_max": 2.64,
+              "stores": 7
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.17,
+              "regular_price": 3.17,
+              "promo": false,
+              "unit_price": 3.17,
+              "price_min": 3.17,
+              "price_max": 3.17,
+              "stores": 9
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 1.7,
+        "median_unit_price": 2.33,
+        "max_unit_price": 4.64,
+        "chains": 3,
+        "offers": 8
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.7,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.7,
+              "regular_price": 1.7,
+              "promo": false,
+              "unit_price": 1.7,
+              "price_min": 1.7,
+              "price_max": 1.7,
+              "stores": 5
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.33,
+              "regular_price": 2.33,
+              "promo": false,
+              "unit_price": 2.33,
+              "price_min": 2.33,
+              "price_max": 2.33,
+              "stores": 3
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.87,
+              "regular_price": 2.87,
+              "promo": false,
+              "unit_price": 2.87,
+              "price_min": 2.87,
+              "price_max": 2.87,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.71,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "444938721",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.71,
+              "regular_price": 1.71,
+              "promo": false,
+              "unit_price": 1.71,
+              "price_min": 1.71,
+              "price_max": 1.71,
+              "stores": 2
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "461716340",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.19,
+              "regular_price": 2.19,
+              "promo": false,
+              "unit_price": 2.19,
+              "price_min": 2.19,
+              "price_max": 2.19,
+              "stores": 3
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "478493959",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.5,
+              "regular_price": 3.05,
+              "promo": true,
+              "unit_price": 2.5,
+              "price_min": 2.5,
+              "price_max": 2.5,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 2.79,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "296908939",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.79,
+              "regular_price": 2.79,
+              "promo": false,
+              "unit_price": 2.79,
+              "price_min": 2.79,
+              "price_max": 3.08,
+              "stores": 2
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "330464177",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.29,
+              "regular_price": 3.29,
+              "promo": false,
+              "unit_price": 3.29,
+              "price_min": 3.29,
+              "price_max": 4.64,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 4,
+          "min_unit_price": 1.88,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.88,
+              "regular_price": 1.88,
+              "promo": false,
+              "unit_price": 1.88,
+              "price_min": 1.88,
+              "price_max": 1.88,
+              "stores": 4
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.73,
+              "regular_price": 2.73,
+              "promo": false,
+              "unit_price": 2.73,
+              "price_min": 2.73,
+              "price_max": 2.73,
+              "stores": 2
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.03,
+              "regular_price": 3.03,
+              "promo": false,
+              "unit_price": 3.03,
+              "price_min": 3.03,
+              "price_max": 3.03,
+              "stores": 4
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 1.55,
+        "median_unit_price": 2.59,
+        "max_unit_price": 5,
+        "chains": 6,
+        "offers": 16
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 28,
+          "min_unit_price": 1.55,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.55,
+              "regular_price": 1.89,
+              "promo": true,
+              "unit_price": 1.55,
+              "price_min": 1.55,
+              "price_max": 1.89,
+              "stores": 19
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.07,
+              "regular_price": 2.07,
+              "promo": false,
+              "unit_price": 2.07,
+              "price_min": 2.07,
+              "price_max": 2.07,
+              "stores": 24
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.39,
+              "regular_price": 2.91,
+              "promo": true,
+              "unit_price": 2.39,
+              "price_min": 2.39,
+              "price_max": 2.91,
+              "stores": 28
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 20,
+          "min_unit_price": 1.76,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "444938721",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.76,
+              "regular_price": 1.76,
+              "promo": false,
+              "unit_price": 1.76,
+              "price_min": 1.76,
+              "price_max": 1.76,
+              "stores": 15
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "461716340",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.2,
+              "regular_price": 2.2,
+              "promo": false,
+              "unit_price": 2.2,
+              "price_min": 2.2,
+              "price_max": 2.2,
+              "stores": 14
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "478493959",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.8,
+              "regular_price": 2.8,
+              "promo": false,
+              "unit_price": 2.8,
+              "price_min": 2.8,
+              "price_max": 2.8,
+              "stores": 20
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 97,
+          "min_unit_price": 1.77,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "416466772",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.77,
+              "regular_price": 1.77,
+              "promo": false,
+              "unit_price": 1.77,
+              "price_min": 1.77,
+              "price_max": 2.56,
+              "stores": 73
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "399689153",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.01,
+              "regular_price": 2.45,
+              "promo": true,
+              "unit_price": 2.01,
+              "price_min": 2.01,
+              "price_max": 3.47,
+              "stores": 89
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "450022010",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.76,
+              "regular_price": 2.76,
+              "promo": false,
+              "unit_price": 2.76,
+              "price_min": 2.76,
+              "price_max": 3.99,
+              "stores": 97
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 23,
+          "min_unit_price": 1.91,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "296908939",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.91,
+              "regular_price": 1.91,
+              "promo": false,
+              "unit_price": 1.91,
+              "price_min": 1.91,
+              "price_max": 2.77,
+              "stores": 23
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "330464177",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.62,
+              "regular_price": 3.62,
+              "promo": false,
+              "unit_price": 3.62,
+              "price_min": 3.62,
+              "price_max": 5,
+              "stores": 16
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 16,
+          "min_unit_price": 1.93,
+          "offers": [
+            {
+              "name": "Банани Chiquita кг",
+              "code": "419697561",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.93,
+              "regular_price": 2.36,
+              "promo": true,
+              "unit_price": 1.93,
+              "price_min": 1.93,
+              "price_max": 3.06,
+              "stores": 14
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "402919942",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.68,
+              "regular_price": 3.28,
+              "promo": true,
+              "unit_price": 2.68,
+              "price_min": 2.68,
+              "price_max": 3.83,
+              "stores": 16
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 34,
+          "min_unit_price": 1.94,
+          "offers": [
+            {
+              "name": "БАНАНИ КГ",
+              "code": "677041834",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.94,
+              "regular_price": 1.94,
+              "promo": false,
+              "unit_price": 1.94,
+              "price_min": 1.94,
+              "price_max": 2.71,
+              "stores": 32
+            },
+            {
+              "name": "БАНАНИ CHIQUITA КГ",
+              "code": "693819453",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.03,
+              "regular_price": 2.47,
+              "promo": true,
+              "unit_price": 2.03,
+              "price_min": 2.03,
+              "price_max": 3.47,
+              "stores": 22
+            },
+            {
+              "name": "БАНАНИ БИО 1 КГ",
+              "code": "710597072",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.39,
+              "regular_price": 3.39,
+              "promo": false,
+              "unit_price": 3.39,
+              "price_min": 3.39,
+              "price_max": 4.84,
+              "stores": 34
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 37,
+          "min_unit_price": 1.97,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.97,
+              "regular_price": 1.97,
+              "promo": false,
+              "unit_price": 1.97,
+              "price_min": 1.97,
+              "price_max": 1.97,
+              "stores": 37
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.61,
+              "regular_price": 2.61,
+              "promo": false,
+              "unit_price": 2.61,
+              "price_min": 2.61,
+              "price_max": 2.61,
+              "stores": 35
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.27,
+              "regular_price": 3.27,
+              "promo": false,
+              "unit_price": 3.27,
+              "price_min": 3.27,
+              "price_max": 3.27,
+              "stores": 22
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 1.71,
+        "median_unit_price": 2.4,
+        "max_unit_price": 3.05,
+        "chains": 2,
+        "offers": 6
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.71,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "444938721",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.71,
+              "regular_price": 1.71,
+              "promo": false,
+              "unit_price": 1.71,
+              "price_min": 1.71,
+              "price_max": 1.71,
+              "stores": 2
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "461716340",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.4,
+              "regular_price": 2.4,
+              "promo": false,
+              "unit_price": 2.4,
+              "price_min": 2.4,
+              "price_max": 2.4,
+              "stores": 3
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "478493959",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.05,
+              "regular_price": 3.05,
+              "promo": false,
+              "unit_price": 3.05,
+              "price_min": 3.05,
+              "price_max": 3.05,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 1.89,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.89,
+              "regular_price": 1.89,
+              "promo": false,
+              "unit_price": 1.89,
+              "price_min": 1.89,
+              "price_max": 1.89,
+              "stores": 4
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.35,
+              "regular_price": 2.35,
+              "promo": false,
+              "unit_price": 2.35,
+              "price_min": 2.35,
+              "price_max": 2.35,
+              "stores": 3
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.58,
+              "regular_price": 2.58,
+              "promo": false,
+              "unit_price": 2.58,
+              "price_min": 2.58,
+              "price_max": 2.58,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 1.9,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.9,
+              "regular_price": 1.9,
+              "promo": false,
+              "unit_price": 1.9,
+              "price_min": 1.9,
+              "price_max": 1.9,
+              "stores": 3
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.66,
+              "regular_price": 2.66,
+              "promo": false,
+              "unit_price": 2.66,
+              "price_min": 2.66,
+              "price_max": 2.66,
+              "stores": 3
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.88,
+              "regular_price": 2.88,
+              "promo": false,
+              "unit_price": 2.88,
+              "price_min": 2.88,
+              "price_max": 2.88,
+              "stores": 3
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 1.63,
+        "median_unit_price": 2.15,
+        "max_unit_price": 3.93,
+        "chains": 3,
+        "offers": 8
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 1.63,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.63,
+              "regular_price": 1.63,
+              "promo": false,
+              "unit_price": 1.63,
+              "price_min": 1.63,
+              "price_max": 1.63,
+              "stores": 5
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.86,
+              "regular_price": 2.27,
+              "promo": true,
+              "unit_price": 1.86,
+              "price_min": 1.86,
+              "price_max": 2.27,
+              "stores": 7
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.87,
+              "regular_price": 2.87,
+              "promo": false,
+              "unit_price": 2.87,
+              "price_min": 2.87,
+              "price_max": 2.87,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.75,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "444938721",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.75,
+              "regular_price": 1.75,
+              "promo": false,
+              "unit_price": 1.75,
+              "price_min": 1.75,
+              "price_max": 1.75,
+              "stores": 4
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "461716340",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.15,
+              "regular_price": 2.15,
+              "promo": false,
+              "unit_price": 2.15,
+              "price_min": 2.15,
+              "price_max": 2.15,
+              "stores": 5
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "478493959",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.7,
+              "regular_price": 2.7,
+              "promo": false,
+              "unit_price": 2.7,
+              "price_min": 2.7,
+              "price_max": 2.7,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 1.93,
+          "offers": [
+            {
+              "name": "Банани Chiquita кг",
+              "code": "419697561",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.93,
+              "regular_price": 2.35,
+              "promo": true,
+              "unit_price": 1.93,
+              "price_min": 1.93,
+              "price_max": 2.17,
+              "stores": 2
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "402919942",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.88,
+              "regular_price": 3.88,
+              "promo": false,
+              "unit_price": 3.88,
+              "price_min": 3.88,
+              "price_max": 3.93,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 5,
+          "min_unit_price": 1.89,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.89,
+              "regular_price": 1.89,
+              "promo": false,
+              "unit_price": 1.89,
+              "price_min": 1.89,
+              "price_max": 1.89,
+              "stores": 3
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.68,
+              "regular_price": 2.68,
+              "promo": false,
+              "unit_price": 2.68,
+              "price_min": 2.68,
+              "price_max": 2.68,
+              "stores": 5
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3,
+              "regular_price": 3,
+              "promo": false,
+              "unit_price": 3,
+              "price_min": 3,
+              "price_max": 3,
+              "stores": 4
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 1.88,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.88,
+              "regular_price": 1.88,
+              "promo": false,
+              "unit_price": 1.88,
+              "price_min": 1.88,
+              "price_max": 1.88,
+              "stores": 1
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.61,
+              "regular_price": 2.61,
+              "promo": false,
+              "unit_price": 2.61,
+              "price_min": 2.61,
+              "price_max": 2.61,
+              "stores": 1
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.83,
+              "regular_price": 2.83,
+              "promo": false,
+              "unit_price": 2.83,
+              "price_min": 2.83,
+              "price_max": 2.83,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 1.72,
+        "median_unit_price": 2.38,
+        "max_unit_price": 2.77,
+        "chains": 1,
+        "offers": 3
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.72,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "531319970",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.72,
+              "regular_price": 1.72,
+              "promo": false,
+              "unit_price": 1.72,
+              "price_min": 1.72,
+              "price_max": 1.72,
+              "stores": 1
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "514542351",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.38,
+              "regular_price": 2.38,
+              "promo": false,
+              "unit_price": 2.38,
+              "price_min": 2.38,
+              "price_max": 2.38,
+              "stores": 1
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "564875208",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.77,
+              "regular_price": 2.77,
+              "promo": false,
+              "unit_price": 2.77,
+              "price_min": 2.77,
+              "price_max": 2.77,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 2.15,
+          "offers": [
+            {
+              "name": "Банани кг",
+              "code": "629028268",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.15,
+              "regular_price": 2.15,
+              "promo": false,
+              "unit_price": 2.15,
+              "price_min": 2.15,
+              "price_max": 2.15,
+              "stores": 1
+            },
+            {
+              "name": "Банани Chiquita кг",
+              "code": "645805887",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.52,
+              "regular_price": 2.52,
+              "promo": false,
+              "unit_price": 2.52,
+              "price_min": 2.52,
+              "price_max": 2.52,
+              "stores": 1
+            },
+            {
+              "name": "Банани био 1 кг",
+              "code": "662583506",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.92,
+              "regular_price": 2.92,
+              "promo": false,
+              "unit_price": 2.92,
+              "price_min": 2.92,
+              "price_max": 2.92,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

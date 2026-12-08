@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #ffffff;
+  --color-bg2: #f6f8f7;
+  --color-primary: #166534;
+  --color-accent: #23805b;
+  --color-ink: #18211d;
+  --color-muted: #66736d;
+  --color-line: #e5e7eb;
+  --color-control: #66736d; /* borders of form controls: >= 3:1 against white */
+  --color-up: #b91c1c;
+  --color-best: #ecfdf3;
+  /* system font stack: no web-font download, full Cyrillic on every platform */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-size: 1rem;
+  line-height: 1.55;
+  font-feature-settings: "tnum" 0;
+}
+
+/* tabular figures wherever prices line up */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* one consistent, clearly visible focus ring (WCAG 2.4.7 / 2.4.11) */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+a {
+  text-underline-offset: 0.18em;
+}
+
+/* <details> summary arrow that also works in Safari */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details > summary .chev {
+  transition: transform 0.15s ease;
+}
+details[open] > summary .chev {
+  transform: rotate(90deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .best-row {
+    outline: 2px solid CanvasText;
+  }
+}

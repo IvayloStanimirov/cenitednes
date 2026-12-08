@@ -1,0 +1,1873 @@
+{
+  "contract_version": 2,
+  "slug": "domati",
+  "name": "Домати",
+  "unit": "kg",
+  "unit_label": "кг",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 2.21,
+      "median_unit_price": 4.03,
+      "max_unit_price": 8.44,
+      "chains": 6,
+      "offers": 17
+    },
+    "chains": [
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 43,
+        "min_unit_price": 2.21,
+        "offers": [
+          {
+            "name": "Домати червени насипни кг",
+            "code": "654129901",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.21,
+            "regular_price": 2.7,
+            "promo": true,
+            "unit_price": 2.21,
+            "price_min": 2.21,
+            "price_max": 3.1,
+            "stores": 36
+          },
+          {
+            "name": "Домати розови кг",
+            "code": "637352282",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 3.16,
+            "regular_price": 3.85,
+            "promo": true,
+            "unit_price": 3.16,
+            "price_min": 3.16,
+            "price_max": 3.85,
+            "stores": 37
+          },
+          {
+            "name": "Домати чери 250 г",
+            "code": "620574663",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.17,
+            "regular_price": 1.17,
+            "promo": false,
+            "unit_price": 4.68,
+            "price_min": 1.17,
+            "price_max": 1.34,
+            "stores": 40
+          }
+        ]
+      },
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 66,
+        "min_unit_price": 2.26,
+        "offers": [
+          {
+            "name": "Домати червени насипни кг",
+            "code": "882867673",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.26,
+            "regular_price": 2.76,
+            "promo": true,
+            "unit_price": 2.26,
+            "price_min": 2.26,
+            "price_max": 2.98,
+            "stores": 62
+          },
+          {
+            "name": "Домати розови кг",
+            "code": "899645292",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.97,
+            "regular_price": 3.62,
+            "promo": true,
+            "unit_price": 2.97,
+            "price_min": 2.97,
+            "price_max": 3.8,
+            "stores": 56
+          },
+          {
+            "name": "Домати чери 250 г",
+            "code": "849312435",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.04,
+            "regular_price": 1.27,
+            "promo": true,
+            "unit_price": 4.16,
+            "price_min": 1.04,
+            "price_max": 1.27,
+            "stores": 50
+          }
+        ]
+      },
+      {
+        "chain": "metro",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 7,
+        "min_unit_price": 2.42,
+        "offers": [
+          {
+            "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+            "code": "569428206",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.42,
+            "regular_price": 2.95,
+            "promo": true,
+            "unit_price": 2.42,
+            "price_min": 2.42,
+            "price_max": 3.09,
+            "stores": 7
+          },
+          {
+            "name": "ДОМАТИ РОЗОВИ КГ",
+            "code": "586205825",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.89,
+            "regular_price": 3.53,
+            "promo": true,
+            "unit_price": 2.89,
+            "price_min": 2.89,
+            "price_max": 3.81,
+            "stores": 7
+          },
+          {
+            "name": "ДОМАТИ ЧЕРИ 250 Г",
+            "code": "535872968",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.18,
+            "regular_price": 1.18,
+            "promo": false,
+            "unit_price": 4.72,
+            "price_min": 1.18,
+            "price_max": 1.35,
+            "stores": 7
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 83,
+        "min_unit_price": 2.8,
+        "offers": [
+          {
+            "name": "Домати червени насипни кг",
+            "code": "396606491",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.8,
+            "regular_price": 2.8,
+            "promo": false,
+            "unit_price": 2.8,
+            "price_min": 2.8,
+            "price_max": 4.03,
+            "stores": 83
+          },
+          {
+            "name": "Домати чери 250 г",
+            "code": "363051253",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.08,
+            "regular_price": 1.31,
+            "promo": true,
+            "unit_price": 4.32,
+            "price_min": 1.08,
+            "price_max": 1.88,
+            "stores": 79
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 35,
+        "min_unit_price": 3.26,
+        "offers": [
+          {
+            "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+            "code": "514473144",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 3.26,
+            "regular_price": 3.26,
+            "promo": false,
+            "unit_price": 3.26,
+            "price_min": 3.26,
+            "price_max": 4.68,
+            "stores": 25
+          },
+          {
+            "name": "ДОМАТИ РОЗОВИ КГ",
+            "code": "497695525",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 4,
+            "regular_price": 4,
+            "promo": false,
+            "unit_price": 4,
+            "price_min": 4,
+            "price_max": 5.76,
+            "stores": 23
+          },
+          {
+            "name": "ДОМАТИ ЧЕРИ 250 Г",
+            "code": "480917906",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.29,
+            "regular_price": 1.29,
+            "promo": false,
+            "unit_price": 5.16,
+            "price_min": 1.29,
+            "price_max": 1.86,
+            "stores": 35
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 42,
+        "min_unit_price": 3.31,
+        "offers": [
+          {
+            "name": "Домати червени насипни кг",
+            "code": "853475380",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 3.31,
+            "regular_price": 3.31,
+            "promo": false,
+            "unit_price": 3.31,
+            "price_min": 3.31,
+            "price_max": 4.74,
+            "stores": 30
+          },
+          {
+            "name": "Домати розови кг",
+            "code": "870252999",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 4.05,
+            "regular_price": 4.05,
+            "promo": false,
+            "unit_price": 4.05,
+            "price_min": 4.05,
+            "price_max": 6.17,
+            "stores": 32
+          },
+          {
+            "name": "Домати чери 250 г",
+            "code": "819920142",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.5,
+            "regular_price": 1.5,
+            "promo": false,
+            "unit_price": 6,
+            "price_min": 1.5,
+            "price_max": 2.11,
+            "stores": 38
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 62,
+        "min_unit_price": 3.69,
+        "offers": [
+          {
+            "name": "Домати розови кг",
+            "code": "654714658",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 3.69,
+            "regular_price": 3.69,
+            "promo": false,
+            "unit_price": 3.69,
+            "price_min": 3.69,
+            "price_max": 4.17,
+            "stores": 50
+          },
+          {
+            "name": "Домати чери 250 г",
+            "code": "637937039",
+            "qty": 0.25,
+            "qty_label": "250 г",
+            "price": 1.35,
+            "regular_price": 1.35,
+            "promo": false,
+            "unit_price": 5.4,
+            "price_min": 1.35,
+            "price_max": 1.47,
+            "stores": 59
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 2.86,
+        "median_unit_price": 4.04,
+        "max_unit_price": 7.56,
+        "chains": 4,
+        "offers": 12
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 11,
+          "min_unit_price": 2.86,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.86,
+              "regular_price": 2.86,
+              "promo": false,
+              "unit_price": 2.86,
+              "price_min": 2.86,
+              "price_max": 2.86,
+              "stores": 9
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.8,
+              "regular_price": 3.8,
+              "promo": false,
+              "unit_price": 3.8,
+              "price_min": 3.8,
+              "price_max": 3.8,
+              "stores": 6
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.2,
+              "regular_price": 1.2,
+              "promo": false,
+              "unit_price": 4.8,
+              "price_min": 1.2,
+              "price_max": 1.2,
+              "stores": 11
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.89,
+          "offers": [
+            {
+              "name": "ДОМАТИ РОЗОВИ КГ",
+              "code": "586205825",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.89,
+              "regular_price": 3.53,
+              "promo": true,
+              "unit_price": 2.89,
+              "price_min": 2.89,
+              "price_max": 2.89,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+              "code": "569428206",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.09,
+              "regular_price": 3.09,
+              "promo": false,
+              "unit_price": 3.09,
+              "price_min": 3.09,
+              "price_max": 3.09,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ ЧЕРИ 250 Г",
+              "code": "535872968",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.33,
+              "regular_price": 1.33,
+              "promo": false,
+              "unit_price": 5.32,
+              "price_min": 1.33,
+              "price_max": 1.33,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 3.1,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "654129901",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.1,
+              "regular_price": 3.1,
+              "promo": false,
+              "unit_price": 3.1,
+              "price_min": 3.1,
+              "price_max": 3.1,
+              "stores": 5
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "637352282",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.16,
+              "regular_price": 3.85,
+              "promo": true,
+              "unit_price": 3.16,
+              "price_min": 3.16,
+              "price_max": 3.85,
+              "stores": 6
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "620574663",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.17,
+              "regular_price": 1.17,
+              "promo": false,
+              "unit_price": 4.68,
+              "price_min": 1.17,
+              "price_max": 1.17,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 3.64,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "853475380",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.64,
+              "regular_price": 3.64,
+              "promo": false,
+              "unit_price": 3.64,
+              "price_min": 3.64,
+              "price_max": 4.31,
+              "stores": 3
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "870252999",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.29,
+              "regular_price": 4.29,
+              "promo": false,
+              "unit_price": 4.29,
+              "price_min": 4.29,
+              "price_max": 5.84,
+              "stores": 6
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "819920142",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.52,
+              "regular_price": 1.52,
+              "promo": false,
+              "unit_price": 6.08,
+              "price_min": 1.52,
+              "price_max": 1.89,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 8,
+          "min_unit_price": 3.69,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.69,
+              "regular_price": 3.69,
+              "promo": false,
+              "unit_price": 3.69,
+              "price_min": 3.69,
+              "price_max": 3.69,
+              "stores": 8
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.42,
+              "regular_price": 1.42,
+              "promo": false,
+              "unit_price": 5.68,
+              "price_min": 1.42,
+              "price_max": 1.42,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 2.81,
+        "median_unit_price": 3.705,
+        "max_unit_price": 7.44,
+        "chains": 5,
+        "offers": 14
+      },
+      "chains": [
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 2.81,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "396606491",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.81,
+              "regular_price": 2.81,
+              "promo": false,
+              "unit_price": 2.81,
+              "price_min": 2.81,
+              "price_max": 3.71,
+              "stores": 4
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "363051253",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.31,
+              "regular_price": 1.31,
+              "promo": false,
+              "unit_price": 5.24,
+              "price_min": 1.31,
+              "price_max": 1.58,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.82,
+          "offers": [
+            {
+              "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+              "code": "569428206",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.82,
+              "regular_price": 2.82,
+              "promo": false,
+              "unit_price": 2.82,
+              "price_min": 2.82,
+              "price_max": 2.82,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ РОЗОВИ КГ",
+              "code": "586205825",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.78,
+              "regular_price": 3.78,
+              "promo": false,
+              "unit_price": 3.78,
+              "price_min": 3.78,
+              "price_max": 3.78,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ ЧЕРИ 250 Г",
+              "code": "535872968",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 4.72,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 11,
+          "min_unit_price": 2.93,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.93,
+              "regular_price": 2.93,
+              "promo": false,
+              "unit_price": 2.93,
+              "price_min": 2.93,
+              "price_max": 2.93,
+              "stores": 11
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.97,
+              "regular_price": 3.62,
+              "promo": true,
+              "unit_price": 2.97,
+              "price_min": 2.97,
+              "price_max": 3.62,
+              "stores": 11
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 4.72,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 3.08,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "654129901",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.08,
+              "regular_price": 3.08,
+              "promo": false,
+              "unit_price": 3.08,
+              "price_min": 3.08,
+              "price_max": 3.08,
+              "stores": 6
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "637352282",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.66,
+              "regular_price": 3.66,
+              "promo": false,
+              "unit_price": 3.66,
+              "price_min": 3.66,
+              "price_max": 3.66,
+              "stores": 4
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "620574663",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.29,
+              "regular_price": 1.29,
+              "promo": false,
+              "unit_price": 5.16,
+              "price_min": 1.29,
+              "price_max": 1.29,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 3.36,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "853475380",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.36,
+              "regular_price": 3.36,
+              "promo": false,
+              "unit_price": 3.36,
+              "price_min": 3.36,
+              "price_max": 4.27,
+              "stores": 7
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "870252999",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.05,
+              "regular_price": 4.05,
+              "promo": false,
+              "unit_price": 4.05,
+              "price_min": 4.05,
+              "price_max": 5.2,
+              "stores": 8
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "819920142",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.52,
+              "regular_price": 1.52,
+              "promo": false,
+              "unit_price": 6.08,
+              "price_min": 1.52,
+              "price_max": 1.86,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 9,
+          "min_unit_price": 4.17,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.17,
+              "regular_price": 4.17,
+              "promo": false,
+              "unit_price": 4.17,
+              "price_min": 4.17,
+              "price_max": 4.17,
+              "stores": 9
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.41,
+              "regular_price": 1.41,
+              "promo": false,
+              "unit_price": 5.64,
+              "price_min": 1.41,
+              "price_max": 1.41,
+              "stores": 9
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 2.81,
+        "median_unit_price": 3.74,
+        "max_unit_price": 8.44,
+        "chains": 3,
+        "offers": 9
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 2.81,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "654129901",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.81,
+              "regular_price": 2.81,
+              "promo": false,
+              "unit_price": 2.81,
+              "price_min": 2.81,
+              "price_max": 2.81,
+              "stores": 3
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "637352282",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.74,
+              "regular_price": 3.74,
+              "promo": false,
+              "unit_price": 3.74,
+              "price_min": 3.74,
+              "price_max": 3.74,
+              "stores": 2
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "620574663",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.21,
+              "regular_price": 1.21,
+              "promo": false,
+              "unit_price": 4.84,
+              "price_min": 1.21,
+              "price_max": 1.21,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 2.98,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.98,
+              "regular_price": 2.98,
+              "promo": false,
+              "unit_price": 2.98,
+              "price_min": 2.98,
+              "price_max": 2.98,
+              "stores": 5
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.28,
+              "regular_price": 3.28,
+              "promo": false,
+              "unit_price": 3.28,
+              "price_min": 3.28,
+              "price_max": 3.28,
+              "stores": 3
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.22,
+              "regular_price": 1.22,
+              "promo": false,
+              "unit_price": 4.88,
+              "price_min": 1.22,
+              "price_max": 1.22,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 3.64,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "853475380",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.64,
+              "regular_price": 3.64,
+              "promo": false,
+              "unit_price": 3.64,
+              "price_min": 3.64,
+              "price_max": 4.21,
+              "stores": 2
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "870252999",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.77,
+              "regular_price": 4.77,
+              "promo": false,
+              "unit_price": 4.77,
+              "price_min": 4.77,
+              "price_max": 5.39,
+              "stores": 3
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "819920142",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.62,
+              "regular_price": 1.62,
+              "promo": false,
+              "unit_price": 6.48,
+              "price_min": 1.62,
+              "price_max": 2.11,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 3.98,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.98,
+              "regular_price": 3.98,
+              "promo": false,
+              "unit_price": 3.98,
+              "price_min": 3.98,
+              "price_max": 3.98,
+              "stores": 3
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.42,
+              "regular_price": 1.42,
+              "promo": false,
+              "unit_price": 5.68,
+              "price_min": 1.42,
+              "price_max": 1.42,
+              "stores": 2
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 2.43,
+        "median_unit_price": 4.355,
+        "max_unit_price": 8.36,
+        "chains": 6,
+        "offers": 17
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 20,
+          "min_unit_price": 2.43,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "654129901",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.43,
+              "regular_price": 2.96,
+              "promo": true,
+              "unit_price": 2.43,
+              "price_min": 2.43,
+              "price_max": 2.96,
+              "stores": 16
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "637352282",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.48,
+              "regular_price": 3.48,
+              "promo": false,
+              "unit_price": 3.48,
+              "price_min": 3.48,
+              "price_max": 3.48,
+              "stores": 20
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "620574663",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.29,
+              "regular_price": 1.29,
+              "promo": false,
+              "unit_price": 5.16,
+              "price_min": 1.29,
+              "price_max": 1.29,
+              "stores": 19
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 2.72,
+          "offers": [
+            {
+              "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+              "code": "569428206",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.72,
+              "regular_price": 2.72,
+              "promo": false,
+              "unit_price": 2.72,
+              "price_min": 2.72,
+              "price_max": 2.72,
+              "stores": 3
+            },
+            {
+              "name": "ДОМАТИ РОЗОВИ КГ",
+              "code": "586205825",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.68,
+              "regular_price": 3.68,
+              "promo": false,
+              "unit_price": 3.68,
+              "price_min": 3.68,
+              "price_max": 3.68,
+              "stores": 3
+            },
+            {
+              "name": "ДОМАТИ ЧЕРИ 250 Г",
+              "code": "535872968",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.32,
+              "regular_price": 1.32,
+              "promo": false,
+              "unit_price": 5.28,
+              "price_min": 1.32,
+              "price_max": 1.32,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 27,
+          "min_unit_price": 2.78,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.78,
+              "regular_price": 2.78,
+              "promo": false,
+              "unit_price": 2.78,
+              "price_min": 2.78,
+              "price_max": 2.78,
+              "stores": 27
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.7,
+              "regular_price": 3.7,
+              "promo": false,
+              "unit_price": 3.7,
+              "price_min": 3.7,
+              "price_max": 3.7,
+              "stores": 25
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.2,
+              "regular_price": 1.2,
+              "promo": false,
+              "unit_price": 4.8,
+              "price_min": 1.2,
+              "price_max": 1.2,
+              "stores": 17
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 79,
+          "min_unit_price": 2.8,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "396606491",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.8,
+              "regular_price": 2.8,
+              "promo": false,
+              "unit_price": 2.8,
+              "price_min": 2.8,
+              "price_max": 4.03,
+              "stores": 79
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "363051253",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.08,
+              "regular_price": 1.31,
+              "promo": true,
+              "unit_price": 4.32,
+              "price_min": 1.08,
+              "price_max": 1.88,
+              "stores": 75
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 35,
+          "min_unit_price": 3.26,
+          "offers": [
+            {
+              "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+              "code": "514473144",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.26,
+              "regular_price": 3.26,
+              "promo": false,
+              "unit_price": 3.26,
+              "price_min": 3.26,
+              "price_max": 4.68,
+              "stores": 25
+            },
+            {
+              "name": "ДОМАТИ РОЗОВИ КГ",
+              "code": "497695525",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4,
+              "regular_price": 4,
+              "promo": false,
+              "unit_price": 4,
+              "price_min": 4,
+              "price_max": 5.76,
+              "stores": 23
+            },
+            {
+              "name": "ДОМАТИ ЧЕРИ 250 Г",
+              "code": "480917906",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.29,
+              "regular_price": 1.29,
+              "promo": false,
+              "unit_price": 5.16,
+              "price_min": 1.29,
+              "price_max": 1.86,
+              "stores": 35
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 25,
+          "min_unit_price": 3.31,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "853475380",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.31,
+              "regular_price": 3.31,
+              "promo": false,
+              "unit_price": 3.31,
+              "price_min": 3.31,
+              "price_max": 4.74,
+              "stores": 18
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "870252999",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.6,
+              "regular_price": 4.6,
+              "promo": false,
+              "unit_price": 4.6,
+              "price_min": 4.6,
+              "price_max": 6.17,
+              "stores": 15
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "819920142",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.5,
+              "regular_price": 1.5,
+              "promo": false,
+              "unit_price": 6,
+              "price_min": 1.5,
+              "price_max": 2.09,
+              "stores": 25
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 31,
+          "min_unit_price": 3.9,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.9,
+              "regular_price": 3.9,
+              "promo": false,
+              "unit_price": 3.9,
+              "price_min": 3.9,
+              "price_max": 3.9,
+              "stores": 22
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.36,
+              "regular_price": 1.36,
+              "promo": false,
+              "unit_price": 5.44,
+              "price_min": 1.36,
+              "price_max": 1.36,
+              "stores": 31
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 2.65,
+        "median_unit_price": 3.65,
+        "max_unit_price": 5.36,
+        "chains": 3,
+        "offers": 9
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 2.65,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.65,
+              "regular_price": 2.65,
+              "promo": false,
+              "unit_price": 2.65,
+              "price_min": 2.65,
+              "price_max": 2.65,
+              "stores": 3
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.73,
+              "regular_price": 3.73,
+              "promo": false,
+              "unit_price": 3.73,
+              "price_min": 3.73,
+              "price_max": 3.73,
+              "stores": 3
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.04,
+              "regular_price": 1.27,
+              "promo": true,
+              "unit_price": 4.16,
+              "price_min": 1.04,
+              "price_max": 1.27,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.95,
+          "offers": [
+            {
+              "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+              "code": "569428206",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.95,
+              "regular_price": 2.95,
+              "promo": false,
+              "unit_price": 2.95,
+              "price_min": 2.95,
+              "price_max": 2.95,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ РОЗОВИ КГ",
+              "code": "586205825",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.96,
+              "regular_price": 3.61,
+              "promo": true,
+              "unit_price": 2.96,
+              "price_min": 2.96,
+              "price_max": 2.96,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ ЧЕРИ 250 Г",
+              "code": "535872968",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.34,
+              "regular_price": 1.34,
+              "promo": false,
+              "unit_price": 5.36,
+              "price_min": 1.34,
+              "price_max": 1.34,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 3.06,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "654129901",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.06,
+              "regular_price": 3.06,
+              "promo": false,
+              "unit_price": 3.06,
+              "price_min": 3.06,
+              "price_max": 3.06,
+              "stores": 3
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "637352282",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.57,
+              "regular_price": 3.57,
+              "promo": false,
+              "unit_price": 3.57,
+              "price_min": 3.57,
+              "price_max": 3.57,
+              "stores": 2
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "620574663",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.34,
+              "regular_price": 1.34,
+              "promo": false,
+              "unit_price": 5.36,
+              "price_min": 1.34,
+              "price_max": 1.34,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 4.05,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.05,
+              "regular_price": 4.05,
+              "promo": false,
+              "unit_price": 4.05,
+              "price_min": 4.05,
+              "price_max": 4.05,
+              "stores": 2
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.39,
+              "regular_price": 1.39,
+              "promo": false,
+              "unit_price": 5.56,
+              "price_min": 1.39,
+              "price_max": 1.39,
+              "stores": 3
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 2.21,
+        "median_unit_price": 3.51,
+        "max_unit_price": 5.4,
+        "chains": 3,
+        "offers": 9
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 2.21,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "654129901",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.21,
+              "regular_price": 2.7,
+              "promo": true,
+              "unit_price": 2.21,
+              "price_min": 2.21,
+              "price_max": 2.7,
+              "stores": 3
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "637352282",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.51,
+              "regular_price": 3.51,
+              "promo": false,
+              "unit_price": 3.51,
+              "price_min": 3.51,
+              "price_max": 3.51,
+              "stores": 3
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "620574663",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 4.72,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.42,
+          "offers": [
+            {
+              "name": "ДОМАТИ ЧЕРВЕНИ НАСИПНИ КГ",
+              "code": "569428206",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.42,
+              "regular_price": 2.95,
+              "promo": true,
+              "unit_price": 2.42,
+              "price_min": 2.42,
+              "price_max": 2.42,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ РОЗОВИ КГ",
+              "code": "586205825",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.81,
+              "regular_price": 3.81,
+              "promo": false,
+              "unit_price": 3.81,
+              "price_min": 3.81,
+              "price_max": 3.81,
+              "stores": 1
+            },
+            {
+              "name": "ДОМАТИ ЧЕРИ 250 Г",
+              "code": "535872968",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.35,
+              "regular_price": 1.35,
+              "promo": false,
+              "unit_price": 5.4,
+              "price_min": 1.35,
+              "price_max": 1.35,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 2.78,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.78,
+              "regular_price": 2.78,
+              "promo": false,
+              "unit_price": 2.78,
+              "price_min": 2.78,
+              "price_max": 2.78,
+              "stores": 6
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.4,
+              "regular_price": 3.4,
+              "promo": false,
+              "unit_price": 3.4,
+              "price_min": 3.4,
+              "price_max": 3.4,
+              "stores": 7
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.25,
+              "regular_price": 1.25,
+              "promo": false,
+              "unit_price": 5,
+              "price_min": 1.25,
+              "price_max": 1.25,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 6,
+          "min_unit_price": 3.81,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.81,
+              "regular_price": 3.81,
+              "promo": false,
+              "unit_price": 3.81,
+              "price_min": 3.81,
+              "price_max": 3.81,
+              "stores": 4
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.44,
+              "regular_price": 1.44,
+              "promo": false,
+              "unit_price": 5.76,
+              "price_min": 1.44,
+              "price_max": 1.44,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 4.1,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.1,
+              "regular_price": 4.1,
+              "promo": false,
+              "unit_price": 4.1,
+              "price_min": 4.1,
+              "price_max": 4.1,
+              "stores": 1
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.35,
+              "regular_price": 1.35,
+              "promo": false,
+              "unit_price": 5.4,
+              "price_min": 1.35,
+              "price_max": 1.35,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 2.26,
+        "median_unit_price": 3.65,
+        "max_unit_price": 4.68,
+        "chains": 1,
+        "offers": 3
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 2.26,
+          "offers": [
+            {
+              "name": "Домати червени насипни кг",
+              "code": "882867673",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.26,
+              "regular_price": 2.76,
+              "promo": true,
+              "unit_price": 2.26,
+              "price_min": 2.26,
+              "price_max": 2.26,
+              "stores": 1
+            },
+            {
+              "name": "Домати розови кг",
+              "code": "899645292",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 3.65,
+              "regular_price": 3.65,
+              "promo": false,
+              "unit_price": 3.65,
+              "price_min": 3.65,
+              "price_max": 3.65,
+              "stores": 1
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "849312435",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.17,
+              "regular_price": 1.17,
+              "promo": false,
+              "unit_price": 4.68,
+              "price_min": 1.17,
+              "price_max": 1.17,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 4.09,
+          "offers": [
+            {
+              "name": "Домати розови кг",
+              "code": "654714658",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 4.09,
+              "regular_price": 4.09,
+              "promo": false,
+              "unit_price": 4.09,
+              "price_min": 4.09,
+              "price_max": 4.09,
+              "stores": 1
+            },
+            {
+              "name": "Домати чери 250 г",
+              "code": "637937039",
+              "qty": 0.25,
+              "qty_label": "250 г",
+              "price": 1.47,
+              "regular_price": 1.47,
+              "promo": false,
+              "unit_price": 5.88,
+              "price_min": 1.47,
+              "price_max": 1.47,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "_doc": [
+    "Admin decisions on price outliers (written by the /admin page through the GitHub API; hand edits are fine too).",
+    "Key: chain (slug as in the site data) + group (tracked group slug) + code (the retailer's product code).",
+    "decision: approved (show it) | rejected (never show it). unit_price: the unit price the admin saw;",
+    "an approved article whose unit price later moves by more than 25% while still an outlier is reviewed again.",
+    "An outlier without a decision is held back from the site and listed at /admin (see data/README.md)."
+  ],
+  "decisions": []
+}

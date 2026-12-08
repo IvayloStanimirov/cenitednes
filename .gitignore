@@ -1,0 +1,20 @@
+# raw downloaded source files (archived outside git); data/history and data/state ARE tracked
+/data/raw/
+/*.zip
+/*.csv
+/*.xlsx
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# node / next.js (apps/web)
+node_modules/
+.next/
+
+# local env
+.env
+.env.*
+!.env.example

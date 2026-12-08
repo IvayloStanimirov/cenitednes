@@ -1,0 +1,2173 @@
+{
+  "contract_version": 2,
+  "slug": "prasno-mlyako",
+  "name": "Прясно мляко",
+  "unit": "l",
+  "unit_label": "л",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 0.84,
+      "median_unit_price": 1.63,
+      "max_unit_price": 3.13,
+      "chains": 7,
+      "offers": 35
+    },
+    "chains": [
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 42,
+        "min_unit_price": 0.84,
+        "offers": [
+          {
+            "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+            "code": "992491891",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 0.84,
+            "regular_price": 1.03,
+            "promo": true,
+            "unit_price": 0.84,
+            "price_min": 0.84,
+            "price_max": 1.06,
+            "stores": 33
+          },
+          {
+            "name": "Прясно мляко Pilos 3,5% 1 л",
+            "code": "975714272",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 0.87,
+            "regular_price": 1.06,
+            "promo": true,
+            "unit_price": 0.87,
+            "price_min": 0.87,
+            "price_max": 1.17,
+            "stores": 33
+          },
+          {
+            "name": "Прясно мляко Верея 3% 1 л",
+            "code": "109269511",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.19,
+            "regular_price": 1.45,
+            "promo": true,
+            "unit_price": 1.19,
+            "price_min": 1.19,
+            "price_max": 1.53,
+            "stores": 41
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 108,
+        "min_unit_price": 0.91,
+        "offers": [
+          {
+            "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+            "code": "821847718",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 0.91,
+            "regular_price": 1.11,
+            "promo": true,
+            "unit_price": 0.91,
+            "price_min": 0.91,
+            "price_max": 1.56,
+            "stores": 74
+          },
+          {
+            "name": "Прясно мляко Pilos 3,5% 1 л",
+            "code": "838625337",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.14,
+            "regular_price": 1.14,
+            "promo": false,
+            "unit_price": 1.14,
+            "price_min": 1.14,
+            "price_max": 1.63,
+            "stores": 102
+          },
+          {
+            "name": "Прясно мляко Олимпус 3,5% 1 л",
+            "code": "788292480",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.39,
+            "regular_price": 1.69,
+            "promo": true,
+            "unit_price": 1.39,
+            "price_min": 1.39,
+            "price_max": 2.33,
+            "stores": 75
+          }
+        ]
+      },
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 68,
+        "min_unit_price": 0.93,
+        "offers": [
+          {
+            "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+            "code": "754886430",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 0.93,
+            "regular_price": 0.93,
+            "promo": false,
+            "unit_price": 0.93,
+            "price_min": 0.93,
+            "price_max": 1.07,
+            "stores": 46
+          },
+          {
+            "name": "Прясно мляко Верея 3% 1 л",
+            "code": "738108811",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.08,
+            "regular_price": 1.32,
+            "promo": true,
+            "unit_price": 1.08,
+            "price_min": 1.08,
+            "price_max": 1.49,
+            "stores": 55
+          },
+          {
+            "name": "Мляко прясно Маджаров 3% 1 л",
+            "code": "670998335",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.47,
+            "regular_price": 1.79,
+            "promo": true,
+            "unit_price": 1.47,
+            "price_min": 1.47,
+            "price_max": 1.79,
+            "stores": 52
+          }
+        ]
+      },
+      {
+        "chain": "metro",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 7,
+        "min_unit_price": 0.98,
+        "offers": [
+          {
+            "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+            "code": "423411917",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 0.98,
+            "regular_price": 1.2,
+            "promo": true,
+            "unit_price": 0.98,
+            "price_min": 0.98,
+            "price_max": 1.17,
+            "stores": 6
+          },
+          {
+            "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+            "code": "406634298",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.02,
+            "regular_price": 1.02,
+            "promo": false,
+            "unit_price": 1.02,
+            "price_min": 1.02,
+            "price_max": 1.11,
+            "stores": 7
+          },
+          {
+            "name": "ПРЯСНО МЛЯКО ОЛИМПУС 3,5% 1 Л",
+            "code": "373079060",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.34,
+            "regular_price": 1.63,
+            "promo": true,
+            "unit_price": 1.34,
+            "price_min": 1.34,
+            "price_max": 1.76,
+            "stores": 7
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 36,
+        "min_unit_price": 1.08,
+        "offers": [
+          {
+            "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+            "code": "698725055",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.08,
+            "regular_price": 1.08,
+            "promo": false,
+            "unit_price": 1.08,
+            "price_min": 1.08,
+            "price_max": 1.52,
+            "stores": 27
+          },
+          {
+            "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+            "code": "681947436",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.24,
+            "regular_price": 1.24,
+            "promo": false,
+            "unit_price": 1.24,
+            "price_min": 1.24,
+            "price_max": 1.75,
+            "stores": 36
+          },
+          {
+            "name": "ПРЯСНО МЛЯКО ВЕРЕЯ 3% 1 Л",
+            "code": "715502674",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.53,
+            "regular_price": 1.53,
+            "promo": false,
+            "unit_price": 1.53,
+            "price_min": 1.53,
+            "price_max": 2.17,
+            "stores": 25
+          }
+        ]
+      },
+      {
+        "chain": "kome-sva",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 20,
+        "min_unit_price": 1.12,
+        "offers": [
+          {
+            "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+            "code": "232401274",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.12,
+            "regular_price": 1.12,
+            "promo": false,
+            "unit_price": 1.12,
+            "price_min": 1.12,
+            "price_max": 1.54,
+            "stores": 17
+          },
+          {
+            "name": "Прясно мляко Pilos 3,5% 1 л",
+            "code": "249178893",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.23,
+            "regular_price": 1.23,
+            "promo": false,
+            "unit_price": 1.23,
+            "price_min": 1.23,
+            "price_max": 1.75,
+            "stores": 16
+          },
+          {
+            "name": "Прясно мляко Верея 3% 1 л",
+            "code": "282734131",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.42,
+            "regular_price": 1.42,
+            "promo": false,
+            "unit_price": 1.42,
+            "price_min": 1.42,
+            "price_max": 2.05,
+            "stores": 15
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 36,
+        "min_unit_price": 1.16,
+        "offers": [
+          {
+            "name": "Прясно мляко Pilos 3,5% 1 л",
+            "code": "615468979",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.16,
+            "regular_price": 1.42,
+            "promo": true,
+            "unit_price": 1.16,
+            "price_min": 1.16,
+            "price_max": 1.82,
+            "stores": 34
+          },
+          {
+            "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+            "code": "598691360",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.2,
+            "regular_price": 1.2,
+            "promo": false,
+            "unit_price": 1.2,
+            "price_min": 1.2,
+            "price_max": 1.85,
+            "stores": 32
+          },
+          {
+            "name": "Прясно мляко Верея 3% 1 л",
+            "code": "581913741",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.4,
+            "regular_price": 1.71,
+            "promo": true,
+            "unit_price": 1.4,
+            "price_min": 1.4,
+            "price_max": 2.4,
+            "stores": 29
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 72,
+        "min_unit_price": 1.09,
+        "offers": [
+          {
+            "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+            "code": "256949695",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.09,
+            "regular_price": 1.09,
+            "promo": false,
+            "unit_price": 1.09,
+            "price_min": 1.09,
+            "price_max": 1.23,
+            "stores": 55
+          },
+          {
+            "name": "Прясно мляко Pilos 3,5% 1 л",
+            "code": "240172076",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.14,
+            "regular_price": 1.14,
+            "promo": false,
+            "unit_price": 1.14,
+            "price_min": 1.14,
+            "price_max": 1.26,
+            "stores": 54
+          },
+          {
+            "name": "Прясно мляко Верея 3% 1 л",
+            "code": "273727314",
+            "qty": 1,
+            "qty_label": "1 л",
+            "price": 1.57,
+            "regular_price": 1.57,
+            "promo": false,
+            "unit_price": 1.57,
+            "price_min": 1.57,
+            "price_max": 1.78,
+            "stores": 66
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 0.93,
+        "median_unit_price": 1.56,
+        "max_unit_price": 3.06,
+        "chains": 4,
+        "offers": 21
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 0.93,
+          "offers": [
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "975714272",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.93,
+              "regular_price": 1.13,
+              "promo": true,
+              "unit_price": 0.93,
+              "price_min": 0.93,
+              "price_max": 1.13,
+              "stores": 4
+            },
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "992491891",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.01,
+              "regular_price": 1.01,
+              "promo": false,
+              "unit_price": 1.01,
+              "price_min": 1.01,
+              "price_max": 1.01,
+              "stores": 6
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "109269511",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.19,
+              "regular_price": 1.45,
+              "promo": true,
+              "unit_price": 1.19,
+              "price_min": 1.19,
+              "price_max": 1.45,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.98,
+          "offers": [
+            {
+              "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+              "code": "423411917",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.98,
+              "regular_price": 1.2,
+              "promo": true,
+              "unit_price": 0.98,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+              "code": "406634298",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.11,
+              "price_min": 1.11,
+              "price_max": 1.11,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ОЛИМПУС 3,5% 1 Л",
+              "code": "373079060",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.34,
+              "regular_price": 1.63,
+              "promo": true,
+              "unit_price": 1.34,
+              "price_min": 1.34,
+              "price_max": 1.34,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 11,
+          "min_unit_price": 1.02,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 1.02,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 8
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.44,
+              "regular_price": 1.44,
+              "promo": false,
+              "unit_price": 1.44,
+              "price_min": 1.44,
+              "price_max": 1.44,
+              "stores": 11
+            },
+            {
+              "name": "Мляко прясно Маджаров 3% 1 л",
+              "code": "670998335",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.56,
+              "regular_price": 1.56,
+              "promo": false,
+              "unit_price": 1.56,
+              "price_min": 1.56,
+              "price_max": 1.56,
+              "stores": 10
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 1.22,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "598691360",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.22,
+              "regular_price": 1.22,
+              "promo": false,
+              "unit_price": 1.22,
+              "price_min": 1.22,
+              "price_max": 1.64,
+              "stores": 6
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "615468979",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.35,
+              "regular_price": 1.35,
+              "promo": false,
+              "unit_price": 1.35,
+              "price_min": 1.35,
+              "price_max": 1.69,
+              "stores": 5
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "581913741",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.64,
+              "regular_price": 1.64,
+              "promo": false,
+              "unit_price": 1.64,
+              "price_min": 1.64,
+              "price_max": 2.13,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 8,
+          "min_unit_price": 1.19,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.19,
+              "regular_price": 1.19,
+              "promo": false,
+              "unit_price": 1.19,
+              "price_min": 1.19,
+              "price_max": 1.19,
+              "stores": 7
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.24,
+              "regular_price": 1.24,
+              "promo": false,
+              "unit_price": 1.24,
+              "price_min": 1.24,
+              "price_max": 1.24,
+              "stores": 8
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.63,
+              "regular_price": 1.63,
+              "promo": false,
+              "unit_price": 1.63,
+              "price_min": 1.63,
+              "price_max": 1.63,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 0.93,
+        "median_unit_price": 1.66,
+        "max_unit_price": 3.13,
+        "chains": 5,
+        "offers": 26
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 10,
+          "min_unit_price": 0.93,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.93,
+              "regular_price": 0.93,
+              "promo": false,
+              "unit_price": 0.93,
+              "price_min": 0.93,
+              "price_max": 0.93,
+              "stores": 9
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.4,
+              "regular_price": 1.4,
+              "promo": false,
+              "unit_price": 1.4,
+              "price_min": 1.4,
+              "price_max": 1.4,
+              "stores": 8
+            },
+            {
+              "name": "Прясно мляко Олимпус 3,5% 1 л",
+              "code": "721331192",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.48,
+              "regular_price": 1.48,
+              "promo": false,
+              "unit_price": 1.48,
+              "price_min": 1.48,
+              "price_max": 1.48,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 1,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "992491891",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 1,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 5
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "975714272",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 1.09,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 7
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "109269511",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.53,
+              "regular_price": 1.53,
+              "promo": false,
+              "unit_price": 1.53,
+              "price_min": 1.53,
+              "price_max": 1.53,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.04,
+          "offers": [
+            {
+              "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+              "code": "406634298",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 1.04,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+              "code": "423411917",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 1.08,
+              "price_min": 1.08,
+              "price_max": 1.08,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ОЛИМПУС 3,5% 1 Л",
+              "code": "373079060",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.76,
+              "regular_price": 1.76,
+              "promo": false,
+              "unit_price": 1.76,
+              "price_min": 1.76,
+              "price_max": 1.76,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.11,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "821847718",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.11,
+              "price_min": 1.11,
+              "price_max": 1.27,
+              "stores": 5
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "838625337",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.16,
+              "regular_price": 1.16,
+              "promo": false,
+              "unit_price": 1.16,
+              "price_min": 1.16,
+              "price_max": 1.61,
+              "stores": 5
+            },
+            {
+              "name": "Мляко прясно Маджаров 3% 1 л",
+              "code": "872180575",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.41,
+              "regular_price": 1.72,
+              "promo": true,
+              "unit_price": 1.41,
+              "price_min": 1.41,
+              "price_max": 1.97,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 1.29,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "598691360",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.29,
+              "regular_price": 1.29,
+              "promo": false,
+              "unit_price": 1.29,
+              "price_min": 1.29,
+              "price_max": 1.85,
+              "stores": 7
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "615468979",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.42,
+              "regular_price": 1.42,
+              "promo": false,
+              "unit_price": 1.42,
+              "price_min": 1.42,
+              "price_max": 1.82,
+              "stores": 6
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "581913741",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.69,
+              "regular_price": 1.69,
+              "promo": false,
+              "unit_price": 1.69,
+              "price_min": 1.69,
+              "price_max": 2.01,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 9,
+          "min_unit_price": 1.23,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.23,
+              "regular_price": 1.23,
+              "promo": false,
+              "unit_price": 1.23,
+              "price_min": 1.23,
+              "price_max": 1.23,
+              "stores": 6
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.26,
+              "regular_price": 1.26,
+              "promo": false,
+              "unit_price": 1.26,
+              "price_min": 1.26,
+              "price_max": 1.26,
+              "stores": 8
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.63,
+              "regular_price": 1.63,
+              "promo": false,
+              "unit_price": 1.63,
+              "price_min": 1.63,
+              "price_max": 1.63,
+              "stores": 8
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 1,
+        "median_unit_price": 1.62,
+        "max_unit_price": 2.85,
+        "chains": 3,
+        "offers": 16
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "992491891",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 1,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "975714272",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.07,
+              "regular_price": 1.07,
+              "promo": false,
+              "unit_price": 1.07,
+              "price_min": 1.07,
+              "price_max": 1.07,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "109269511",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.42,
+              "regular_price": 1.42,
+              "promo": false,
+              "unit_price": 1.42,
+              "price_min": 1.42,
+              "price_max": 1.42,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.07,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.07,
+              "regular_price": 1.07,
+              "promo": false,
+              "unit_price": 1.07,
+              "price_min": 1.07,
+              "price_max": 1.07,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.48,
+              "regular_price": 1.48,
+              "promo": false,
+              "unit_price": 1.48,
+              "price_min": 1.48,
+              "price_max": 1.48,
+              "stores": 4
+            },
+            {
+              "name": "Мляко прясно Маджаров 3% 1 л",
+              "code": "670998335",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.61,
+              "regular_price": 1.61,
+              "promo": false,
+              "unit_price": 1.61,
+              "price_min": 1.61,
+              "price_max": 1.61,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.3,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "598691360",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.3,
+              "regular_price": 1.3,
+              "promo": false,
+              "unit_price": 1.3,
+              "price_min": 1.3,
+              "price_max": 1.58,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "615468979",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.62,
+              "regular_price": 1.62,
+              "promo": false,
+              "unit_price": 1.62,
+              "price_min": 1.62,
+              "price_max": 1.71,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "581913741",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.65,
+              "regular_price": 1.65,
+              "promo": false,
+              "unit_price": 1.65,
+              "price_min": 1.65,
+              "price_max": 1.91,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 4,
+          "min_unit_price": 1.17,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.17,
+              "regular_price": 1.17,
+              "promo": false,
+              "unit_price": 1.17,
+              "price_min": 1.17,
+              "price_max": 1.17,
+              "stores": 4
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.21,
+              "regular_price": 1.21,
+              "promo": false,
+              "unit_price": 1.21,
+              "price_min": 1.21,
+              "price_max": 1.21,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Олимпус 3,5% 1 л",
+              "code": "290504933",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.76,
+              "regular_price": 1.76,
+              "promo": false,
+              "unit_price": 1.76,
+              "price_min": 1.76,
+              "price_max": 1.76,
+              "stores": 3
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 0.91,
+        "median_unit_price": 1.68,
+        "max_unit_price": 3.06,
+        "chains": 7,
+        "offers": 35
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 17,
+          "min_unit_price": 0.91,
+          "offers": [
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "975714272",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.91,
+              "regular_price": 1.11,
+              "promo": true,
+              "unit_price": 0.91,
+              "price_min": 0.91,
+              "price_max": 1.11,
+              "stores": 14
+            },
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "992491891",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 0.98,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 13
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "109269511",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.48,
+              "regular_price": 1.48,
+              "promo": false,
+              "unit_price": 1.48,
+              "price_min": 1.48,
+              "price_max": 1.48,
+              "stores": 17
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 103,
+          "min_unit_price": 0.91,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "821847718",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.91,
+              "regular_price": 1.11,
+              "promo": true,
+              "unit_price": 0.91,
+              "price_min": 0.91,
+              "price_max": 1.56,
+              "stores": 69
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "838625337",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 1.14,
+              "price_min": 1.14,
+              "price_max": 1.63,
+              "stores": 97
+            },
+            {
+              "name": "Прясно мляко Олимпус 3,5% 1 л",
+              "code": "788292480",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.39,
+              "regular_price": 1.69,
+              "promo": true,
+              "unit_price": 1.39,
+              "price_min": 1.39,
+              "price_max": 2.33,
+              "stores": 70
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 29,
+          "min_unit_price": 0.99,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.99,
+              "regular_price": 0.99,
+              "promo": false,
+              "unit_price": 0.99,
+              "price_min": 0.99,
+              "price_max": 0.99,
+              "stores": 17
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.38,
+              "regular_price": 1.38,
+              "promo": false,
+              "unit_price": 1.38,
+              "price_min": 1.38,
+              "price_max": 1.38,
+              "stores": 20
+            },
+            {
+              "name": "Прясно мляко Олимпус 3,5% 1 л",
+              "code": "721331192",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.69,
+              "regular_price": 1.69,
+              "promo": false,
+              "unit_price": 1.69,
+              "price_min": 1.69,
+              "price_max": 1.69,
+              "stores": 29
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.06,
+          "offers": [
+            {
+              "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+              "code": "423411917",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.06,
+              "regular_price": 1.06,
+              "promo": false,
+              "unit_price": 1.06,
+              "price_min": 1.06,
+              "price_max": 1.06,
+              "stores": 2
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+              "code": "406634298",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.11,
+              "price_min": 1.11,
+              "price_max": 1.11,
+              "stores": 3
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ОЛИМПУС 3,5% 1 Л",
+              "code": "373079060",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.69,
+              "regular_price": 1.69,
+              "promo": false,
+              "unit_price": 1.69,
+              "price_min": 1.69,
+              "price_max": 1.69,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 36,
+          "min_unit_price": 1.08,
+          "offers": [
+            {
+              "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+              "code": "698725055",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 1.08,
+              "price_min": 1.08,
+              "price_max": 1.52,
+              "stores": 27
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+              "code": "681947436",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.24,
+              "regular_price": 1.24,
+              "promo": false,
+              "unit_price": 1.24,
+              "price_min": 1.24,
+              "price_max": 1.75,
+              "stores": 36
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ВЕРЕЯ 3% 1 Л",
+              "code": "715502674",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.53,
+              "regular_price": 1.53,
+              "promo": false,
+              "unit_price": 1.53,
+              "price_min": 1.53,
+              "price_max": 2.17,
+              "stores": 25
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 18,
+          "min_unit_price": 1.12,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "232401274",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.12,
+              "price_min": 1.12,
+              "price_max": 1.54,
+              "stores": 15
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "249178893",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.23,
+              "regular_price": 1.23,
+              "promo": false,
+              "unit_price": 1.23,
+              "price_min": 1.23,
+              "price_max": 1.7,
+              "stores": 14
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "282734131",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.52,
+              "regular_price": 1.52,
+              "promo": false,
+              "unit_price": 1.52,
+              "price_min": 1.52,
+              "price_max": 2.05,
+              "stores": 13
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 20,
+          "min_unit_price": 1.16,
+          "offers": [
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "615468979",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.16,
+              "regular_price": 1.42,
+              "promo": true,
+              "unit_price": 1.16,
+              "price_min": 1.16,
+              "price_max": 1.78,
+              "stores": 20
+            },
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "598691360",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.2,
+              "regular_price": 1.2,
+              "promo": false,
+              "unit_price": 1.2,
+              "price_min": 1.2,
+              "price_max": 1.66,
+              "stores": 17
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "581913741",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.4,
+              "regular_price": 1.71,
+              "promo": true,
+              "unit_price": 1.4,
+              "price_min": 1.4,
+              "price_max": 2.4,
+              "stores": 17
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 40,
+          "min_unit_price": 1.12,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.12,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 29
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 1.14,
+              "price_min": 1.14,
+              "price_max": 1.14,
+              "stores": 27
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.57,
+              "regular_price": 1.57,
+              "promo": false,
+              "unit_price": 1.57,
+              "price_min": 1.57,
+              "price_max": 1.57,
+              "stores": 38
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 0.84,
+        "median_unit_price": 1.61,
+        "max_unit_price": 2.06,
+        "chains": 3,
+        "offers": 15
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 0.84,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "992491891",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.84,
+              "regular_price": 1.03,
+              "promo": true,
+              "unit_price": 0.84,
+              "price_min": 0.84,
+              "price_max": 1.03,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "975714272",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.87,
+              "regular_price": 1.06,
+              "promo": true,
+              "unit_price": 0.87,
+              "price_min": 0.87,
+              "price_max": 0.87,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "109269511",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.38,
+              "regular_price": 1.38,
+              "promo": false,
+              "unit_price": 1.38,
+              "price_min": 1.38,
+              "price_max": 1.38,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 1.05,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.05,
+              "regular_price": 1.05,
+              "promo": false,
+              "unit_price": 1.05,
+              "price_min": 1.05,
+              "price_max": 1.05,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.49,
+              "regular_price": 1.49,
+              "promo": false,
+              "unit_price": 1.49,
+              "price_min": 1.49,
+              "price_max": 1.49,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Олимпус 3,5% 1 л",
+              "code": "721331192",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.61,
+              "regular_price": 1.61,
+              "promo": false,
+              "unit_price": 1.61,
+              "price_min": 1.61,
+              "price_max": 1.61,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.1,
+          "offers": [
+            {
+              "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+              "code": "406634298",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.1,
+              "regular_price": 1.1,
+              "promo": false,
+              "unit_price": 1.1,
+              "price_min": 1.1,
+              "price_max": 1.1,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+              "code": "423411917",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.17,
+              "regular_price": 1.17,
+              "promo": false,
+              "unit_price": 1.17,
+              "price_min": 1.17,
+              "price_max": 1.17,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО ОЛИМПУС 3,5% 1 Л",
+              "code": "373079060",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.69,
+              "regular_price": 1.69,
+              "promo": false,
+              "unit_price": 1.69,
+              "price_min": 1.69,
+              "price_max": 1.69,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 1.09,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 1.09,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 1.18,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.63,
+              "regular_price": 1.63,
+              "promo": false,
+              "unit_price": 1.63,
+              "price_min": 1.63,
+              "price_max": 1.63,
+              "stores": 2
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 0.87,
+        "median_unit_price": 1.47,
+        "max_unit_price": 2.7,
+        "chains": 4,
+        "offers": 20
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 0.87,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "992491891",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.87,
+              "regular_price": 1.06,
+              "promo": true,
+              "unit_price": 0.87,
+              "price_min": 0.87,
+              "price_max": 1.06,
+              "stores": 3
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "975714272",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.96,
+              "regular_price": 1.17,
+              "promo": true,
+              "unit_price": 0.96,
+              "price_min": 0.96,
+              "price_max": 1.17,
+              "stores": 4
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "109269511",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.35,
+              "regular_price": 1.35,
+              "promo": false,
+              "unit_price": 1.35,
+              "price_min": 1.35,
+              "price_max": 1.35,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 1,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 1,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 5
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.08,
+              "regular_price": 1.32,
+              "promo": true,
+              "unit_price": 1.08,
+              "price_min": 1.08,
+              "price_max": 1.32,
+              "stores": 8
+            },
+            {
+              "name": "Мляко прясно Маджаров 3% 1 л",
+              "code": "670998335",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.47,
+              "regular_price": 1.79,
+              "promo": true,
+              "unit_price": 1.47,
+              "price_min": 1.47,
+              "price_max": 1.79,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.02,
+          "offers": [
+            {
+              "name": "ПРЯСНО МЛЯКО ГРОШ UHT 3.2% 1 Л.",
+              "code": "406634298",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 1.02,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО PILOS 3,5% 1 Л",
+              "code": "423411917",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.12,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 1
+            },
+            {
+              "name": "ПРЯСНО МЛЯКО БОЖЕНЦИ 3,6% 1 Л",
+              "code": "440189536",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.56,
+              "regular_price": 1.9,
+              "promo": true,
+              "unit_price": 1.56,
+              "price_min": 1.56,
+              "price_max": 1.56,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 1.4,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "232401274",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.4,
+              "regular_price": 1.4,
+              "promo": false,
+              "unit_price": 1.4,
+              "price_min": 1.4,
+              "price_max": 1.44,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "282734131",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.42,
+              "regular_price": 1.42,
+              "promo": false,
+              "unit_price": 1.42,
+              "price_min": 1.42,
+              "price_max": 1.72,
+              "stores": 2
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "249178893",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.54,
+              "regular_price": 1.54,
+              "promo": false,
+              "unit_price": 1.54,
+              "price_min": 1.54,
+              "price_max": 1.75,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 6,
+          "min_unit_price": 1.12,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.12,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 5
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.18,
+              "regular_price": 1.18,
+              "promo": false,
+              "unit_price": 1.18,
+              "price_min": 1.18,
+              "price_max": 1.18,
+              "stores": 4
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.66,
+              "regular_price": 1.66,
+              "promo": false,
+              "unit_price": 1.66,
+              "price_min": 1.66,
+              "price_max": 1.66,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 1.14,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 1.14,
+              "price_min": 1.14,
+              "price_max": 1.14,
+              "stores": 1
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.16,
+              "regular_price": 1.16,
+              "promo": false,
+              "unit_price": 1.16,
+              "price_min": 1.16,
+              "price_max": 1.16,
+              "stores": 1
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.74,
+              "regular_price": 1.74,
+              "promo": false,
+              "unit_price": 1.74,
+              "price_min": 1.74,
+              "price_max": 1.74,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 0.98,
+        "median_unit_price": 1.43,
+        "max_unit_price": 1.65,
+        "chains": 1,
+        "offers": 4
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.98,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "754886430",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 0.98,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 1
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "738108811",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.3,
+              "regular_price": 1.3,
+              "promo": false,
+              "unit_price": 1.3,
+              "price_min": 1.3,
+              "price_max": 1.3,
+              "stores": 1
+            },
+            {
+              "name": "Прясно мляко Олимпус 3,5% 1 л",
+              "code": "721331192",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.56,
+              "regular_price": 1.56,
+              "promo": false,
+              "unit_price": 1.56,
+              "price_min": 1.56,
+              "price_max": 1.56,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 1.13,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "256949695",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.13,
+              "regular_price": 1.13,
+              "promo": false,
+              "unit_price": 1.13,
+              "price_min": 1.13,
+              "price_max": 1.13,
+              "stores": 1
+            },
+            {
+              "name": "Прясно мляко Pilos 3,5% 1 л",
+              "code": "240172076",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.17,
+              "regular_price": 1.17,
+              "promo": false,
+              "unit_price": 1.17,
+              "price_min": 1.17,
+              "price_max": 1.17,
+              "stores": 1
+            },
+            {
+              "name": "Прясно мляко Верея 3% 1 л",
+              "code": "273727314",
+              "qty": 1,
+              "qty_label": "1 л",
+              "price": 1.63,
+              "regular_price": 1.63,
+              "promo": false,
+              "unit_price": 1.63,
+              "price_min": 1.63,
+              "price_max": 1.63,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

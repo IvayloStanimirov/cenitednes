@@ -1,0 +1,325 @@
+{
+  "contract_version": 2,
+  "generated_at": "2026-12-08T13:35:12+02:00",
+  "data_date": "2026-12-07",
+  "source": {
+    "name": "КЗП — „Колко струва“ (отворени данни)",
+    "url": "https://kolkostruva.bg/opendata"
+  },
+  "groups": [
+    {
+      "slug": "prasno-mlyako",
+      "name": "Прясно мляко",
+      "description": "Прясно мляко 2–3,6 %, 1 л",
+      "category": "Млечни продукти",
+      "category_slug": "mlechni-produkti",
+      "kzp_category": 6,
+      "unit": "l",
+      "unit_label": "л",
+      "national": {
+        "min_unit_price": 0.84,
+        "median_unit_price": 1.63,
+        "chains": 7,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "kiselo-mlyako",
+      "name": "Кисело мляко",
+      "description": "Кисело мляко 2–3,6 % в кофичка 370–500 г",
+      "category": "Млечни продукти",
+      "category_slug": "mlechni-produkti",
+      "kzp_category": 7,
+      "unit": "kg",
+      "unit_label": "кг",
+      "national": {
+        "min_unit_price": 1.5,
+        "median_unit_price": 2.925,
+        "chains": 7,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "byal-hlyab",
+      "name": "Бял хляб",
+      "description": "Бял хляб от 500 г до 1 кг",
+      "category": "Хляб и тестени изделия",
+      "category_slug": "hlyab-i-testeni-izdeliya",
+      "kzp_category": 1,
+      "unit": "kg",
+      "unit_label": "кг",
+      "national": {
+        "min_unit_price": 1.3538,
+        "median_unit_price": 2.0608,
+        "chains": 7,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "yaytsa-m",
+      "name": "Яйца размер M",
+      "description": "Яйца M, 6–10 бр., подово отглеждане",
+      "category": "Яйца",
+      "category_slug": "yaytsa",
+      "kzp_category": 31,
+      "unit": "pc",
+      "unit_label": "бр.",
+      "national": {
+        "min_unit_price": 0.216,
+        "median_unit_price": 0.313,
+        "chains": 7,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "byala-zahar",
+      "name": "Бяла захар",
+      "description": "Бяла захар 1 кг",
+      "category": "Основни храни",
+      "category_slug": "osnovni-hrani",
+      "kzp_category": 38,
+      "unit": "kg",
+      "unit_label": "кг",
+      "national": {
+        "min_unit_price": 0.57,
+        "median_unit_price": 1.025,
+        "chains": 7,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "olio",
+      "name": "Олио слънчогледово",
+      "description": "Олио слънчогледово 1 л",
+      "category": "Основни храни",
+      "category_slug": "osnovni-hrani",
+      "kzp_category": 42,
+      "unit": "l",
+      "unit_label": "л",
+      "national": {
+        "min_unit_price": 1.16,
+        "median_unit_price": 1.78,
+        "chains": 7,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "domati",
+      "name": "Домати",
+      "description": "Домати червени, насипни, 1 кг",
+      "category": "Зеленчуци",
+      "category_slug": "zelenchutsi",
+      "kzp_category": 54,
+      "unit": "kg",
+      "unit_label": "кг",
+      "national": {
+        "min_unit_price": 2.21,
+        "median_unit_price": 4.03,
+        "chains": 6,
+        "cities": 8
+      }
+    },
+    {
+      "slug": "banani",
+      "name": "Банани",
+      "description": "Банани, 1 кг",
+      "category": "Плодове",
+      "category_slug": "plodove",
+      "kzp_category": 52,
+      "unit": "kg",
+      "unit_label": "кг",
+      "national": {
+        "min_unit_price": 1.55,
+        "median_unit_price": 2.48,
+        "chains": 6,
+        "cities": 8
+      }
+    }
+  ],
+  "categories": [
+    {
+      "slug": "mlechni-produkti",
+      "name": "Млечни продукти",
+      "groups": [
+        "prasno-mlyako",
+        "kiselo-mlyako"
+      ]
+    },
+    {
+      "slug": "hlyab-i-testeni-izdeliya",
+      "name": "Хляб и тестени изделия",
+      "groups": [
+        "byal-hlyab"
+      ]
+    },
+    {
+      "slug": "yaytsa",
+      "name": "Яйца",
+      "groups": [
+        "yaytsa-m"
+      ]
+    },
+    {
+      "slug": "osnovni-hrani",
+      "name": "Основни храни",
+      "groups": [
+        "byala-zahar",
+        "olio"
+      ]
+    },
+    {
+      "slug": "plodove",
+      "name": "Плодове",
+      "groups": [
+        "banani"
+      ]
+    },
+    {
+      "slug": "zelenchutsi",
+      "name": "Зеленчуци",
+      "groups": [
+        "domati"
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "ekatte": "68134",
+      "slug": "sofia",
+      "name": "София",
+      "municipality": "SOF46",
+      "region": "София (столица)",
+      "chains": 8,
+      "stores": 280
+    },
+    {
+      "ekatte": "56784",
+      "slug": "plovdiv",
+      "name": "Пловдив",
+      "municipality": "PDV22",
+      "region": "Пловдив",
+      "chains": 6,
+      "stores": 46
+    },
+    {
+      "ekatte": "10135",
+      "slug": "varna",
+      "name": "Варна",
+      "municipality": "VAR06",
+      "region": "Варна",
+      "chains": 5,
+      "stores": 34
+    },
+    {
+      "ekatte": "07079",
+      "slug": "burgas",
+      "name": "Бургас",
+      "municipality": "BGS04",
+      "region": "Бургас",
+      "chains": 5,
+      "stores": 22
+    },
+    {
+      "ekatte": "63427",
+      "slug": "ruse",
+      "name": "Русе",
+      "municipality": "RSE27",
+      "region": "Русе",
+      "chains": 4,
+      "stores": 15
+    },
+    {
+      "ekatte": "68850",
+      "slug": "stara-zagora",
+      "name": "Стара Загора",
+      "municipality": "SZR31",
+      "region": "Стара Загора",
+      "chains": 4,
+      "stores": 11
+    },
+    {
+      "ekatte": "07603",
+      "slug": "byala-rse04",
+      "name": "Бяла",
+      "municipality": "RSE04",
+      "region": "Русе",
+      "chains": 2,
+      "stores": 2
+    },
+    {
+      "ekatte": "07598",
+      "slug": "byala-var05",
+      "name": "Бяла",
+      "municipality": "VAR05",
+      "region": "Варна",
+      "chains": 1,
+      "stores": 1
+    }
+  ],
+  "chains": [
+    {
+      "slug": "lidl",
+      "name": "Lidl",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 71,
+      "cities": 7
+    },
+    {
+      "slug": "kaufland",
+      "name": "Kaufland",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 47,
+      "cities": 6
+    },
+    {
+      "slug": "billa",
+      "name": "BILLA",
+      "data_date": "2026-12-04",
+      "stale": true,
+      "stores": 74,
+      "cities": 8
+    },
+    {
+      "slug": "fantastico",
+      "name": "Фантастико",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 38,
+      "cities": 1
+    },
+    {
+      "slug": "minimart",
+      "name": "Минимарт",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 110,
+      "cities": 2
+    },
+    {
+      "slug": "metro",
+      "name": "METRO",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 8,
+      "cities": 5
+    },
+    {
+      "slug": "t-market",
+      "name": "T Market",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 43,
+      "cities": 4
+    },
+    {
+      "slug": "kome-sva",
+      "name": "Коме СВА",
+      "data_date": "2026-12-07",
+      "stale": false,
+      "stores": 20,
+      "cities": 2
+    }
+  ]
+}

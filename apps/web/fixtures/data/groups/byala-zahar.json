@@ -1,0 +1,1978 @@
+{
+  "contract_version": 2,
+  "slug": "byala-zahar",
+  "name": "Бяла захар",
+  "unit": "kg",
+  "unit_label": "кг",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 0.57,
+      "median_unit_price": 1.025,
+      "max_unit_price": 1.73,
+      "chains": 7,
+      "offers": 23
+    },
+    "chains": [
+      {
+        "chain": "metro",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 8,
+        "min_unit_price": 0.57,
+        "offers": [
+          {
+            "name": "БЯЛА ЗАХАР BELBAKE 1 КГ",
+            "code": "960306627",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.57,
+            "regular_price": 0.69,
+            "promo": true,
+            "unit_price": 0.57,
+            "price_min": 0.57,
+            "price_max": 0.65,
+            "stores": 7
+          },
+          {
+            "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+            "code": "926751389",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.67,
+            "regular_price": 0.82,
+            "promo": true,
+            "unit_price": 0.67,
+            "price_min": 0.67,
+            "price_max": 0.88,
+            "stores": 8
+          },
+          {
+            "name": "ЗАХАР БЯЛА АРО 1 КГ",
+            "code": "977084246",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.71,
+            "regular_price": 0.86,
+            "promo": true,
+            "unit_price": 0.71,
+            "price_min": 0.71,
+            "price_max": 0.93,
+            "stores": 7
+          }
+        ]
+      },
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 42,
+        "min_unit_price": 0.62,
+        "offers": [
+          {
+            "name": "Бяла захар Belbake 1 кг",
+            "code": "306700800",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.62,
+            "regular_price": 0.62,
+            "promo": false,
+            "unit_price": 0.62,
+            "price_min": 0.62,
+            "price_max": 0.71,
+            "stores": 36
+          },
+          {
+            "name": "Захар Захарни заводи 1 кг",
+            "code": "323478419",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.99,
+            "regular_price": 0.99,
+            "promo": false,
+            "unit_price": 0.99,
+            "price_min": 0.99,
+            "price_max": 1.14,
+            "stores": 41
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 106,
+        "min_unit_price": 0.65,
+        "offers": [
+          {
+            "name": "Бяла захар Belbake 1 кг",
+            "code": "197383317",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.65,
+            "regular_price": 0.65,
+            "promo": false,
+            "unit_price": 0.65,
+            "price_min": 0.65,
+            "price_max": 0.92,
+            "stores": 99
+          },
+          {
+            "name": "Захар бяла кристална 1 кг",
+            "code": "163828079",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.81,
+            "regular_price": 0.81,
+            "promo": false,
+            "unit_price": 0.81,
+            "price_min": 0.81,
+            "price_max": 1.17,
+            "stores": 104
+          },
+          {
+            "name": "Захар бяла Аро 1 кг",
+            "code": "214160936",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.89,
+            "regular_price": 0.89,
+            "promo": false,
+            "unit_price": 0.89,
+            "price_min": 0.89,
+            "price_max": 1.31,
+            "stores": 105
+          }
+        ]
+      },
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 61,
+        "min_unit_price": 0.67,
+        "offers": [
+          {
+            "name": "Захар бяла Аро 1 кг",
+            "code": "136682572",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.67,
+            "regular_price": 0.82,
+            "promo": true,
+            "unit_price": 0.67,
+            "price_min": 0.67,
+            "price_max": 0.93,
+            "stores": 59
+          },
+          {
+            "name": "Захар Захарни заводи 1 кг",
+            "code": "103127334",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.95,
+            "regular_price": 0.95,
+            "promo": false,
+            "unit_price": 0.95,
+            "price_min": 0.95,
+            "price_max": 1.09,
+            "stores": 51
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 41,
+        "min_unit_price": 0.74,
+        "offers": [
+          {
+            "name": "Бяла захар Belbake 1 кг",
+            "code": "432583261",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.74,
+            "regular_price": 0.9,
+            "promo": true,
+            "unit_price": 0.74,
+            "price_min": 0.74,
+            "price_max": 1.15,
+            "stores": 38
+          },
+          {
+            "name": "Захар бяла кристална 1 кг",
+            "code": "399028023",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.97,
+            "regular_price": 0.97,
+            "promo": false,
+            "unit_price": 0.97,
+            "price_min": 0.97,
+            "price_max": 1.51,
+            "stores": 31
+          },
+          {
+            "name": "Захар Захарни заводи 1 кг",
+            "code": "415805642",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1,
+            "regular_price": 1.23,
+            "promo": true,
+            "unit_price": 1,
+            "price_min": 1,
+            "price_max": 1.73,
+            "stores": 32
+          }
+        ]
+      },
+      {
+        "chain": "kome-sva",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 18,
+        "min_unit_price": 0.75,
+        "offers": [
+          {
+            "name": "Бяла захар Belbake 1 кг",
+            "code": "768851730",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.75,
+            "regular_price": 0.75,
+            "promo": false,
+            "unit_price": 0.75,
+            "price_min": 0.75,
+            "price_max": 1.05,
+            "stores": 18
+          },
+          {
+            "name": "Захар бяла кристална 1 кг",
+            "code": "802406968",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.83,
+            "regular_price": 1.02,
+            "promo": true,
+            "unit_price": 0.83,
+            "price_min": 0.83,
+            "price_max": 1.4,
+            "stores": 16
+          },
+          {
+            "name": "Захар бяла Аро 1 кг",
+            "code": "785629349",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.89,
+            "regular_price": 1.09,
+            "promo": true,
+            "unit_price": 0.89,
+            "price_min": 0.89,
+            "price_max": 1.33,
+            "stores": 13
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 29,
+        "min_unit_price": 0.88,
+        "offers": [
+          {
+            "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+            "code": "334054271",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.88,
+            "regular_price": 0.88,
+            "promo": false,
+            "unit_price": 0.88,
+            "price_min": 0.88,
+            "price_max": 1.27,
+            "stores": 22
+          },
+          {
+            "name": "ЗАХАР ЗАХАРНИ ЗАВОДИ 1 КГ",
+            "code": "317276652",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.96,
+            "regular_price": 1.18,
+            "promo": true,
+            "unit_price": 0.96,
+            "price_min": 0.96,
+            "price_max": 1.61,
+            "stores": 29
+          },
+          {
+            "name": "ЗАХАР БЯЛА АРО 1 КГ",
+            "code": "283721414",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.98,
+            "regular_price": 0.98,
+            "promo": false,
+            "unit_price": 0.98,
+            "price_min": 0.98,
+            "price_max": 1.35,
+            "stores": 21
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 69,
+        "min_unit_price": 0.69,
+        "offers": [
+          {
+            "name": "Бяла захар Belbake 1 кг",
+            "code": "307330136",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.69,
+            "regular_price": 0.69,
+            "promo": false,
+            "unit_price": 0.69,
+            "price_min": 0.69,
+            "price_max": 0.79,
+            "stores": 63
+          },
+          {
+            "name": "Захар бяла кристална 1 кг",
+            "code": "340885374",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.9,
+            "regular_price": 0.9,
+            "promo": false,
+            "unit_price": 0.9,
+            "price_min": 0.9,
+            "price_max": 1.02,
+            "stores": 57
+          },
+          {
+            "name": "Захар бяла Аро 1 кг",
+            "code": "290552517",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 0.99,
+            "regular_price": 0.99,
+            "promo": false,
+            "unit_price": 0.99,
+            "price_min": 0.99,
+            "price_max": 1.14,
+            "stores": 55
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 0.62,
+        "median_unit_price": 0.95,
+        "max_unit_price": 1.73,
+        "chains": 4,
+        "offers": 12
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 0.62,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "306700800",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.62,
+              "regular_price": 0.62,
+              "promo": false,
+              "unit_price": 0.62,
+              "price_min": 0.62,
+              "price_max": 0.62,
+              "stores": 4
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "323478419",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 1.02,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.63,
+          "offers": [
+            {
+              "name": "БЯЛА ЗАХАР BELBAKE 1 КГ",
+              "code": "960306627",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.63,
+              "regular_price": 0.63,
+              "promo": false,
+              "unit_price": 0.63,
+              "price_min": 0.63,
+              "price_max": 0.63,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА АРО 1 КГ",
+              "code": "977084246",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.71,
+              "regular_price": 0.86,
+              "promo": true,
+              "unit_price": 0.71,
+              "price_min": 0.71,
+              "price_max": 0.71,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+              "code": "926751389",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.88,
+              "regular_price": 0.88,
+              "promo": false,
+              "unit_price": 0.88,
+              "price_min": 0.88,
+              "price_max": 0.88,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 11,
+          "min_unit_price": 0.71,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.71,
+              "regular_price": 0.87,
+              "promo": true,
+              "unit_price": 0.71,
+              "price_min": 0.71,
+              "price_max": 0.87,
+              "stores": 11
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.95,
+              "regular_price": 0.95,
+              "promo": false,
+              "unit_price": 0.95,
+              "price_min": 0.95,
+              "price_max": 0.95,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 0.79,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "432583261",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.79,
+              "regular_price": 0.79,
+              "promo": false,
+              "unit_price": 0.79,
+              "price_min": 0.79,
+              "price_max": 1.06,
+              "stores": 5
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "399028023",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.97,
+              "regular_price": 0.97,
+              "promo": false,
+              "unit_price": 0.97,
+              "price_min": 0.97,
+              "price_max": 1.29,
+              "stores": 5
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "449360880",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 1.14,
+              "price_min": 1.14,
+              "price_max": 1.5,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 8,
+          "min_unit_price": 0.77,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.77,
+              "regular_price": 0.77,
+              "promo": false,
+              "unit_price": 0.77,
+              "price_min": 0.77,
+              "price_max": 0.77,
+              "stores": 5
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.91,
+              "regular_price": 0.91,
+              "promo": false,
+              "unit_price": 0.91,
+              "price_min": 0.91,
+              "price_max": 0.91,
+              "stores": 8
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 1.04,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 0.57,
+        "median_unit_price": 1.04,
+        "max_unit_price": 1.71,
+        "chains": 5,
+        "offers": 16
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.57,
+          "offers": [
+            {
+              "name": "БЯЛА ЗАХАР BELBAKE 1 КГ",
+              "code": "960306627",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.57,
+              "regular_price": 0.69,
+              "promo": true,
+              "unit_price": 0.57,
+              "price_min": 0.57,
+              "price_max": 0.57,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+              "code": "926751389",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.67,
+              "regular_price": 0.82,
+              "promo": true,
+              "unit_price": 0.67,
+              "price_min": 0.67,
+              "price_max": 0.67,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР ЗАХАРНИ ЗАВОДИ 1 КГ",
+              "code": "943529008",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.89,
+              "regular_price": 1.08,
+              "promo": true,
+              "unit_price": 0.89,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 9,
+          "min_unit_price": 0.67,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.67,
+              "regular_price": 0.82,
+              "promo": true,
+              "unit_price": 0.67,
+              "price_min": 0.67,
+              "price_max": 0.82,
+              "stores": 9
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 1.04,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 7,
+          "min_unit_price": 0.7,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "306700800",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.7,
+              "regular_price": 0.7,
+              "promo": false,
+              "unit_price": 0.7,
+              "price_min": 0.7,
+              "price_max": 0.7,
+              "stores": 6
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "323478419",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.99,
+              "regular_price": 0.99,
+              "promo": false,
+              "unit_price": 0.99,
+              "price_min": 0.99,
+              "price_max": 0.99,
+              "stores": 7
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 0.72,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "197383317",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.72,
+              "regular_price": 0.72,
+              "promo": false,
+              "unit_price": 0.72,
+              "price_min": 0.72,
+              "price_max": 0.86,
+              "stores": 4
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "163828079",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.94,
+              "regular_price": 0.94,
+              "promo": false,
+              "unit_price": 0.94,
+              "price_min": 0.94,
+              "price_max": 1.17,
+              "stores": 3
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "214160936",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.03,
+              "regular_price": 1.03,
+              "promo": false,
+              "unit_price": 1.03,
+              "price_min": 1.03,
+              "price_max": 1.31,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 9,
+          "min_unit_price": 0.88,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "432583261",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.88,
+              "regular_price": 0.88,
+              "promo": false,
+              "unit_price": 0.88,
+              "price_min": 0.88,
+              "price_max": 1.15,
+              "stores": 7
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "415805642",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1,
+              "regular_price": 1.23,
+              "promo": true,
+              "unit_price": 1,
+              "price_min": 1,
+              "price_max": 1.71,
+              "stores": 7
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "399028023",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 1.08,
+              "price_min": 1.08,
+              "price_max": 1.51,
+              "stores": 9
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 10,
+          "min_unit_price": 0.73,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.73,
+              "regular_price": 0.73,
+              "promo": false,
+              "unit_price": 0.73,
+              "price_min": 0.73,
+              "price_max": 0.73,
+              "stores": 10
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 0.98,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 7
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.12,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 10
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 0.71,
+        "median_unit_price": 1.09,
+        "max_unit_price": 1.56,
+        "chains": 3,
+        "offers": 8
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 0.71,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "306700800",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.71,
+              "regular_price": 0.71,
+              "promo": false,
+              "unit_price": 0.71,
+              "price_min": 0.71,
+              "price_max": 0.71,
+              "stores": 2
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "323478419",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.1,
+              "regular_price": 1.1,
+              "promo": false,
+              "unit_price": 1.1,
+              "price_min": 1.1,
+              "price_max": 1.1,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 0.74,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "432583261",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.74,
+              "regular_price": 0.9,
+              "promo": true,
+              "unit_price": 0.74,
+              "price_min": 0.74,
+              "price_max": 0.93,
+              "stores": 2
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "399028023",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.19,
+              "regular_price": 1.19,
+              "promo": false,
+              "unit_price": 1.19,
+              "price_min": 1.19,
+              "price_max": 1.24,
+              "stores": 2
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "415805642",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.38,
+              "regular_price": 1.38,
+              "promo": false,
+              "unit_price": 1.38,
+              "price_min": 1.38,
+              "price_max": 1.49,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 0.93,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.93,
+              "regular_price": 0.93,
+              "promo": false,
+              "unit_price": 0.93,
+              "price_min": 0.93,
+              "price_max": 0.93,
+              "stores": 4
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 1.09,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 4,
+          "min_unit_price": 0.72,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.72,
+              "regular_price": 0.72,
+              "promo": false,
+              "unit_price": 0.72,
+              "price_min": 0.72,
+              "price_max": 0.72,
+              "stores": 4
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 1.02,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 3
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.11,
+              "price_min": 1.11,
+              "price_max": 1.11,
+              "stores": 4
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 0.64,
+        "median_unit_price": 1.05,
+        "max_unit_price": 1.72,
+        "chains": 7,
+        "offers": 23
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 0.64,
+          "offers": [
+            {
+              "name": "БЯЛА ЗАХАР BELBAKE 1 КГ",
+              "code": "960306627",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.64,
+              "regular_price": 0.64,
+              "promo": false,
+              "unit_price": 0.64,
+              "price_min": 0.64,
+              "price_max": 0.64,
+              "stores": 3
+            },
+            {
+              "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+              "code": "926751389",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.85,
+              "regular_price": 0.85,
+              "promo": false,
+              "unit_price": 0.85,
+              "price_min": 0.85,
+              "price_max": 0.85,
+              "stores": 4
+            },
+            {
+              "name": "ЗАХАР БЯЛА АРО 1 КГ",
+              "code": "977084246",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.87,
+              "regular_price": 0.87,
+              "promo": false,
+              "unit_price": 0.87,
+              "price_min": 0.87,
+              "price_max": 0.87,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 101,
+          "min_unit_price": 0.65,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "197383317",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.65,
+              "regular_price": 0.65,
+              "promo": false,
+              "unit_price": 0.65,
+              "price_min": 0.65,
+              "price_max": 0.92,
+              "stores": 95
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "163828079",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.81,
+              "regular_price": 0.81,
+              "promo": false,
+              "unit_price": 0.81,
+              "price_min": 0.81,
+              "price_max": 1.17,
+              "stores": 101
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "214160936",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.89,
+              "regular_price": 0.89,
+              "promo": false,
+              "unit_price": 0.89,
+              "price_min": 0.89,
+              "price_max": 1.27,
+              "stores": 100
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 19,
+          "min_unit_price": 0.68,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "306700800",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.68,
+              "regular_price": 0.68,
+              "promo": false,
+              "unit_price": 0.68,
+              "price_min": 0.68,
+              "price_max": 0.68,
+              "stores": 18
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "323478419",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.13,
+              "regular_price": 1.13,
+              "promo": false,
+              "unit_price": 1.13,
+              "price_min": 1.13,
+              "price_max": 1.13,
+              "stores": 19
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 24,
+          "min_unit_price": 0.8,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "432583261",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.8,
+              "regular_price": 0.8,
+              "promo": false,
+              "unit_price": 0.8,
+              "price_min": 0.8,
+              "price_max": 1.14,
+              "stores": 24
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "399028023",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.03,
+              "regular_price": 1.03,
+              "promo": false,
+              "unit_price": 1.03,
+              "price_min": 1.03,
+              "price_max": 1.42,
+              "stores": 15
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "449360880",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.12,
+              "price_min": 1.12,
+              "price_max": 1.61,
+              "stores": 22
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 16,
+          "min_unit_price": 0.81,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "768851730",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.81,
+              "regular_price": 0.81,
+              "promo": false,
+              "unit_price": 0.81,
+              "price_min": 0.81,
+              "price_max": 1.05,
+              "stores": 16
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "785629349",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 0.96,
+              "price_min": 0.96,
+              "price_max": 1.33,
+              "stores": 12
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "802406968",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.01,
+              "regular_price": 1.01,
+              "promo": false,
+              "unit_price": 1.01,
+              "price_min": 1.01,
+              "price_max": 1.4,
+              "stores": 14
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 26,
+          "min_unit_price": 0.87,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.87,
+              "regular_price": 0.87,
+              "promo": false,
+              "unit_price": 0.87,
+              "price_min": 0.87,
+              "price_max": 0.87,
+              "stores": 26
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.07,
+              "regular_price": 1.07,
+              "promo": false,
+              "unit_price": 1.07,
+              "price_min": 1.07,
+              "price_max": 1.07,
+              "stores": 20
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 29,
+          "min_unit_price": 0.88,
+          "offers": [
+            {
+              "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+              "code": "334054271",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.88,
+              "regular_price": 0.88,
+              "promo": false,
+              "unit_price": 0.88,
+              "price_min": 0.88,
+              "price_max": 1.27,
+              "stores": 22
+            },
+            {
+              "name": "ЗАХАР ЗАХАРНИ ЗАВОДИ 1 КГ",
+              "code": "317276652",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.96,
+              "regular_price": 1.18,
+              "promo": true,
+              "unit_price": 0.96,
+              "price_min": 0.96,
+              "price_max": 1.61,
+              "stores": 29
+            },
+            {
+              "name": "ЗАХАР БЯЛА АРО 1 КГ",
+              "code": "283721414",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 0.98,
+              "price_min": 0.98,
+              "price_max": 1.35,
+              "stores": 21
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 37,
+          "min_unit_price": 0.79,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.79,
+              "regular_price": 0.79,
+              "promo": false,
+              "unit_price": 0.79,
+              "price_min": 0.79,
+              "price_max": 0.79,
+              "stores": 35
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.91,
+              "regular_price": 0.91,
+              "promo": false,
+              "unit_price": 0.91,
+              "price_min": 0.91,
+              "price_max": 0.91,
+              "stores": 29
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "324107755",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 1.04,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 37
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 0.65,
+        "median_unit_price": 0.93,
+        "max_unit_price": 1.14,
+        "chains": 3,
+        "offers": 8
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.65,
+          "offers": [
+            {
+              "name": "БЯЛА ЗАХАР BELBAKE 1 КГ",
+              "code": "960306627",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.65,
+              "regular_price": 0.65,
+              "promo": false,
+              "unit_price": 0.65,
+              "price_min": 0.65,
+              "price_max": 0.65,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+              "code": "926751389",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.81,
+              "regular_price": 0.81,
+              "promo": false,
+              "unit_price": 0.81,
+              "price_min": 0.81,
+              "price_max": 0.81,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА АРО 1 КГ",
+              "code": "977084246",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.92,
+              "regular_price": 0.92,
+              "promo": false,
+              "unit_price": 0.92,
+              "price_min": 0.92,
+              "price_max": 0.92,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 0.71,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "306700800",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.71,
+              "regular_price": 0.71,
+              "promo": false,
+              "unit_price": 0.71,
+              "price_min": 0.71,
+              "price_max": 0.71,
+              "stores": 3
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "323478419",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 1.14,
+              "price_min": 1.14,
+              "price_max": 1.14,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 0.93,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.93,
+              "regular_price": 0.93,
+              "promo": false,
+              "unit_price": 0.93,
+              "price_min": 0.93,
+              "price_max": 0.93,
+              "stores": 3
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.98,
+              "regular_price": 0.98,
+              "promo": false,
+              "unit_price": 0.98,
+              "price_min": 0.98,
+              "price_max": 0.98,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 0.72,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.72,
+              "regular_price": 0.72,
+              "promo": false,
+              "unit_price": 0.72,
+              "price_min": 0.72,
+              "price_max": 0.72,
+              "stores": 2
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.95,
+              "regular_price": 0.95,
+              "promo": false,
+              "unit_price": 0.95,
+              "price_min": 0.95,
+              "price_max": 0.95,
+              "stores": 3
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.14,
+              "regular_price": 1.14,
+              "promo": false,
+              "unit_price": 1.14,
+              "price_min": 1.14,
+              "price_max": 1.14,
+              "stores": 2
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 0.6,
+        "median_unit_price": 0.92,
+        "max_unit_price": 1.13,
+        "chains": 4,
+        "offers": 12
+      },
+      "chains": [
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.6,
+          "offers": [
+            {
+              "name": "БЯЛА ЗАХАР BELBAKE 1 КГ",
+              "code": "960306627",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.6,
+              "regular_price": 0.73,
+              "promo": true,
+              "unit_price": 0.6,
+              "price_min": 0.6,
+              "price_max": 0.6,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА КРИСТАЛНА 1 КГ",
+              "code": "926751389",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.86,
+              "regular_price": 0.86,
+              "promo": false,
+              "unit_price": 0.86,
+              "price_min": 0.86,
+              "price_max": 0.86,
+              "stores": 1
+            },
+            {
+              "name": "ЗАХАР БЯЛА АРО 1 КГ",
+              "code": "977084246",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.93,
+              "regular_price": 0.93,
+              "promo": false,
+              "unit_price": 0.93,
+              "price_min": 0.93,
+              "price_max": 0.93,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 0.66,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "306700800",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.66,
+              "regular_price": 0.66,
+              "promo": false,
+              "unit_price": 0.66,
+              "price_min": 0.66,
+              "price_max": 0.66,
+              "stores": 3
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "323478419",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.02,
+              "regular_price": 1.02,
+              "promo": false,
+              "unit_price": 1.02,
+              "price_min": 1.02,
+              "price_max": 1.02,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 0.75,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "768851730",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.75,
+              "regular_price": 0.75,
+              "promo": false,
+              "unit_price": 0.75,
+              "price_min": 0.75,
+              "price_max": 0.93,
+              "stores": 2
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "802406968",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.83,
+              "regular_price": 1.02,
+              "promo": true,
+              "unit_price": 0.83,
+              "price_min": 0.83,
+              "price_max": 0.91,
+              "stores": 2
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "785629349",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.89,
+              "regular_price": 1.09,
+              "promo": true,
+              "unit_price": 0.89,
+              "price_min": 0.89,
+              "price_max": 0.89,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 0.86,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.86,
+              "regular_price": 0.86,
+              "promo": false,
+              "unit_price": 0.86,
+              "price_min": 0.86,
+              "price_max": 0.86,
+              "stores": 5
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 1,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 5,
+          "min_unit_price": 0.74,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.74,
+              "regular_price": 0.74,
+              "promo": false,
+              "unit_price": 0.74,
+              "price_min": 0.74,
+              "price_max": 0.74,
+              "stores": 5
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.95,
+              "regular_price": 0.95,
+              "promo": false,
+              "unit_price": 0.95,
+              "price_min": 0.95,
+              "price_max": 0.95,
+              "stores": 5
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.07,
+              "regular_price": 1.07,
+              "promo": false,
+              "unit_price": 1.07,
+              "price_min": 1.07,
+              "price_max": 1.07,
+              "stores": 5
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 0.76,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.76,
+              "regular_price": 0.76,
+              "promo": false,
+              "unit_price": 0.76,
+              "price_min": 0.76,
+              "price_max": 0.76,
+              "stores": 1
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.9,
+              "regular_price": 0.9,
+              "promo": false,
+              "unit_price": 0.9,
+              "price_min": 0.9,
+              "price_max": 0.9,
+              "stores": 1
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.99,
+              "regular_price": 0.99,
+              "promo": false,
+              "unit_price": 0.99,
+              "price_min": 0.99,
+              "price_max": 0.99,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 0.92,
+        "median_unit_price": 0.94,
+        "max_unit_price": 0.96,
+        "chains": 1,
+        "offers": 2
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 0.92,
+          "offers": [
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "136682572",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.92,
+              "regular_price": 0.92,
+              "promo": false,
+              "unit_price": 0.92,
+              "price_min": 0.92,
+              "price_max": 0.92,
+              "stores": 1
+            },
+            {
+              "name": "Захар Захарни заводи 1 кг",
+              "code": "103127334",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 0.96,
+              "price_min": 0.96,
+              "price_max": 0.96,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 0.69,
+          "offers": [
+            {
+              "name": "Бяла захар Belbake 1 кг",
+              "code": "307330136",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 0.69,
+              "regular_price": 0.69,
+              "promo": false,
+              "unit_price": 0.69,
+              "price_min": 0.69,
+              "price_max": 0.69,
+              "stores": 1
+            },
+            {
+              "name": "Захар бяла кристална 1 кг",
+              "code": "340885374",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 1,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 1
+            },
+            {
+              "name": "Захар бяла Аро 1 кг",
+              "code": "290552517",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 1.08,
+              "price_min": 1.08,
+              "price_max": 1.08,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

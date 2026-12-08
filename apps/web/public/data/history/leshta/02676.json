@@ -1,0 +1,20 @@
+{
+  "contract_version": 2,
+  "slug": "leshta",
+  "unit": "kg",
+  "dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
+  ],
+  "min": [
+    3.45,
+    null,
+    null,
+    null
+  ],
+  "chains": {
+    "billa": [3.45,null,null,null]
+  }
+}

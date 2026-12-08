@@ -1,0 +1,2082 @@
+{
+  "contract_version": 2,
+  "slug": "byal-hlyab",
+  "name": "Бял хляб",
+  "unit": "kg",
+  "unit_label": "кг",
+  "data_date": "2026-12-07",
+  "national": {
+    "summary": {
+      "min_unit_price": 1.3538,
+      "median_unit_price": 2.0608,
+      "max_unit_price": 3.36,
+      "chains": 7,
+      "offers": 23
+    },
+    "chains": [
+      {
+        "chain": "lidl",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 59,
+        "min_unit_price": 1.3538,
+        "offers": [
+          {
+            "name": "Хляб бял нарязан 650 г",
+            "code": "607208025",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 0.88,
+            "regular_price": 1.07,
+            "promo": true,
+            "unit_price": 1.3538,
+            "price_min": 0.88,
+            "price_max": 1.19,
+            "stores": 54
+          },
+          {
+            "name": "Хляб бял Енергия 800 г",
+            "code": "640763263",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.15,
+            "regular_price": 1.4,
+            "promo": true,
+            "unit_price": 1.4375,
+            "price_min": 1.15,
+            "price_max": 1.44,
+            "stores": 48
+          },
+          {
+            "name": "Хляб Симид бял 500 г",
+            "code": "590430406",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 0.9,
+            "regular_price": 0.9,
+            "promo": false,
+            "unit_price": 1.8,
+            "price_min": 0.9,
+            "price_max": 1.05,
+            "stores": 58
+          }
+        ]
+      },
+      {
+        "chain": "minimart",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 108,
+        "min_unit_price": 1.4,
+        "offers": [
+          {
+            "name": "Хляб бял нарязан 650 г",
+            "code": "176740500",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 0.91,
+            "regular_price": 1.1,
+            "promo": true,
+            "unit_price": 1.4,
+            "price_min": 0.91,
+            "price_max": 1.6,
+            "stores": 64
+          },
+          {
+            "name": "Хляб бял Енергия 800 г",
+            "code": "210295738",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.3,
+            "regular_price": 1.3,
+            "promo": false,
+            "unit_price": 1.625,
+            "price_min": 1.3,
+            "price_max": 1.88,
+            "stores": 107
+          },
+          {
+            "name": "Хляб Стара Загора бял 1 кг",
+            "code": "193518119",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.75,
+            "regular_price": 1.75,
+            "promo": false,
+            "unit_price": 1.75,
+            "price_min": 1.75,
+            "price_max": 2.49,
+            "stores": 107
+          }
+        ]
+      },
+      {
+        "chain": "kaufland",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 42,
+        "min_unit_price": 1.4,
+        "offers": [
+          {
+            "name": "Хляб бял Енергия 800 г",
+            "code": "242325045",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.12,
+            "regular_price": 1.36,
+            "promo": true,
+            "unit_price": 1.4,
+            "price_min": 1.12,
+            "price_max": 1.44,
+            "stores": 40
+          },
+          {
+            "name": "Хляб бял нарязан 650 г",
+            "code": "208769807",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 1.08,
+            "regular_price": 1.08,
+            "promo": false,
+            "unit_price": 1.6615,
+            "price_min": 1.08,
+            "price_max": 1.23,
+            "stores": 38
+          }
+        ]
+      },
+      {
+        "chain": "metro",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 8,
+        "min_unit_price": 1.48,
+        "offers": [
+          {
+            "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+            "code": "671881879",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.48,
+            "regular_price": 1.8,
+            "promo": true,
+            "unit_price": 1.48,
+            "price_min": 1.48,
+            "price_max": 1.87,
+            "stores": 7
+          },
+          {
+            "name": "ХЛЯБ БЯЛ ЕНЕРГИЯ 800 Г",
+            "code": "688659498",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.21,
+            "regular_price": 1.48,
+            "promo": true,
+            "unit_price": 1.5125,
+            "price_min": 1.21,
+            "price_max": 1.49,
+            "stores": 7
+          },
+          {
+            "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+            "code": "655104260",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 1,
+            "regular_price": 1.22,
+            "promo": true,
+            "unit_price": 1.5385,
+            "price_min": 1,
+            "price_max": 1.2,
+            "stores": 7
+          }
+        ]
+      },
+      {
+        "chain": "t-market",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 41,
+        "min_unit_price": 1.6769,
+        "offers": [
+          {
+            "name": "Хляб бял нарязан 650 г",
+            "code": "858884510",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 1.09,
+            "regular_price": 1.32,
+            "promo": true,
+            "unit_price": 1.6769,
+            "price_min": 1.09,
+            "price_max": 1.8,
+            "stores": 26
+          },
+          {
+            "name": "Хляб Стара Загора бял 1 кг",
+            "code": "875662129",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.68,
+            "regular_price": 2.05,
+            "promo": true,
+            "unit_price": 1.68,
+            "price_min": 1.68,
+            "price_max": 2.88,
+            "stores": 31
+          },
+          {
+            "name": "Хляб бял Енергия 800 г",
+            "code": "892439748",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.39,
+            "regular_price": 1.7,
+            "promo": true,
+            "unit_price": 1.7375,
+            "price_min": 1.39,
+            "price_max": 2.44,
+            "stores": 36
+          }
+        ]
+      },
+      {
+        "chain": "kome-sva",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 17,
+        "min_unit_price": 2,
+        "offers": [
+          {
+            "name": "Хляб Симид бял 500 г",
+            "code": "731232834",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 1,
+            "regular_price": 1.22,
+            "promo": true,
+            "unit_price": 2,
+            "price_min": 1,
+            "price_max": 1.5,
+            "stores": 14
+          },
+          {
+            "name": "Хляб бял нарязан 650 г",
+            "code": "748010453",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 1.34,
+            "regular_price": 1.34,
+            "promo": false,
+            "unit_price": 2.0615,
+            "price_min": 1.34,
+            "price_max": 1.78,
+            "stores": 16
+          },
+          {
+            "name": "Хляб бял Енергия 800 г",
+            "code": "714455215",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.66,
+            "regular_price": 1.66,
+            "promo": false,
+            "unit_price": 2.075,
+            "price_min": 1.66,
+            "price_max": 2.2,
+            "stores": 12
+          }
+        ]
+      },
+      {
+        "chain": "fantastico",
+        "data_date": "2026-12-07",
+        "stale": false,
+        "stores": 30,
+        "min_unit_price": 2.0308,
+        "offers": [
+          {
+            "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+            "code": "275537925",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 1.32,
+            "regular_price": 1.32,
+            "promo": false,
+            "unit_price": 2.0308,
+            "price_min": 1.32,
+            "price_max": 1.78,
+            "stores": 25
+          },
+          {
+            "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+            "code": "325870782",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 2.08,
+            "regular_price": 2.08,
+            "promo": false,
+            "unit_price": 2.08,
+            "price_min": 2.08,
+            "price_max": 2.92,
+            "stores": 30
+          },
+          {
+            "name": "ХЛЯБ СИМИД БЯЛ 500 Г",
+            "code": "292315544",
+            "qty": 0.5,
+            "qty_label": "500 г",
+            "price": 1.24,
+            "regular_price": 1.24,
+            "promo": false,
+            "unit_price": 2.48,
+            "price_min": 1.24,
+            "price_max": 1.68,
+            "stores": 28
+          }
+        ]
+      },
+      {
+        "chain": "billa",
+        "data_date": "2026-12-04",
+        "stale": true,
+        "stores": 60,
+        "min_unit_price": 1.71,
+        "offers": [
+          {
+            "name": "Хляб Стара Загора бял 1 кг",
+            "code": "404143295",
+            "qty": 1,
+            "qty_label": "1 кг",
+            "price": 1.71,
+            "regular_price": 1.71,
+            "promo": false,
+            "unit_price": 1.71,
+            "price_min": 1.71,
+            "price_max": 1.99,
+            "stores": 52
+          },
+          {
+            "name": "Хляб бял Енергия 800 г",
+            "code": "387365676",
+            "qty": 0.8,
+            "qty_label": "800 г",
+            "price": 1.39,
+            "regular_price": 1.39,
+            "promo": false,
+            "unit_price": 1.7375,
+            "price_min": 1.39,
+            "price_max": 1.59,
+            "stores": 50
+          },
+          {
+            "name": "Хляб бял нарязан 650 г",
+            "code": "353810438",
+            "qty": 0.65,
+            "qty_label": "650 г",
+            "price": 1.16,
+            "regular_price": 1.16,
+            "promo": false,
+            "unit_price": 1.7846,
+            "price_min": 1.16,
+            "price_max": 1.33,
+            "stores": 55
+          }
+        ]
+      }
+    ]
+  },
+  "cities": {
+    "10135": {
+      "summary": {
+        "min_unit_price": 1.4625,
+        "median_unit_price": 1.7875,
+        "max_unit_price": 2.98,
+        "chains": 4,
+        "offers": 13
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 1.4625,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.17,
+              "regular_price": 1.43,
+              "promo": true,
+              "unit_price": 1.4625,
+              "price_min": 1.17,
+              "price_max": 1.43,
+              "stores": 7
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.12,
+              "regular_price": 1.12,
+              "promo": false,
+              "unit_price": 1.7231,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 7
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.99,
+              "regular_price": 0.99,
+              "promo": false,
+              "unit_price": 1.98,
+              "price_min": 0.99,
+              "price_max": 0.99,
+              "stores": 8
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.5125,
+          "offers": [
+            {
+              "name": "ХЛЯБ БЯЛ ЕНЕРГИЯ 800 Г",
+              "code": "688659498",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.21,
+              "regular_price": 1.48,
+              "promo": true,
+              "unit_price": 1.5125,
+              "price_min": 1.21,
+              "price_max": 1.21,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+              "code": "671881879",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.68,
+              "regular_price": 1.68,
+              "promo": false,
+              "unit_price": 1.68,
+              "price_min": 1.68,
+              "price_max": 1.68,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+              "code": "655104260",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.15,
+              "regular_price": 1.15,
+              "promo": false,
+              "unit_price": 1.7692,
+              "price_min": 1.15,
+              "price_max": 1.15,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 1.7,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "242325045",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.36,
+              "regular_price": 1.36,
+              "promo": false,
+              "unit_price": 1.7,
+              "price_min": 1.36,
+              "price_max": 1.36,
+              "stores": 6
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "208769807",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.7077,
+              "price_min": 1.11,
+              "price_max": 1.11,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 1.7375,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "892439748",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.39,
+              "regular_price": 1.7,
+              "promo": true,
+              "unit_price": 1.7375,
+              "price_min": 1.39,
+              "price_max": 1.89,
+              "stores": 4
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "875662129",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.88,
+              "regular_price": 2.3,
+              "promo": true,
+              "unit_price": 1.88,
+              "price_min": 1.88,
+              "price_max": 2.19,
+              "stores": 5
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "842106891",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.03,
+              "regular_price": 1.26,
+              "promo": true,
+              "unit_price": 2.06,
+              "price_min": 1.03,
+              "price_max": 1.49,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 8,
+          "min_unit_price": 1.7375,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.39,
+              "regular_price": 1.39,
+              "promo": false,
+              "unit_price": 1.7375,
+              "price_min": 1.39,
+              "price_max": 1.39,
+              "stores": 7
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.86,
+              "regular_price": 1.86,
+              "promo": false,
+              "unit_price": 1.86,
+              "price_min": 1.86,
+              "price_max": 1.86,
+              "stores": 8
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.31,
+              "regular_price": 1.31,
+              "promo": false,
+              "unit_price": 2.0154,
+              "price_min": 1.31,
+              "price_max": 1.31,
+              "stores": 6
+            }
+          ]
+        }
+      ]
+    },
+    "56784": {
+      "summary": {
+        "min_unit_price": 1.4,
+        "median_unit_price": 1.8735,
+        "max_unit_price": 3.14,
+        "chains": 5,
+        "offers": 17
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 1.4,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "242325045",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.12,
+              "regular_price": 1.36,
+              "promo": true,
+              "unit_price": 1.4,
+              "price_min": 1.12,
+              "price_max": 1.36,
+              "stores": 8
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "208769807",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 1.6615,
+              "price_min": 1.08,
+              "price_max": 1.08,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.4,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "176740500",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 0.91,
+              "regular_price": 1.1,
+              "promo": true,
+              "unit_price": 1.4,
+              "price_min": 0.91,
+              "price_max": 1.22,
+              "stores": 4
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "210295738",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.34,
+              "regular_price": 1.34,
+              "promo": false,
+              "unit_price": 1.675,
+              "price_min": 1.34,
+              "price_max": 1.87,
+              "stores": 4
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "193518119",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.82,
+              "regular_price": 1.82,
+              "promo": false,
+              "unit_price": 1.82,
+              "price_min": 1.82,
+              "price_max": 2.38,
+              "stores": 4
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.48,
+          "offers": [
+            {
+              "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+              "code": "671881879",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.48,
+              "regular_price": 1.8,
+              "promo": true,
+              "unit_price": 1.48,
+              "price_min": 1.48,
+              "price_max": 1.48,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+              "code": "655104260",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.2,
+              "regular_price": 1.2,
+              "promo": false,
+              "unit_price": 1.8462,
+              "price_min": 1.2,
+              "price_max": 1.2,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ БЯЛ ЕНЕРГИЯ 800 Г",
+              "code": "688659498",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.49,
+              "regular_price": 1.49,
+              "promo": false,
+              "unit_price": 1.8625,
+              "price_min": 1.49,
+              "price_max": 1.49,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 8,
+          "min_unit_price": 1.68,
+          "offers": [
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "875662129",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.68,
+              "regular_price": 2.05,
+              "promo": true,
+              "unit_price": 1.68,
+              "price_min": 1.68,
+              "price_max": 2.24,
+              "stores": 5
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "858884510",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.29,
+              "regular_price": 1.29,
+              "promo": false,
+              "unit_price": 1.9846,
+              "price_min": 1.29,
+              "price_max": 1.69,
+              "stores": 5
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "892439748",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.73,
+              "regular_price": 1.73,
+              "promo": false,
+              "unit_price": 2.1625,
+              "price_min": 1.73,
+              "price_max": 2.26,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 10,
+          "min_unit_price": 1.7,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.36,
+              "regular_price": 1.36,
+              "promo": false,
+              "unit_price": 1.7,
+              "price_min": 1.36,
+              "price_max": 1.36,
+              "stores": 8
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.19,
+              "regular_price": 1.19,
+              "promo": false,
+              "unit_price": 1.8308,
+              "price_min": 1.19,
+              "price_max": 1.19,
+              "stores": 8
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.97,
+              "regular_price": 0.97,
+              "promo": false,
+              "unit_price": 1.94,
+              "price_min": 0.97,
+              "price_max": 0.97,
+              "stores": 10
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 9,
+          "min_unit_price": 1.7375,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.39,
+              "regular_price": 1.39,
+              "promo": false,
+              "unit_price": 1.7375,
+              "price_min": 1.39,
+              "price_max": 1.39,
+              "stores": 9
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.94,
+              "regular_price": 1.94,
+              "promo": false,
+              "unit_price": 1.94,
+              "price_min": 1.94,
+              "price_max": 1.94,
+              "stores": 7
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.32,
+              "regular_price": 1.32,
+              "promo": false,
+              "unit_price": 2.0308,
+              "price_min": 1.32,
+              "price_max": 1.32,
+              "stores": 9
+            }
+          ]
+        }
+      ]
+    },
+    "63427": {
+      "summary": {
+        "min_unit_price": 1.4,
+        "median_unit_price": 1.8,
+        "max_unit_price": 3.34,
+        "chains": 3,
+        "offers": 9
+      },
+      "chains": [
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.4,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "242325045",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.12,
+              "regular_price": 1.36,
+              "promo": true,
+              "unit_price": 1.4,
+              "price_min": 1.12,
+              "price_max": 1.12,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "208769807",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 1.6615,
+              "price_min": 1.08,
+              "price_max": 1.08,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.475,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.18,
+              "regular_price": 1.44,
+              "promo": true,
+              "unit_price": 1.475,
+              "price_min": 1.18,
+              "price_max": 1.44,
+              "stores": 4
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.05,
+              "regular_price": 1.05,
+              "promo": false,
+              "unit_price": 1.6154,
+              "price_min": 1.05,
+              "price_max": 1.05,
+              "stores": 3
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.9,
+              "regular_price": 0.9,
+              "promo": false,
+              "unit_price": 1.8,
+              "price_min": 0.9,
+              "price_max": 0.9,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 2.075,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "892439748",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.66,
+              "regular_price": 1.66,
+              "promo": false,
+              "unit_price": 2.075,
+              "price_min": 1.66,
+              "price_max": 2.15,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "858884510",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.4,
+              "regular_price": 1.4,
+              "promo": false,
+              "unit_price": 2.1538,
+              "price_min": 1.4,
+              "price_max": 1.58,
+              "stores": 2
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "875662129",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.5,
+              "regular_price": 2.5,
+              "promo": false,
+              "unit_price": 2.5,
+              "price_min": 2.5,
+              "price_max": 2.54,
+              "stores": 2
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 4,
+          "min_unit_price": 1.77,
+          "offers": [
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.77,
+              "regular_price": 1.77,
+              "promo": false,
+              "unit_price": 1.77,
+              "price_min": 1.77,
+              "price_max": 1.77,
+              "stores": 3
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.16,
+              "regular_price": 1.16,
+              "promo": false,
+              "unit_price": 1.7846,
+              "price_min": 1.16,
+              "price_max": 1.16,
+              "stores": 4
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.43,
+              "regular_price": 1.43,
+              "promo": false,
+              "unit_price": 1.7875,
+              "price_min": 1.43,
+              "price_max": 1.43,
+              "stores": 2
+            }
+          ]
+        }
+      ]
+    },
+    "68134": {
+      "summary": {
+        "min_unit_price": 1.4308,
+        "median_unit_price": 2.1625,
+        "max_unit_price": 3.36,
+        "chains": 7,
+        "offers": 23
+      },
+      "chains": [
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 103,
+          "min_unit_price": 1.4308,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "176740500",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 0.93,
+              "regular_price": 1.13,
+              "promo": true,
+              "unit_price": 1.4308,
+              "price_min": 0.93,
+              "price_max": 1.6,
+              "stores": 60
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "210295738",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.3,
+              "regular_price": 1.3,
+              "promo": false,
+              "unit_price": 1.625,
+              "price_min": 1.3,
+              "price_max": 1.88,
+              "stores": 103
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "193518119",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.75,
+              "regular_price": 1.75,
+              "promo": false,
+              "unit_price": 1.75,
+              "price_min": 1.75,
+              "price_max": 2.49,
+              "stores": 103
+            }
+          ]
+        },
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 26,
+          "min_unit_price": 1.45,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.16,
+              "regular_price": 1.42,
+              "promo": true,
+              "unit_price": 1.45,
+              "price_min": 1.16,
+              "price_max": 1.42,
+              "stores": 20
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 1.6,
+              "price_min": 1.04,
+              "price_max": 1.04,
+              "stores": 26
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.99,
+              "regular_price": 0.99,
+              "promo": false,
+              "unit_price": 1.98,
+              "price_min": 0.99,
+              "price_max": 0.99,
+              "stores": 25
+            }
+          ]
+        },
+        {
+          "chain": "t-market",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 25,
+          "min_unit_price": 1.6769,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "858884510",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.09,
+              "regular_price": 1.32,
+              "promo": true,
+              "unit_price": 1.6769,
+              "price_min": 1.09,
+              "price_max": 1.8,
+              "stores": 15
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "875662129",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.07,
+              "regular_price": 2.07,
+              "promo": false,
+              "unit_price": 2.07,
+              "price_min": 2.07,
+              "price_max": 2.88,
+              "stores": 19
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "842106891",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.08,
+              "regular_price": 1.08,
+              "promo": false,
+              "unit_price": 2.16,
+              "price_min": 1.08,
+              "price_max": 1.48,
+              "stores": 18
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 4,
+          "min_unit_price": 1.7077,
+          "offers": [
+            {
+              "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+              "code": "655104260",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.7077,
+              "price_min": 1.11,
+              "price_max": 1.11,
+              "stores": 3
+            },
+            {
+              "name": "ХЛЯБ БЯЛ ЕНЕРГИЯ 800 Г",
+              "code": "688659498",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.43,
+              "regular_price": 1.43,
+              "promo": false,
+              "unit_price": 1.7875,
+              "price_min": 1.43,
+              "price_max": 1.43,
+              "stores": 3
+            },
+            {
+              "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+              "code": "671881879",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.85,
+              "regular_price": 1.85,
+              "promo": false,
+              "unit_price": 1.85,
+              "price_min": 1.85,
+              "price_max": 1.85,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 17,
+          "min_unit_price": 1.8,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "242325045",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.44,
+              "regular_price": 1.44,
+              "promo": false,
+              "unit_price": 1.8,
+              "price_min": 1.44,
+              "price_max": 1.44,
+              "stores": 17
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "208769807",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.23,
+              "regular_price": 1.23,
+              "promo": false,
+              "unit_price": 1.8923,
+              "price_min": 1.23,
+              "price_max": 1.23,
+              "stores": 17
+            }
+          ]
+        },
+        {
+          "chain": "fantastico",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 30,
+          "min_unit_price": 2.0308,
+          "offers": [
+            {
+              "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+              "code": "275537925",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.32,
+              "regular_price": 1.32,
+              "promo": false,
+              "unit_price": 2.0308,
+              "price_min": 1.32,
+              "price_max": 1.78,
+              "stores": 25
+            },
+            {
+              "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+              "code": "325870782",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 2.08,
+              "regular_price": 2.08,
+              "promo": false,
+              "unit_price": 2.08,
+              "price_min": 2.08,
+              "price_max": 2.92,
+              "stores": 30
+            },
+            {
+              "name": "ХЛЯБ СИМИД БЯЛ 500 Г",
+              "code": "292315544",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.24,
+              "regular_price": 1.24,
+              "promo": false,
+              "unit_price": 2.48,
+              "price_min": 1.24,
+              "price_max": 1.68,
+              "stores": 28
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 15,
+          "min_unit_price": 2.0615,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "748010453",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.34,
+              "regular_price": 1.34,
+              "promo": false,
+              "unit_price": 2.0615,
+              "price_min": 1.34,
+              "price_max": 1.78,
+              "stores": 15
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "714455215",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.66,
+              "regular_price": 1.66,
+              "promo": false,
+              "unit_price": 2.075,
+              "price_min": 1.66,
+              "price_max": 2.2,
+              "stores": 10
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "731232834",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.04,
+              "regular_price": 1.04,
+              "promo": false,
+              "unit_price": 2.08,
+              "price_min": 1.04,
+              "price_max": 1.5,
+              "stores": 12
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 28,
+          "min_unit_price": 1.8308,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.19,
+              "regular_price": 1.19,
+              "promo": false,
+              "unit_price": 1.8308,
+              "price_min": 1.19,
+              "price_max": 1.19,
+              "stores": 25
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.86,
+              "regular_price": 1.86,
+              "promo": false,
+              "unit_price": 1.86,
+              "price_min": 1.86,
+              "price_max": 1.86,
+              "stores": 26
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.56,
+              "regular_price": 1.56,
+              "promo": false,
+              "unit_price": 1.95,
+              "price_min": 1.56,
+              "price_max": 1.56,
+              "stores": 24
+            }
+          ]
+        }
+      ]
+    },
+    "68850": {
+      "summary": {
+        "min_unit_price": 1.65,
+        "median_unit_price": 1.7313,
+        "max_unit_price": 2.06,
+        "chains": 3,
+        "offers": 9
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.65,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.32,
+              "regular_price": 1.32,
+              "promo": false,
+              "unit_price": 1.65,
+              "price_min": 1.32,
+              "price_max": 1.32,
+              "stores": 3
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.09,
+              "regular_price": 1.09,
+              "promo": false,
+              "unit_price": 1.6769,
+              "price_min": 1.09,
+              "price_max": 1.09,
+              "stores": 3
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1,
+              "regular_price": 1,
+              "promo": false,
+              "unit_price": 2,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.7077,
+          "offers": [
+            {
+              "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+              "code": "655104260",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.11,
+              "regular_price": 1.11,
+              "promo": false,
+              "unit_price": 1.7077,
+              "price_min": 1.11,
+              "price_max": 1.11,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ БЯЛ ЕНЕРГИЯ 800 Г",
+              "code": "688659498",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.39,
+              "regular_price": 1.39,
+              "promo": false,
+              "unit_price": 1.7375,
+              "price_min": 1.39,
+              "price_max": 1.39,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+              "code": "671881879",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.79,
+              "regular_price": 1.79,
+              "promo": false,
+              "unit_price": 1.79,
+              "price_min": 1.79,
+              "price_max": 1.79,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 3,
+          "min_unit_price": 1.725,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "242325045",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.38,
+              "regular_price": 1.38,
+              "promo": false,
+              "unit_price": 1.725,
+              "price_min": 1.38,
+              "price_max": 1.38,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "208769807",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.16,
+              "regular_price": 1.16,
+              "promo": false,
+              "unit_price": 1.7846,
+              "price_min": 1.16,
+              "price_max": 1.16,
+              "stores": 3
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 3,
+          "min_unit_price": 1.71,
+          "offers": [
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.71,
+              "regular_price": 1.71,
+              "promo": false,
+              "unit_price": 1.71,
+              "price_min": 1.71,
+              "price_max": 1.71,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.46,
+              "regular_price": 1.46,
+              "promo": false,
+              "unit_price": 1.825,
+              "price_min": 1.46,
+              "price_max": 1.46,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.27,
+              "regular_price": 1.27,
+              "promo": false,
+              "unit_price": 1.9538,
+              "price_min": 1.27,
+              "price_max": 1.27,
+              "stores": 3
+            }
+          ]
+        }
+      ]
+    },
+    "07079": {
+      "summary": {
+        "min_unit_price": 1.3538,
+        "median_unit_price": 1.8356,
+        "max_unit_price": 2.625,
+        "chains": 4,
+        "offers": 12
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 6,
+          "min_unit_price": 1.3538,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 0.88,
+              "regular_price": 1.07,
+              "promo": true,
+              "unit_price": 1.3538,
+              "price_min": 0.88,
+              "price_max": 1.07,
+              "stores": 6
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.44,
+              "regular_price": 1.44,
+              "promo": false,
+              "unit_price": 1.8,
+              "price_min": 1.44,
+              "price_max": 1.44,
+              "stores": 5
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1.05,
+              "regular_price": 1.05,
+              "promo": false,
+              "unit_price": 2.1,
+              "price_min": 1.05,
+              "price_max": 1.05,
+              "stores": 6
+            }
+          ]
+        },
+        {
+          "chain": "kaufland",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 5,
+          "min_unit_price": 1.475,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "242325045",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.18,
+              "regular_price": 1.44,
+              "promo": true,
+              "unit_price": 1.475,
+              "price_min": 1.18,
+              "price_max": 1.44,
+              "stores": 5
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "208769807",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.2,
+              "regular_price": 1.2,
+              "promo": false,
+              "unit_price": 1.8462,
+              "price_min": 1.2,
+              "price_max": 1.2,
+              "stores": 5
+            }
+          ]
+        },
+        {
+          "chain": "metro",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.5385,
+          "offers": [
+            {
+              "name": "ХЛЯБ БЯЛ НАРЯЗАН 650 Г",
+              "code": "655104260",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1,
+              "regular_price": 1.22,
+              "promo": true,
+              "unit_price": 1.5385,
+              "price_min": 1,
+              "price_max": 1,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ БЯЛ ЕНЕРГИЯ 800 Г",
+              "code": "688659498",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.46,
+              "regular_price": 1.46,
+              "promo": false,
+              "unit_price": 1.825,
+              "price_min": 1.46,
+              "price_max": 1.46,
+              "stores": 1
+            },
+            {
+              "name": "ХЛЯБ СТАРА ЗАГОРА БЯЛ 1 КГ",
+              "code": "671881879",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.87,
+              "regular_price": 1.87,
+              "promo": false,
+              "unit_price": 1.87,
+              "price_min": 1.87,
+              "price_max": 1.87,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "kome-sva",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 2,
+          "min_unit_price": 2,
+          "offers": [
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "731232834",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 1,
+              "regular_price": 1.22,
+              "promo": true,
+              "unit_price": 2,
+              "price_min": 1,
+              "price_max": 1.05,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "714455215",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 2.01,
+              "regular_price": 2.01,
+              "promo": false,
+              "unit_price": 2.5125,
+              "price_min": 2.01,
+              "price_max": 2.1,
+              "stores": 2
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "748010453",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.69,
+              "regular_price": 1.69,
+              "promo": false,
+              "unit_price": 2.6,
+              "price_min": 1.69,
+              "price_max": 1.69,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 6,
+          "min_unit_price": 1.79,
+          "offers": [
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.79,
+              "regular_price": 1.79,
+              "promo": false,
+              "unit_price": 1.79,
+              "price_min": 1.79,
+              "price_max": 1.79,
+              "stores": 4
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.19,
+              "regular_price": 1.19,
+              "promo": false,
+              "unit_price": 1.8308,
+              "price_min": 1.19,
+              "price_max": 1.19,
+              "stores": 6
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.59,
+              "regular_price": 1.59,
+              "promo": false,
+              "unit_price": 1.9875,
+              "price_min": 1.59,
+              "price_max": 1.59,
+              "stores": 4
+            }
+          ]
+        }
+      ]
+    },
+    "07598": {
+      "summary": {
+        "min_unit_price": null,
+        "median_unit_price": null,
+        "max_unit_price": null,
+        "chains": 0,
+        "offers": 0
+      },
+      "chains": [
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 1.8462,
+          "offers": [
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.2,
+              "regular_price": 1.2,
+              "promo": false,
+              "unit_price": 1.8462,
+              "price_min": 1.2,
+              "price_max": 1.2,
+              "stores": 1
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.89,
+              "regular_price": 1.89,
+              "promo": false,
+              "unit_price": 1.89,
+              "price_min": 1.89,
+              "price_max": 1.89,
+              "stores": 1
+            },
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.58,
+              "regular_price": 1.58,
+              "promo": false,
+              "unit_price": 1.975,
+              "price_min": 1.58,
+              "price_max": 1.58,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    },
+    "07603": {
+      "summary": {
+        "min_unit_price": 1.4375,
+        "median_unit_price": 1.7385,
+        "max_unit_price": 1.92,
+        "chains": 1,
+        "offers": 3
+      },
+      "chains": [
+        {
+          "chain": "lidl",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 1,
+          "min_unit_price": 1.4375,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "640763263",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.15,
+              "regular_price": 1.4,
+              "promo": true,
+              "unit_price": 1.4375,
+              "price_min": 1.15,
+              "price_max": 1.15,
+              "stores": 1
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "607208025",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.13,
+              "regular_price": 1.13,
+              "promo": false,
+              "unit_price": 1.7385,
+              "price_min": 1.13,
+              "price_max": 1.13,
+              "stores": 1
+            },
+            {
+              "name": "Хляб Симид бял 500 г",
+              "code": "590430406",
+              "qty": 0.5,
+              "qty_label": "500 г",
+              "price": 0.96,
+              "regular_price": 0.96,
+              "promo": false,
+              "unit_price": 1.92,
+              "price_min": 0.96,
+              "price_max": 0.96,
+              "stores": 1
+            }
+          ]
+        },
+        {
+          "chain": "billa",
+          "data_date": "2026-12-04",
+          "stale": true,
+          "stores": 1,
+          "min_unit_price": 1.75,
+          "offers": [
+            {
+              "name": "Хляб бял Енергия 800 г",
+              "code": "387365676",
+              "qty": 0.8,
+              "qty_label": "800 г",
+              "price": 1.4,
+              "regular_price": 1.4,
+              "promo": false,
+              "unit_price": 1.75,
+              "price_min": 1.4,
+              "price_max": 1.4,
+              "stores": 1
+            },
+            {
+              "name": "Хляб Стара Загора бял 1 кг",
+              "code": "404143295",
+              "qty": 1,
+              "qty_label": "1 кг",
+              "price": 1.99,
+              "regular_price": 1.99,
+              "promo": false,
+              "unit_price": 1.99,
+              "price_min": 1.99,
+              "price_max": 1.99,
+              "stores": 1
+            },
+            {
+              "name": "Хляб бял нарязан 650 г",
+              "code": "353810438",
+              "qty": 0.65,
+              "qty_label": "650 г",
+              "price": 1.33,
+              "regular_price": 1.33,
+              "promo": false,
+              "unit_price": 2.0462,
+              "price_min": 1.33,
+              "price_max": 1.33,
+              "stores": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

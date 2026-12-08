@@ -1,0 +1,42 @@
+# Local development / PoC stack.
+#   docker compose -f infrastructure/docker-compose.yml up -d db
+#   docker compose -f infrastructure/docker-compose.yml run --rm ingest migrate
+#   docker compose -f infrastructure/docker-compose.yml run --rm ingest kzp --latest
+name: cenitednes
+
+services:
+  db:
+    image: postgres:16-alpine
+    shm_size: 1gb   # default 64 MB breaks parallel hash joins over a day's ~1M rows
+    environment:
+      POSTGRES_DB: cenitednes
+      POSTGRES_USER: cenitednes
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-dev-only}
+      TZ: Europe/Sofia
+    command: ["postgres", "-c", "shared_buffers=512MB", "-c", "work_mem=64MB", "-c", "maintenance_work_mem=256MB",
+              "-c", "max_wal_size=2GB", "-c", "timezone=Europe/Sofia"]
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cenitednes -d cenitednes"]
+      interval: 5s
+      retries: 20
+
+  ingest:
+    build:
+      context: ..
+      dockerfile: services/ingestion/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://cenitednes:${POSTGRES_PASSWORD:-local-dev-only}@db:5432/cenitednes
+    volumes:
+      - ../data/raw:/data/raw
+      # dev: run the working-tree code without rebuilding (the image itself also contains a copy)
+      - ../services/ingestion:/app/services/ingestion:ro
+      - ../database:/app/database:ro
+      - ../tests:/app/tests:ro
+    depends_on:
+      db: { condition: service_healthy }
+    profiles: [tools]
+
+volumes:
+  pgdata:

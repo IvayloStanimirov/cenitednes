@@ -1,0 +1,155 @@
+# Site data contract (v2)
+
+The interface between the daily data job (`services/ingestion`, command `site`) and the static website (`apps/web`).
+The data job **writes** these files to `apps/web/public/data/`; the website only **reads** them.
+Change this contract only by agreement: bump `contract_version` and update both sides.
+
+General rules
+- UTF-8 JSON, no BOM, no NaN. Money and unit prices are numbers in **EUR**, rounded to 4 decimals (the UI formats them as `1,29 €`).
+- Dates are ISO `YYYY-MM-DD` (Europe/Sofia business day the price applies to = KZP archive date). Timestamps are ISO 8601 with offset.
+- `null` means "no data", never zero. Missing chains/cities are absent keys, not empty objects.
+- Effective price = promo price if present, else regular price. All "min/max/median" use the effective price.
+- Unit price = effective price ÷ pack quantity in the group's unit (`kg`, `l` or `pc`). Offers whose unit cannot be determined are excluded.
+- A chain's data can be older than `data_date` (the chain did not report that day). Its own `data_date` is then older and `stale: true`. Data older than 7 days is dropped.
+- **Stale chains never set the lowest price.** Every `summary` (min/median/max, `chains`, `offers`), `index.groups[].national` and history `min` use only chains whose `data_date` equals the file's `data_date`. Stale chains are still listed in `chains`, after all fresh chains.
+- All files of one run are published together (the directory is swapped as a whole), so `index.json`, `groups/` and `history/` always share the same `data_date`.
+
+Changes from v1: history is split into one file per group and area (`history/{slug}/{ekatte}.json`, `history/{slug}/national.json`); summaries exclude stale chains; `index.cities[].region` added; `regular_price` is documented as never null.
+
+## `index.json`
+
+```json
+{
+  "contract_version": 2,
+  "generated_at": "2026-12-08T13:35:12+02:00",
+  "data_date": "2026-12-07",
+  "source": { "name": "КЗП — „Колко струва“ (отворени данни)", "url": "https://kolkostruva.bg/opendata" },
+  "groups": [
+    {
+      "slug": "prasno-mlyako",
+      "name": "Прясно мляко",
+      "description": "Прясно мляко 2–3,6 %, 1 л",
+      "category": "Млечни продукти",
+      "category_slug": "mlechni-produkti",
+      "kzp_category": 6,
+      "unit": "l",
+      "unit_label": "л",
+      "national": { "min_unit_price": 1.01, "median_unit_price": 1.39, "chains": 18, "cities": 121 }
+    }
+  ],
+  "categories": [ { "slug": "mlechni-produkti", "name": "Млечни продукти", "groups": ["prasno-mlyako", "kiselo-mlyako"] } ],
+  "cities": [
+    { "ekatte": "68134", "slug": "sofia", "name": "София", "municipality": "SOF46", "region": "София (столица)", "chains": 24, "stores": 706 }
+  ],
+  "chains": [
+    { "slug": "lidl", "name": "Lidl", "data_date": "2026-12-07", "stale": false, "stores": 149, "cities": 63 }
+  ]
+}
+```
+
+`cities` is sorted by number of stores (desc); only cities with at least one tracked offer are listed. `region` is the oblast name (from the first 3 letters of the EKATTE municipality code: `SOF` = "София (столица)", `SFO` = "София (област)", `RSE` = "Русе", ...), to tell settlements with the same name apart. `chains` lists every chain that has tracked offers within the last 7 days. `groups[].national` is `null` when no chain has offers in the group; its `min_unit_price`/`median_unit_price` are `null` when only stale chains have.
+
+## `groups/{slug}.json`
+
+Current prices for one product group, for every city plus a national view.
+
+```json
+{
+  "contract_version": 2,
+  "slug": "prasno-mlyako",
+  "name": "Прясно мляко",
+  "unit": "l",
+  "unit_label": "л",
+  "data_date": "2026-12-07",
+  "national": { "...": "same shape as one city entry below, aggregated over all physical stores in the country" },
+  "cities": {
+    "68134": {
+      "summary": { "min_unit_price": 1.01, "median_unit_price": 1.35, "max_unit_price": 2.04, "chains": 12, "offers": 140 },
+      "chains": [
+        {
+          "chain": "minimart",
+          "data_date": "2026-12-07",
+          "stale": false,
+          "stores": 104,
+          "min_unit_price": 1.01,
+          "offers": [
+            {
+              "name": "Прясно Мляко Грош Uht 3.2% 1 Л.",
+              "code": "900012345",
+              "qty": 1.0,
+              "qty_label": "1 л",
+              "price": 1.01,
+              "regular_price": 1.19,
+              "promo": true,
+              "unit_price": 1.01,
+              "price_min": 1.01,
+              "price_max": 1.25,
+              "stores": 98
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+- `summary` counts only fresh chains (`stale: false`). If an area has only stale chains, `summary` is `{"min_unit_price": null, "median_unit_price": null, "max_unit_price": null, "chains": 0, "offers": 0}`.
+- `chains` lists fresh chains sorted by `min_unit_price` ascending, then stale chains sorted the same way; `offers` holds the **3 cheapest articles by unit price** for that chain in that city, sorted ascending.
+- `price` = the lowest effective price of that article among the chain's stores in the city; `price_min`/`price_max` = range across those stores (equal when all stores agree); `regular_price` = regular price at the store with the lowest effective price (always a number, never `null`: KZP rows without a valid regular price are rejected); `promo` = that price is a promotion.
+- `stores` on a chain = stores of that chain in the city with at least one offer in the group; on an offer = stores carrying that article.
+- `national.chains[].offers[].stores` counts stores nationally.
+
+## `history/{slug}/{ekatte}.json` and `history/{slug}/national.json`
+
+Daily cheapest unit price per chain for one group in one area (a city by EKATTE, or the whole country), for the last 365 processed dates.
+
+```json
+{
+  "contract_version": 2,
+  "slug": "prasno-mlyako",
+  "unit": "l",
+  "dates": ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07"],
+  "min": [1.05, 1.05, 1.03, 1.01],
+  "chains": { "lidl": [1.29, 1.29, null, 1.25], "kaufland": [1.05, 1.05, 1.03, 1.01] }
+}
+```
+
+- Arrays are aligned with `dates`; all files of a group share the same `dates`.
+- `null` = the chain did not report that day, or had no offer in this group and area (values are not carried forward).
+- `min` = the lowest non-null chain value of the day (only chains that reported that day); `null` when none.
+- An area without any offer in the window has no file (the request returns 404): treat it as "no history".
+- Files of areas that drop out of the window are removed.
+
+## Chain and city slugs
+
+- Chain slug = `retailer_brands.csv` slug merged by brand (both Фантастико legal entities → `fantastico`, both Жанет → `zhanet`); otherwise a Latin transliteration of the brand.
+- City slug = Latin transliteration of the settlement name, made unique with the municipality code if needed (`aleksandrovo-lov18`).
+- Transliteration follows the official Bulgarian system (Закон за транслитерацията): щ → sht, ъ → a, ю → yu, я → ya, ж → zh, ц → ts, ч → ch, ш → sh, й → y, х → h.
+
+## `review.json` (admin page only)
+
+Articles whose national unit price is far from their group's national median, for the admin page (`/admin`).
+The public pages do not read this file.
+
+```json
+{
+  "contract_version": 2,
+  "generated_at": "2026-12-08T13:35:00+02:00",
+  "data_date": "2026-12-07",
+  "thresholds": { "low": 0.35, "high": 4, "hold_low": 0.25, "hold_high": 5, "drift": 0.25, "min_articles": 5 },
+  "items": [
+    { "id": "kaufland|sirene-paketirano|00500914", "chain": "kaufland", "chain_name": "Kaufland", "data_date": "2026-12-07",
+      "group": "sirene-paketirano", "group_name": "Сирене пакетирано", "unit_label": "кг",
+      "name": "…", "code": "00500914", "qty": 1, "qty_label": "1 кг", "price": 2.79, "regular_price": 2.79, "promo": false,
+      "unit_price": 2.79, "price_min": 2.79, "price_max": 2.79, "stores": 43, "cities": 25,
+      "median_unit_price": 11.6714, "ratio": 0.24, "reason": "low", "held": true, "approved_unit_price": null }
+  ]
+}
+```
+
+- `ratio` = the article's lowest national unit price ÷ the median over all articles of the group nationally (groups with fewer than `min_articles` articles are not checked).
+- `reason`: `low` (ratio < `low`), `high` (ratio > `high`), or `changed`: an approved article that is still an outlier and whose unit price moved by more than `drift` from `approved_unit_price`.
+- `held: true` (ratio < `hold_low` or > `hold_high`): the article is **left out of every other file** until it is approved. `held: false`: it is shown normally and only listed for a look.
+- Items are sorted held first, then by group and ratio. Items already settled by `config/review_decisions.json` are left out.
+- Decisions (`config/review_decisions.json`, key chain + group + code): `approved` shows the article; `rejected` leaves it out of every file, outlier or not.
