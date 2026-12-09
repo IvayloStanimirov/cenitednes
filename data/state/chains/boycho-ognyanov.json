@@ -1,7 +1,7 @@
 {
   "chain": "boycho-ognyanov",
   "name": "Бойчо Огнянов",
-  "data_date": "2026-12-07",
+  "data_date": "2026-12-08",
   "eiks": [
     "113549797"
   ],
@@ -163,7 +163,7 @@
       "price_min": 0.4,
       "price_max": 0.4,
       "stores": 5,
-      "median_unit_price": 1.64,
+      "median_unit_price": 1.66,
       "ratio": 0.24,
       "reason": "low",
       "held": true,

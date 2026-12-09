@@ -1,7 +1,7 @@
 {
   "chain": "via-trakia",
   "name": "Виа Тракия",
-  "data_date": "2026-12-07",
+  "data_date": "2026-12-08",
   "eiks": [
     "203005875"
   ],
@@ -42,8 +42,7 @@
     "sirene-paketirano": {
       "14619": {"stores":1,"min_unit_price":21.45,"offers":[{"name":"Сирене Gorgonzola Dolce D.O.P. AURICCHIO 200g","code":"60321","qty":0.2,"qty_label":"200 г","price":4.29,"regular_price":4.29,"promo":false,"unit_price":21.45,"price_min":4.29,"price_max":4.29,"stores":1}],"unit_prices":[21.45]},
       "56784": {"stores":1,"min_unit_price":21.45,"offers":[{"name":"Сирене Gorgonzola Dolce D.O.P. AURICCHIO 200g","code":"60321","qty":0.2,"qty_label":"200 г","price":4.29,"regular_price":4.29,"promo":false,"unit_price":21.45,"price_min":4.29,"price_max":4.29,"stores":1}],"unit_prices":[21.45]},
-      "66915": {"stores":1,"min_unit_price":21.45,"offers":[{"name":"Сирене Gorgonzola Dolce D.O.P. AURICCHIO 200g","code":"60321","qty":0.2,"qty_label":"200 г","price":4.29,"regular_price":4.29,"promo":false,"unit_price":21.45,"price_min":4.29,"price_max":4.29,"stores":1}],"unit_prices":[21.45]},
-      "BG": {"stores":3,"min_unit_price":21.45,"offers":[{"name":"Сирене Gorgonzola Dolce D.O.P. AURICCHIO 200g","code":"60321","qty":0.2,"qty_label":"200 г","price":4.29,"regular_price":4.29,"promo":false,"unit_price":21.45,"price_min":4.29,"price_max":4.29,"stores":3}],"unit_prices":[21.45]}
+      "BG": {"stores":2,"min_unit_price":21.45,"offers":[{"name":"Сирене Gorgonzola Dolce D.O.P. AURICCHIO 200g","code":"60321","qty":0.2,"qty_label":"200 г","price":4.29,"regular_price":4.29,"promo":false,"unit_price":21.45,"price_min":4.29,"price_max":4.29,"stores":2}],"unit_prices":[21.45]}
     }
   },
   "review": []

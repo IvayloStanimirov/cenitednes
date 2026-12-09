@@ -6,16 +6,19 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "min": [
     1.42,
     1.42,
     null,
+    1.42,
     1.42
   ],
   "chains": {
-    "billa": [1.48,null,null,null],
-    "kaufland": [1.42,1.42,null,1.42]
+    "billa": [1.48,null,null,null,null],
+    "kaufland": [1.42,1.42,null,1.42,1.42],
+    "t-market": [null,null,null,null,1.52]
   }
 }

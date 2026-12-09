@@ -1,7 +1,7 @@
 {
   "chain": "bratya-nedelevi",
   "name": "Братя Неделеви",
-  "data_date": "2026-12-07",
+  "data_date": "2026-12-08",
   "eiks": [
     "160084452"
   ],
@@ -228,7 +228,7 @@
       "price_min": 1.43,
       "price_max": 1.43,
       "stores": 2,
-      "median_unit_price": 23.48,
+      "median_unit_price": 23.6,
       "ratio": 0.3,
       "reason": "low",
       "held": false,

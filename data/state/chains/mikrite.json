@@ -1,7 +1,7 @@
 {
   "chain": "mikrite",
   "name": "Микрите",
-  "data_date": "2026-12-07",
+  "data_date": "2026-12-08",
   "eiks": [
     "204475992"
   ],
@@ -64,8 +64,8 @@
     },
     "kiselo-mlyako": {
       "03616": {"stores":2,"min_unit_price":0.72,"offers":[{"name":"КИСЕЛО МЛЯКО ДУБРАВИЯ 3.6% 500гр.","code":"03093","qty":0.5,"qty_label":"500 г","price":0.36,"regular_price":0.36,"promo":false,"unit_price":0.72,"price_min":0.36,"price_max":0.36,"stores":1},{"name":"КИСЕЛО МЛЯКО ФЛ 3.6% 500гр.","code":"21861","qty":0.5,"qty_label":"500 г","price":0.51,"regular_price":0.51,"promo":false,"unit_price":1.02,"price_min":0.51,"price_max":0.66,"stores":2},{"name":"КИСЕЛО МЛЯКО ДУБРАВИЯ 3.6% 400гр.","code":"04908","qty":0.4,"qty_label":"400 г","price":0.79,"regular_price":0.79,"promo":false,"unit_price":1.975,"price_min":0.79,"price_max":0.79,"stores":1}],"unit_prices":[0.72,1.02,1.975,2.1]},
-      "23672": {"stores":2,"min_unit_price":0.72,"offers":[{"name":"КИСЕЛО МЛЯКО ДУБРАВИЯ 3.6% 500гр.","code":"03093","qty":0.5,"qty_label":"500 г","price":0.36,"regular_price":0.36,"promo":false,"unit_price":0.72,"price_min":0.36,"price_max":0.36,"stores":2},{"name":"КИСЕЛО МЛЯКО ФЛ 3.6% 500гр.","code":"21861","qty":0.5,"qty_label":"500 г","price":0.51,"regular_price":0.51,"promo":false,"unit_price":1.02,"price_min":0.51,"price_max":0.51,"stores":2},{"name":"КИСЕЛО МЛЯКО ГАЙДА 3.6% 500гр.","code":"15106","qty":0.5,"qty_label":"500 г","price":0.9,"regular_price":0.9,"promo":false,"unit_price":1.8,"price_min":0.9,"price_max":0.9,"stores":2}],"unit_prices":[0.72,1.02,1.8,1.85]},
-      "BG": {"stores":4,"min_unit_price":0.72,"offers":[{"name":"КИСЕЛО МЛЯКО ДУБРАВИЯ 3.6% 500гр.","code":"03093","qty":0.5,"qty_label":"500 г","price":0.36,"regular_price":0.36,"promo":false,"unit_price":0.72,"price_min":0.36,"price_max":0.36,"stores":3},{"name":"КИСЕЛО МЛЯКО ФЛ 3.6% 500гр.","code":"21861","qty":0.5,"qty_label":"500 г","price":0.51,"regular_price":0.51,"promo":false,"unit_price":1.02,"price_min":0.51,"price_max":0.66,"stores":4},{"name":"КИСЕЛО МЛЯКО ГАЙДА 3.6% 500гр.","code":"15106","qty":0.5,"qty_label":"500 г","price":0.9,"regular_price":0.9,"promo":false,"unit_price":1.8,"price_min":0.9,"price_max":1.05,"stores":3}],"unit_prices":[0.72,1.02,1.8,1.85]}
+      "23672": {"stores":2,"min_unit_price":0.72,"offers":[{"name":"КИСЕЛО МЛЯКО ДУБРАВИЯ 3.6% 500гр.","code":"03093","qty":0.5,"qty_label":"500 г","price":0.36,"regular_price":0.36,"promo":false,"unit_price":0.72,"price_min":0.36,"price_max":0.36,"stores":2},{"name":"КИСЕЛО МЛЯКО ФЛ 3.6% 500гр.","code":"21861","qty":0.5,"qty_label":"500 г","price":0.51,"regular_price":0.51,"promo":false,"unit_price":1.02,"price_min":0.51,"price_max":0.51,"stores":2},{"name":"ГАЙДА КИСЕЛО МЛЯКО 3.6% 500гр.","code":"15106","qty":0.5,"qty_label":"500 г","price":0.9,"regular_price":0.9,"promo":false,"unit_price":1.8,"price_min":0.9,"price_max":0.9,"stores":2}],"unit_prices":[0.72,1.02,1.8,1.85]},
+      "BG": {"stores":4,"min_unit_price":0.72,"offers":[{"name":"КИСЕЛО МЛЯКО ДУБРАВИЯ 3.6% 500гр.","code":"03093","qty":0.5,"qty_label":"500 г","price":0.36,"regular_price":0.36,"promo":false,"unit_price":0.72,"price_min":0.36,"price_max":0.36,"stores":3},{"name":"КИСЕЛО МЛЯКО ФЛ 3.6% 500гр.","code":"21861","qty":0.5,"qty_label":"500 г","price":0.51,"regular_price":0.51,"promo":false,"unit_price":1.02,"price_min":0.51,"price_max":0.66,"stores":4},{"name":"ГАЙДА КИСЕЛО МЛЯКО 3.6% 500гр.","code":"15106","qty":0.5,"qty_label":"500 г","price":0.9,"regular_price":0.9,"promo":false,"unit_price":1.8,"price_min":0.9,"price_max":1.05,"stores":3}],"unit_prices":[0.72,1.02,1.8,1.85]}
     },
     "kolbasi-presni": {
       "03616": {"stores":1,"min_unit_price":3.75,"offers":[{"name":"ЧИЧОВЦИ САЛАМ ХХЛ 800гр.","code":"16804","qty":0.8,"qty_label":"800 г","price":3.0,"regular_price":3.0,"promo":false,"unit_price":3.75,"price_min":3.0,"price_max":3.0,"stores":1},{"name":"САЛАМ ФЛ КАМЧИЯ 320гр.","code":"22481","qty":0.32,"qty_label":"320 г","price":1.99,"regular_price":1.99,"promo":false,"unit_price":6.2188,"price_min":1.99,"price_max":1.99,"stores":1},{"name":"САЛАМ ФЛ ТЕЛЕШКИ 320гр.","code":"22480","qty":0.32,"qty_label":"320 г","price":1.99,"regular_price":1.99,"promo":false,"unit_price":6.2188,"price_min":1.99,"price_max":1.99,"stores":1}],"unit_prices":[3.75,6.2188,6.2188,6.2188,7.0,7.0,7.0,8.0]},
@@ -225,7 +225,7 @@
       "price_min": 1.94,
       "price_max": 2.89,
       "stores": 3,
-      "median_unit_price": 23.48,
+      "median_unit_price": 23.6,
       "ratio": 0.33,
       "reason": "low",
       "held": false,
@@ -247,7 +247,7 @@
       "price_min": 1.23,
       "price_max": 1.94,
       "stores": 3,
-      "median_unit_price": 23.48,
+      "median_unit_price": 23.6,
       "ratio": 0.26,
       "reason": "low",
       "held": false,
@@ -269,7 +269,7 @@
       "price_min": 3.3,
       "price_max": 3.68,
       "stores": 3,
-      "median_unit_price": 11.6714,
+      "median_unit_price": 11.6625,
       "ratio": 0.28,
       "reason": "low",
       "held": false,
