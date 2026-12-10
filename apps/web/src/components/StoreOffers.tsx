@@ -9,7 +9,7 @@ import Link from "next/link";
 import { formatPrice, formatUnitPrice, inPrep, percentAbove } from "@/lib/format";
 import { chainRows, placeLabel, type ChainGroupMap, type ChainGroupRow, type GroupLite } from "@/lib/selectors";
 import { useCity, useCityData } from "./city";
-import { LoadNotice } from "./CheapestTable";
+import { LoadNotice } from "./LoadNotice";
 import { Badge, StaleBadge } from "./ui";
 
 function ArticleInfo({ r }: { r: ChainGroupRow }) {

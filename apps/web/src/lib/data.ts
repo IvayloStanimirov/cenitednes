@@ -6,6 +6,8 @@ import path from "node:path";
 import { DEFAULT_CITY, NATIONAL_KEY } from "./config";
 import { groupInPlace } from "./derive";
 import { historyFileName } from "./product";
+import { chainWins, type CardGroup } from "./selectors";
+import { BIG_CITIES, productImage } from "./sources";
 import { CONTRACT_VERSION } from "./types";
 import type {
   CityPrices,
@@ -111,4 +113,43 @@ export function getPlaceSummary(key: string): PlaceSummary {
     if (prices && prices.chains.length) groups[g.slug] = groupInPlace(prices);
   }
   return { key, data_date: idx.data_date, groups };
+}
+
+/** Illustration URL for a product group, or null when there is no image file for it. */
+export function productImageFor(slug: string): string | null {
+  return isSafeSlug(slug) && fs.existsSync(path.join(ROOT, "public", "img", "products", `${slug}.svg`))
+    ? productImage(slug)
+    : null;
+}
+
+/** Card metadata for every group (server side), in index order. */
+export function cardGroups(): CardGroup[] {
+  return getIndex().groups.map((g) => ({
+    slug: g.slug,
+    name: g.name,
+    description: g.description,
+    unit_label: g.unit_label,
+    kzp_category: g.kzp_category,
+    category_slug: g.category_slug,
+    image: productImageFor(g.slug),
+  }));
+}
+
+/** The big cities that exist in the data, biggest first. */
+export function bigCities(): IndexCity[] {
+  const byKey = new Map(getCities().map((c) => [c.ekatte, c]));
+  return BIG_CITIES.flatMap((k) => (byKey.has(k) ? [byKey.get(k)!] : []));
+}
+
+export function getCityBySlug(slug: string): IndexCity | undefined {
+  return getCities().find((c) => c.slug === slug);
+}
+
+/** Tiles for the big-city section: each city and its most-often-cheapest chain. */
+export function bigCityTiles(): { city: IndexCity; leader: { name: string; wins: number } | null }[] {
+  const names = chainNames();
+  return bigCities().map((city) => {
+    const top = chainWins(getPlaceSummary(city.ekatte))[0];
+    return { city, leader: top ? { name: names[top.chain] ?? top.chain, wins: top.wins } : null };
+  });
 }

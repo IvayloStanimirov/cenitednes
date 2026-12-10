@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/config";
-import { getIndex } from "@/lib/data";
+import { bigCities, getIndex } from "@/lib/data";
 
 export const dynamic = "force-static";
 
@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/", 1, "daily"),
     page("/products", 0.8, "daily"),
     page("/stores", 0.6, "daily"),
+    page("/grad", 0.7, "daily"),
+    ...bigCities().map((c) => page(`/grad/${c.slug}`, 0.8, "daily")),
     page("/methodology", 0.4, "monthly"),
     page("/about", 0.3, "monthly"),
     ...index.categories.map((c) => page(`/category/${c.slug}`, 0.7, "daily")),

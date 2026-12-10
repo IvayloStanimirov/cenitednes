@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { regionLabel } from "@/lib/format";
+import { BIG_CITIES } from "@/lib/sources";
 import { CLIENT_DATA_BASE, IS_DEMO, dataVersion, defaultCityKey, getIndex } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -22,8 +23,6 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
 };
-
-const TOP_CITIES = 8;
 
 function cityOptions(): CityOption[] {
   const cities = getIndex().cities;
@@ -44,11 +43,14 @@ function cityOptions(): CityOption[] {
       ? `${c.name} (${region}, ${c.municipality})`
       : `${c.name} (${region})`;
   };
-  return cities.map((c, i) => ({
+  // the 10 biggest cities first (by population), shown as „Големи градове“ in the selector
+  const rank = new Map<string, number>(BIG_CITIES.map((k, i) => [k, i]));
+  const ordered = [...cities].sort((a, b) => (rank.get(a.ekatte) ?? 99) - (rank.get(b.ekatte) ?? 99));
+  return ordered.map((c) => ({
     k: c.ekatte,
     s: c.slug,
     n: label(c),
-    ...(i < TOP_CITIES ? { top: true } : {}),
+    ...(rank.has(c.ekatte) ? { top: true } : {}),
   }));
 }
 

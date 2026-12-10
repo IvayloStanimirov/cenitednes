@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
-import { CheapestTable } from "@/components/CheapestTable";
+import { CityProductCards } from "@/components/CityProductCards";
 import { Breadcrumbs, Container, DataDateLine } from "@/components/ui";
-import { chainNames, defaultCityKey, getIndex, getPlaceSummary } from "@/lib/data";
-import { cheapestBySlug } from "@/lib/selectors";
+import { cardGroups, chainNames, defaultCityKey, getIndex, getPlaceSummary } from "@/lib/data";
+import { topChainsBySlug } from "@/lib/selectors";
 import { pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -42,8 +42,9 @@ export default async function CategoryPage({ params }: Props) {
   if (!found) notFound();
   const index = getIndex();
   const key = defaultCityKey();
-  const groups = found.groups.map((g) => ({ slug: g.slug, name: g.name, description: g.description, unit_label: g.unit_label }));
-  const initial = cheapestBySlug(getPlaceSummary(key), groups.map((g) => g.slug));
+  const wanted = new Set(found.groups.map((g) => g.slug));
+  const groups = cardGroups().filter((g) => wanted.has(g.slug));
+  const initial = topChainsBySlug(getPlaceSummary(key), groups.map((g) => g.slug));
   return (
     <Container className="space-y-8">
       <div>
@@ -63,7 +64,14 @@ export default async function CategoryPage({ params }: Props) {
           <DataDateLine dataDate={index.data_date} source={index.source} />
         </div>
       </div>
-      <CheapestTable groups={groups} initialKey={key} initial={initial} chainNames={chainNames()} headingId="cat-cheapest" />
+      <CityProductCards
+        categories={[found.cat]}
+        groups={groups}
+        initialKey={key}
+        initial={initial}
+        chainNames={chainNames()}
+        headingId="cat-cheapest"
+      />
     </Container>
   );
 }

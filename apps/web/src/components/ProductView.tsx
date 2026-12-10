@@ -11,13 +11,16 @@ import { chainsText, formatDate, formatPrice, formatUnitPrice, inPrep, offersTex
 import { placeLabel } from "@/lib/selectors";
 import type { ChainPrices, GroupFile, HistoryFile, Offer } from "@/lib/types";
 import { CitySelect, useCity, type LoadStatus } from "./city";
-import { LoadNotice } from "./CheapestTable";
+import { LoadNotice } from "./LoadNotice";
 import { getJson } from "./fetch-cache";
 import { PriceHistoryChart } from "./PriceHistoryChart";
 import { Badge, StaleBadge } from "./ui";
+import { ExternalIcon, KzpLink } from "./ProductCard";
+import { CHAIN_WEBSITES } from "@/lib/sources";
 
 export interface ProductMeta {
   slug: string;
+  kzp_category: number;
   name: string;
   unit: string;
   unit_label: string;
@@ -101,6 +104,18 @@ function OffersList({ chain, offers, unitLabel }: { chain: string; offers: Offer
   );
 }
 
+function ChainSite({ chain, name }: { chain: string; name: string }) {
+  const url = CHAIN_WEBSITES[chain];
+  if (!url) return null;
+  return (
+    <a href={url} target="_blank" rel="noopener" className="mt-1 inline-flex items-center gap-1 text-sm text-primary underline">
+      сайт на веригата
+      <ExternalIcon />
+      <span className="sr-only">{name} (нов раздел)</span>
+    </a>
+  );
+}
+
 function ChainRow({
   c,
   isBest,
@@ -130,6 +145,7 @@ function ChainRow({
       <th scope="row" className={`py-3 pr-2 pl-2 text-left font-normal md:pr-3 ${isBest ? "border-l-4 border-l-primary" : "border-l-4 border-l-transparent"}`}>
         <span className="block font-semibold">{name}</span>
         <span className="block text-sm text-muted">{storesText(c.stores)}</span>
+        <ChainSite chain={c.chain} name={name} />
         <span className="mt-1 flex flex-wrap gap-1">
           {isBest && <Badge tone="best">Най-ниска</Badge>}
           {c.stale && <StaleBadge date={c.data_date} />}
@@ -238,9 +254,17 @@ export function ProductView({
           </section>
 
           <section aria-labelledby="chains-heading" aria-busy={status === "loading"}>
-            <h2 id="chains-heading" className="mb-1 text-2xl font-bold">
-              Цени по вериги {inPrep(place)} {place}
-            </h2>
+            <div className="mb-1 flex flex-wrap items-center justify-between gap-x-4">
+              <h2 id="chains-heading" className="text-2xl font-bold">
+                Цени по вериги {inPrep(place)} {place}
+              </h2>
+              <KzpLink
+                kzpCategory={meta.kzp_category}
+                placeKey={view.key}
+                label="Провери тези цени в КЗП"
+                context={`${meta.name}, ${place}`}
+              />
+            </div>
             <p className="mb-3 text-sm text-muted">
               За всяка верига е показан най-евтиният артикул от групата, подредени по цена за {ul}
               {ul.endsWith(".") ? "" : "."}

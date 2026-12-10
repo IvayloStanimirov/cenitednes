@@ -59,6 +59,27 @@ export default function AboutPage() {
             .
           </p>
         </section>
+        <section className="space-y-3">
+          <h2 className="text-2xl font-bold">Как да проверите цена</h2>
+          <p>
+            До цените има връзка „Провери в КЗП“. Тя отваря същото сравнение — продуктовата група и населеното място — в
+            официалния сайт{" "}
+            <a href="https://kolkostruva.bg/compare" className="text-primary underline" rel="noopener">
+              „Колко струва“ на КЗП
+            </a>
+            , където са данните, подадени от самите вериги.
+          </p>
+        </section>
+        <section className="space-y-3">
+          <h2 className="text-2xl font-bold">Изображения</h2>
+          <p>
+            Изображенията на продуктите са илюстрации, а не снимки на конкретния артикул или марка. Те са от{" "}
+            <a href="https://github.com/microsoft/fluentui-emoji" className="text-primary underline" rel="noopener">
+              Fluent Emoji
+            </a>{" "}
+            на Microsoft (лиценз MIT).
+          </p>
+        </section>
       </article>
     </Container>
   );

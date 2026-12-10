@@ -4,6 +4,7 @@ import { CitySelect } from "./city";
 
 const NAV = [
   { href: "/products", label: "Продукти" },
+  { href: "/grad", label: "Градове" },
   { href: "/stores", label: "Магазини" },
   { href: "/about", label: "Относно" },
 ];
@@ -17,12 +18,12 @@ export function Header() {
           <span className="text-sm text-muted">{TAGLINE}</span>
         </Link>
         <nav aria-label="Основна навигация" className="order-3 w-full sm:order-none sm:w-auto">
-          <ul className="flex gap-1">
+          <ul className="flex flex-wrap gap-x-1">
             {NAV.map((n) => (
               <li key={n.href}>
                 <Link
                   href={n.href}
-                  className="inline-flex min-h-11 items-center rounded-md px-3 font-medium text-ink no-underline hover:bg-bg2 hover:text-primary"
+                  className="inline-flex min-h-11 items-center rounded-md px-2 font-medium sm:px-3 text-ink no-underline hover:bg-bg2 hover:text-primary"
                 >
                   {n.label}
                 </Link>

@@ -1,8 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductView } from "@/components/ProductView";
 import { Breadcrumbs, Container } from "@/components/ui";
-import { chainNames, defaultCityKey, getGroup, getGroupMeta, getHistory, getIndex } from "@/lib/data";
+import { chainNames, defaultCityKey, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
 import { formatDate, formatUnitPrice, unitWord } from "@/lib/format";
 import { buildPlaceView } from "@/lib/product";
 import { pageMeta } from "@/lib/seo";
@@ -39,6 +40,7 @@ export default async function ProductPage({ params }: Props) {
   const history = getHistory(slug, key); // only the default area is embedded in the HTML
   const initial = buildPlaceView(group, history, key);
   const dataDate = group?.data_date ?? index.data_date;
+  const image = productImageFor(slug);
 
   return (
     <Container className="space-y-8">
@@ -50,15 +52,24 @@ export default async function ProductPage({ params }: Props) {
             { label: meta.name },
           ]}
         />
-        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{meta.name}</h1>
-        <p className="mt-2 text-lg text-muted">{meta.description}</p>
+        <div className="flex items-center gap-4">
+          {image && (
+            <div className="grid size-20 shrink-0 place-items-center rounded-2xl bg-bg2 sm:size-24">
+              <Image src={image} alt="" width={64} height={64} className="size-14 sm:size-16" priority />
+            </div>
+          )}
+          <div>
+            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{meta.name}</h1>
+            <p className="mt-1 text-lg text-muted">{meta.description}</p>
+          </div>
+        </div>
         <p className="mt-1 text-sm text-muted">
           Сравняваме по цена за 1 {meta.unit_label} ({unitWord(meta.unit)}), за да са сравними различните разфасовки.
         </p>
       </div>
 
       <ProductView
-        meta={{ slug: meta.slug, name: meta.name, unit: meta.unit, unit_label: meta.unit_label }}
+        meta={{ slug: meta.slug, kzp_category: meta.kzp_category, name: meta.name, unit: meta.unit, unit_label: meta.unit_label }}
         initial={initial}
         chainNames={chainNames()}
         dataDate={dataDate}
