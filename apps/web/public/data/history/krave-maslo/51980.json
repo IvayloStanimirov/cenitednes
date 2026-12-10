@@ -7,18 +7,20 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "min": [
     8.76,
     10.2,
     10.2,
     10.2,
-    10.2
+    10.2,
+    8.76
   ],
   "chains": {
-    "billa": [8.76,null,null,null,null],
-    "bratya-nedelevi": [10.2,10.2,10.2,10.2,10.2],
-    "t-market": [null,null,null,null,14.72]
+    "billa": [8.76,null,null,null,null,8.76],
+    "bratya-nedelevi": [10.2,10.2,10.2,10.2,10.2,10.2],
+    "t-market": [null,null,null,null,14.72,14.72]
   }
 }

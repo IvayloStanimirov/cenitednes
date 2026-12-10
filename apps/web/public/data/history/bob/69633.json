@@ -1,0 +1,24 @@
+{
+  "contract_version": 2,
+  "slug": "bob",
+  "unit": "kg",
+  "dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "min": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    2.99
+  ],
+  "chains": {
+    "burleks": [null,null,null,null,null,2.99]
+  }
+}

@@ -7,17 +7,19 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "min": [
     2.38,
     null,
     null,
     null,
+    2.28,
     2.28
   ],
   "chains": {
-    "billa": [2.38,null,null,null,null],
-    "t-market": [null,null,null,null,2.28]
+    "billa": [2.38,null,null,null,null,2.38],
+    "t-market": [null,null,null,null,2.28,2.28]
   }
 }

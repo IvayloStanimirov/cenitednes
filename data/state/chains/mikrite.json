@@ -1,7 +1,7 @@
 {
   "chain": "mikrite",
   "name": "Микрите",
-  "data_date": "2026-12-08",
+  "data_date": "2026-12-09",
   "eiks": [
     "204475992"
   ],
@@ -225,8 +225,8 @@
       "price_min": 1.94,
       "price_max": 2.89,
       "stores": 3,
-      "median_unit_price": 23.6,
-      "ratio": 0.33,
+      "median_unit_price": 23.96,
+      "ratio": 0.32,
       "reason": "low",
       "held": false,
       "cities": 2,
@@ -247,7 +247,7 @@
       "price_min": 1.23,
       "price_max": 1.94,
       "stores": 3,
-      "median_unit_price": 23.6,
+      "median_unit_price": 23.96,
       "ratio": 0.26,
       "reason": "low",
       "held": false,
@@ -269,7 +269,7 @@
       "price_min": 3.3,
       "price_max": 3.68,
       "stores": 3,
-      "median_unit_price": 11.6625,
+      "median_unit_price": 11.6857,
       "ratio": 0.28,
       "reason": "low",
       "held": false,

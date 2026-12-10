@@ -1,7 +1,7 @@
 {
   "chain": "maks",
   "name": "Макс",
-  "data_date": "2026-12-08",
+  "data_date": "2026-12-09",
   "eiks": [
     "201151879"
   ],
@@ -187,7 +187,7 @@
       "price_min": 1.1,
       "price_max": 1.1,
       "stores": 1,
-      "median_unit_price": 6.3238,
+      "median_unit_price": 6.3382,
       "ratio": 0.32,
       "reason": "low",
       "held": false,
