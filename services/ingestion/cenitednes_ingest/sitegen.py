@@ -26,7 +26,7 @@ from typing import Any, Iterable
 from zoneinfo import ZoneInfo
 
 from .normalise import _UNITS, parse_quantity
-from .sources import kzp
+from .sources import kzp, kzpsite
 from .validate import validate_member
 
 log = logging.getLogger(__name__)
@@ -478,17 +478,25 @@ class ArticleAgg:
     code: str
     qty: Decimal
     pack: int
+    eik: str = ""
     unit_price: Decimal = Decimal(0)
     price: Decimal = Decimal(0)
     regular: Decimal = Decimal(0)
     promo: bool = False
     price_max: Decimal = Decimal(0)
     stores: set = field(default_factory=set)
+    # provenance of the lowest price: the store (as written in the KZP file), its EKATTE, the CSV line
+    store: str = ""
+    store_ekatte: str = ""
+    line: int = 0
 
-    def add(self, store, eff: Decimal, regular: Decimal, promo: bool) -> None:
+    def add(self, store, eff: Decimal, regular: Decimal, promo: bool,
+            store_name: str = "", store_ekatte: str = "", line: int = 0) -> None:
+        # ties keep the first row seen (file order), so the cited line is deterministic
         if not self.stores or eff < self.price:
             self.price, self.regular, self.promo = eff, regular, promo
             self.unit_price = q4(eff / self.qty)
+            self.store, self.store_ekatte, self.line = store_name, store_ekatte, line
         if eff > self.price_max:
             self.price_max = eff
         self.stores.add(store)
@@ -497,7 +505,14 @@ class ArticleAgg:
         return {"name": self.name, "code": self.code, "qty": num(self.qty), "qty_label": qty_label(self.qty, unit, self.pack),
                 "price": num(self.price), "regular_price": num(self.regular), "promo": self.promo,
                 "unit_price": num(self.unit_price), "price_min": num(self.price), "price_max": num(self.price_max),
-                "stores": len(self.stores)}
+                "stores": len(self.stores),
+                "source": {"eik": self.eik, "store": self.store, "ekatte": self.store_ekatte, "line": self.line}}
+
+    def pack_offer(self, unit: str) -> dict:
+        """The article as a basket item: one pack at its lowest price."""
+        return {"name": self.name, "code": self.code, "qty_label": qty_label(self.qty, unit, self.pack),
+                "price": num(self.price), "promo": self.promo, "unit_price": num(self.unit_price),
+                "source": {"eik": self.eik, "store": self.store, "ekatte": self.store_ekatte, "line": self.line}}
 
 
 @dataclass
@@ -511,8 +526,10 @@ def _snapshot_entry(articles: list[ArticleAgg], unit: str) -> dict:
     articles.sort(key=lambda a: (a.unit_price, a.price, a.name, a.code))
     stores = set().union(*(a.stores for a in articles))
     offers = [a.offer(unit) for a in articles[:TOP_OFFERS]]
+    cheapest_pack = min(articles, key=lambda a: (a.price, a.unit_price, a.name, a.code))
     return {"stores": len(stores), "min_unit_price": num(articles[0].unit_price), "offers": offers,
-            "unit_prices": [num(a.unit_price) for a in articles]}
+            "unit_prices": [num(a.unit_price) for a in articles],
+            "min_pack": cheapest_pack.pack_offer(unit)}
 
 
 def aggregate_archive(zip_path: Path, date: dt.date, config: Config, cities: dict[str, City],
@@ -538,6 +555,7 @@ def aggregate_archive(zip_path: Path, date: dt.date, config: Config, cities: dic
     chain_names: dict[str, str] = {}
     chain_eiks: dict[str, set[str]] = defaultdict(set)
     chain_city_stores: dict[str, dict[str, set]] = defaultdict(lambda: defaultdict(set))
+    entity_files: dict[str, dict[str, dict]] = {}  # chain -> eik -> {"name", "file"} of its KZP file
 
     for m in kzp.read_members(zip_path):
         stats["files"] += 1
@@ -547,8 +565,9 @@ def aggregate_archive(zip_path: Path, date: dt.date, config: Config, cities: dic
         chain, cname = resolver.resolve(m.retailer_eik, m.retailer_name)
         res = validate_member(m.data, loose)
         stats["rows"] += len(res.rows)
-        for (ekatte, skey, _store, is_online, code, name, category, regular, promo,
-             pack, unit_qty, total, qunit, basis, _ean, _line) in res.rows:
+        entity_files.setdefault(chain, {})[m.retailer_eik] = {"name": m.retailer_name, "file": m.file_name}
+        for (ekatte, skey, store_name, is_online, code, name, category, regular, promo,
+             pack, unit_qty, total, qunit, basis, _ean, line_no) in res.rows:
             g = groups.get(category)
             if g is None:
                 continue
@@ -600,8 +619,8 @@ def aggregate_archive(zip_path: Path, date: dt.date, config: Config, cities: dic
                 key = (chain, g.slug, area, m.retailer_eik, code)
                 a = agg.get(key)
                 if a is None:
-                    a = agg[key] = ArticleAgg(name=name, code=code, qty=q.total, pack=q.pack_count)
-                a.add(store, eff, regular, promo is not None)
+                    a = agg[key] = ArticleAgg(name=name, code=code, qty=q.total, pack=q.pack_count, eik=m.retailer_eik)
+                a.add(store, eff, regular, promo is not None, store_name, ekatte, line_no)
 
     review = review_articles(agg, decisions, config, per_group)
     grouped: dict[tuple[str, str, str], list[ArticleAgg]] = defaultdict(list)
@@ -614,6 +633,7 @@ def aggregate_archive(zip_path: Path, date: dt.date, config: Config, cities: dic
         all_stores = set().union(*city_stores.values())
         snaps[chain] = {"chain": chain, "name": chain_names[chain], "data_date": date.isoformat(),
                         "eiks": sorted(chain_eiks[chain]), "stores": len(all_stores),
+                        "entities": {e: entity_files[chain][e] for e in sorted(chain_eiks[chain])},
                         "cities": {ek: len(s) for ek, s in sorted(city_stores.items())}, "groups": {},
                         "review": review.get(chain, [])}
     for (chain, gslug, area) in sorted(grouped):
@@ -825,6 +845,15 @@ class Paths:
     seeds: Path     # database/seeds
     overrides: Path | None = None  # config/size_overrides.json (optional)
     reviews: Path | None = None    # config/review_decisions.json (optional; written by the admin page)
+    baskets: Path | None = None    # config/baskets.json (optional)
+
+    @property
+    def kzp_dir(self) -> Path:  # cached kolkostruva.bg compare pages, one file per big city
+        return self.state / "state" / "kzp"
+
+    @property
+    def kzp_accounts(self) -> Path:  # KZP entity name -> kolkostruva.bg account id
+        return self.state / "state" / "kzp_accounts.json"
 
     @property
     def chains_dir(self) -> Path:
@@ -847,15 +876,74 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+# ------------------------------------------------------------------ baskets + KZP-site cross-check
+# The 10 biggest cities by population (NSI), EKATTE: the site has a page for each and the data job
+# compares them with kolkostruva.bg. Keep in sync with apps/web/src/lib/sources.ts (BIG_CITIES).
+BIG_CITIES = ("68134", "56784", "10135", "07079", "63427", "68850", "56722", "67338", "72624", "83510")
+KZP_DAY_COLUMNS = ("today", "yesterday")
+
+
+@dataclass(frozen=True)
+class Basket:
+    slug: str
+    name: str
+    description: str
+    groups: tuple[str, ...]
+
+
+def load_baskets(path: Path | None, group_slugs: list[str]) -> list[Basket]:
+    """config/baskets.json; "groups": "all" = every tracked group. Missing file -> no baskets."""
+    if path is None or not path.exists():
+        return []
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    out = []
+    for b in raw.get("baskets", []):
+        groups = list(group_slugs) if b.get("groups") == "all" else list(b.get("groups") or [])
+        unknown = [g for g in groups if g not in group_slugs]
+        if not b.get("slug") or not b.get("name") or not groups or unknown or len(set(groups)) != len(groups):
+            raise ValueError(f"basket {b.get('slug')!r}: needs slug, name and known, unique groups (unknown: {unknown})")
+        out.append(Basket(b["slug"], b["name"], b.get("description", ""), tuple(groups)))
+    if len({b.slug for b in out}) != len(out):
+        raise ValueError("duplicate basket slug")
+    return out
+
+
+def kzp_column(pairs: list[tuple[float, dict]]) -> tuple[str, int]:
+    """Which KZP day column ("today"/"yesterday") holds the prices of our data date.
+
+    ``pairs``: (our chain's lowest pack price, that chain's KZP row) for the same group and city.
+    The column that agrees exactly more often wins (ties: today). Returns (column, matches).
+    """
+    hits = {c: sum(1 for ours, row in pairs if row.get(c) is not None and abs(row[c] - ours) < 0.005)
+            for c in KZP_DAY_COLUMNS}
+    col = "today" if hits["today"] >= hits["yesterday"] else "yesterday"
+    return col, hits[col]
+
+
+def compare_status(ours: float | None, theirs: float | None) -> str:
+    if ours is None:
+        return "no_ours"
+    if theirs is None:
+        return "no_kzp"
+    if abs(ours - theirs) < 0.005:
+        return "same"
+    return "kzp_lower" if theirs < ours else "ours_lower"
+
+
 class SiteGenerator:
-    def __init__(self, paths: Paths, now: dt.datetime | None = None):
+    def __init__(self, paths: Paths, now: dt.datetime | None = None,
+                 kzp_fetcher: kzpsite.Fetcher | None = None, kzp_pause: float = kzpsite.PAUSE_SECONDS):
+        """``kzp_fetcher``: reads one kolkostruva.bg compare page; None = no network (cached pages only)."""
         self.paths = paths
+        self.kzp_fetcher = kzp_fetcher
+        self.kzp_pause = kzp_pause
         self.config = load_config(paths.config)
         self.cities = load_cities(paths.seeds / "ekatte_settlements.csv")
         self.loose = load_loose_categories(paths.seeds / "kzp_categories.csv")
         self.resolver = ChainResolver(paths.seeds / "retailer_brands.csv", self.config.chain_names)
         self.overrides = load_size_overrides(paths.overrides, {g.slug for g in self.config.groups})
         self.decisions = load_review_decisions(paths.reviews, {g.slug for g in self.config.groups})
+        self.baskets = load_baskets(paths.baskets, [g.slug for g in self.config.groups])
         self.now = now
 
     # -- state
@@ -907,6 +995,8 @@ class SiteGenerator:
         active = {c: s for c, s in states.items()
                   if 0 <= (date - dt.date.fromisoformat(s["data_date"])).days <= STALE_DAYS}
 
+        if self.kzp_fetcher is not None:
+            self.refresh_kzp(date)
         history_csv, coverage, files = self.build_history(date, day.chains)
         files.update(self.build_outputs(date, active, generated_at))
         written = publish_dir(self.paths.out, files)
@@ -950,13 +1040,17 @@ class SiteGenerator:
         city_chains: dict[str, int] = Counter()
         city_stores: dict[str, int] = Counter()
         chains_out = []
+        accounts = self.load_kzp_accounts()
         for c, s in active.items():
             for ek, n in s["cities"].items():
                 city_chains[ek] += 1
                 city_stores[ek] += n
             chains_out.append({"slug": c, "name": s["name"], "data_date": s["data_date"],
                                "stale": s["data_date"] != date.isoformat(), "stores": s["stores"],
-                               "cities": len(s["cities"])})
+                               "cities": len(s["cities"]),
+                               "entities": [{"eik": e, "name": ent["name"], "file": ent["file"],
+                                             "kzp_account": accounts.get(ent["name"])}
+                                            for e, ent in s.get("entities", {}).items()]})
         chains_out.sort(key=lambda x: (-x["stores"], x["slug"]))
         cities_out = [{"ekatte": ek, "slug": self.cities[ek].slug, "name": self.cities[ek].name,
                        "municipality": self.cities[ek].municipality, "region": self.cities[ek].region,
@@ -967,7 +1061,117 @@ class SiteGenerator:
                  "cities": cities_out, "chains": chains_out}
         files["index.json"] = dumps(index, 2)
         files["review.json"] = dumps(self.review_doc(date, active, generated_at), 2)
+        if self.baskets:
+            files["baskets.json"] = dumps(self.basket_doc(date, active, generated_at), 4)
         return files
+
+    # -- KZP site cross-check
+    def load_kzp_accounts(self) -> dict[str, str]:
+        p = self.paths.kzp_accounts
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+    def load_kzp_cache(self, ekatte: str) -> dict:
+        p = self.paths.kzp_dir / f"{ekatte}.json"
+        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+    def refresh_kzp(self, date: dt.date) -> None:
+        """Read kolkostruva.bg for every big city once per data date and calendar day (cached in state)."""
+        now = (self.now or dt.datetime.now(SOFIA_TZ)).astimezone(SOFIA_TZ).replace(microsecond=0)
+        sets = {g.slug: g.kzp_category for g in self.config.groups}
+        accounts = self.load_kzp_accounts()
+        for ek in BIG_CITIES:
+            if ek not in self.cities:
+                continue
+            cache = self.load_kzp_cache(ek)
+            if cache.get("data_date") == date.isoformat() and cache.get("fetched_date") == now.date().isoformat():
+                continue
+            try:
+                groups = kzpsite.fetch_city(ek, sets, self.kzp_fetcher, pause=self.kzp_pause)
+            except kzpsite.SiteUnavailable as exc:
+                log.warning("KZP site cross-check skipped for this run: %s", exc)
+                break
+            if all(rows is None for rows in groups.values()):  # nothing readable: the site is down for us
+                log.warning("KZP site cross-check skipped for this run: no page of city %s could be read", ek)
+                break
+            write_if_changed(self.paths.kzp_dir / f"{ek}.json", dumps(
+                {"city": ek, "data_date": date.isoformat(), "fetched_date": now.date().isoformat(),
+                 "fetched_at": now.isoformat(), "groups": groups}, 2))
+            for rows in groups.values():
+                for r in rows or []:
+                    accounts[r["name"]] = r["account"]
+        if accounts:
+            write_if_changed(self.paths.kzp_accounts, dumps(dict(sorted(accounts.items())), 1))
+
+    def basket_doc(self, date: dt.date, active: dict[str, dict], generated_at: str) -> dict:
+        """baskets.json: each basket in each big city, priced with our data and with kolkostruva.bg."""
+        d = date.isoformat()
+        groups = {g.slug: g for g in self.config.groups}
+        by_entity = {ent["name"]: (c, eik) for c, s in active.items() for eik, ent in s.get("entities", {}).items()}
+        cities_out = {}
+        for ek in BIG_CITIES:
+            if ek not in self.cities:
+                continue
+            ours: dict[str, dict[str, dict]] = defaultdict(dict)  # group -> fresh chain -> cheapest pack
+            for c, s in active.items():
+                if s["data_date"] != d:
+                    continue  # stale chains never set the lowest price
+                for slug, areas in s["groups"].items():
+                    e = areas.get(ek)
+                    if e and e.get("min_pack"):
+                        ours[slug][c] = e["min_pack"]
+            cache = self.load_kzp_cache(ek)
+            kgroups = cache.get("groups", {}) if cache.get("data_date") == d else {}
+            pairs = [(ours[slug][hit[0]]["price"], r) for slug, rows in kgroups.items() for r in rows or []
+                     if (hit := by_entity.get(r["name"])) and hit[0] in ours.get(slug, {})]
+            col, matches = kzp_column(pairs) if pairs else (None, 0)
+            baskets_out = {}
+            for b in self.baskets:
+                items = []
+                chain_total: dict[str, float] = defaultdict(float)
+                chain_items: Counter = Counter()
+                for slug in b.groups:
+                    g = groups[slug]
+                    cand = ours.get(slug, {})
+                    for c, mp in cand.items():
+                        chain_total[c] += mp["price"]
+                        chain_items[c] += 1
+                    best = min(cand.items(), key=lambda kv: (kv[1]["price"], kv[0])) if cand else None
+                    theirs = None
+                    priced = [r for r in kgroups.get(slug) or [] if col and r.get(col) is not None]
+                    if priced:
+                        r = min(priced, key=lambda r: (r[col], r["pos"]))
+                        hit = by_entity.get(r["name"])
+                        theirs = {"name": r["name"], "chain": hit[0] if hit else None, "eik": hit[1] if hit else None,
+                                  "account": r["account"], "price": r[col],
+                                  "promo": bool(r.get("promo_today")) if col == "today" else None}
+                    items.append({"group": slug, "name": g.name, "unit_label": g.unit_label, "kzp_category": g.kzp_category,
+                                  "ours": {"chain": best[0], **best[1]} if best else None, "kzp": theirs,
+                                  "status": compare_status(best[1]["price"] if best else None,
+                                                           theirs["price"] if theirs else None)})
+                both = [i for i in items if i["ours"] and i["kzp"]]
+                n = len(items)
+                baskets_out[b.slug] = {
+                    "items": items,
+                    "ours_total": round(sum(i["ours"]["price"] for i in items if i["ours"]), 2),
+                    "ours_items": sum(1 for i in items if i["ours"]),
+                    "compared_items": len(both),
+                    "compared_ours_total": round(sum(i["ours"]["price"] for i in both), 2),
+                    "compared_kzp_total": round(sum(i["kzp"]["price"] for i in both), 2),
+                    "same_items": sum(1 for i in both if i["status"] == "same"),
+                    # chains with the whole basket first (cheapest first), then partial ones by coverage
+                    "chains": sorted(({"chain": c, "total": round(t, 2), "items": chain_items[c], "complete": chain_items[c] == n}
+                                      for c, t in chain_total.items()),
+                                     key=lambda x: (not x["complete"], -x["items"], x["total"], x["chain"])),
+                }
+            cities_out[ek] = {
+                "kzp": None if not kgroups else {"fetched_at": cache.get("fetched_at"), "column": col,
+                                                 "chain_prices_compared": len(pairs), "chain_prices_matched": matches},
+                "baskets": baskets_out,
+            }
+        return {"contract_version": CONTRACT_VERSION, "generated_at": generated_at, "data_date": d,
+                "baskets": [{"slug": b.slug, "name": b.name, "description": b.description, "groups": list(b.groups)}
+                            for b in self.baskets],
+                "cities": cities_out}
 
     def review_doc(self, date: dt.date, active: dict[str, dict], generated_at: str) -> dict:
         """Articles held back for the admin (/admin), minus those decided since their chain last reported."""
@@ -1002,7 +1206,7 @@ class SiteGenerator:
                                 "median_unit_price": num(statistics.median(ups)) if ups else None,
                                 "max_unit_price": ups[-1] if ups else None,
                                 "chains": sum(1 for ch in chains if not ch["stale"]), "offers": len(ups)},
-                    "chains": [{k: v for k, v in ch.items() if k != "unit_prices"} for ch in chains]}
+                    "chains": [{k: v for k, v in ch.items() if k not in ("unit_prices", "min_pack")} for ch in chains]}
 
         cities = {a: entry(areas[a]) for a in sorted(areas) if a != NATIONAL}
         return {"contract_version": CONTRACT_VERSION, "slug": g.slug, "name": g.name, "unit": g.unit,

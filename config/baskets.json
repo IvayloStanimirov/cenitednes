@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "_doc": [
+    "Consumer baskets compared on /koshnitsa (see data/README.md). Each item is ONE PACK of a tracked group at its",
+    "lowest price in the city, the same way the KZP site (kolkostruva.bg/compare) shows prices. groups: tracked group",
+    "slugs, or \"all\" for every tracked group. The small basket is our own selection of everyday staples; it is not",
+    "the КНСБ basket (whose exact list is not published in machine-readable form)."
+  ],
+  "baskets": [
+    {
+      "slug": "malka", "name": "Малка кошница",
+      "description": "15 основни храни — по една опаковка от всяка",
+      "groups": ["byal-hlyab", "prasno-mlyako", "kiselo-mlyako", "sirene-nasipno", "yaytsa-m", "krave-maslo",
+                 "tsyalo-pile", "olio", "byala-zahar", "brashno-tip-500", "oriz", "bob", "kartofi", "luk", "yabalki"]
+    },
+    {
+      "slug": "golyama", "name": "Голяма кошница",
+      "description": "Всички следени продукти от голямата потребителска кошница на КЗП — по една опаковка от всеки",
+      "groups": "all"
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 import Link from "next/link";
+import { BasketTeaser } from "@/components/Basket";
 import { BigCities } from "@/components/BigCities";
 import { CityProductCards } from "@/components/CityProductCards";
 import { CitySelect } from "@/components/city";
 import { ProductSearch } from "@/components/ProductSearch";
 import { Container, DataDateLine } from "@/components/ui";
-import { bigCityTiles, cardGroups, chainNames, defaultCityKey, getIndex, getPlaceSummary } from "@/lib/data";
+import { bigCities, bigCityTiles, cardGroups, chainNames, defaultCityKey, getBaskets, getIndex, getPlaceSummary } from "@/lib/data";
 import { formatTimestamp } from "@/lib/format";
 import { topChainsBySlug } from "@/lib/selectors";
 import { pageMeta } from "@/lib/seo";
@@ -25,6 +26,10 @@ export default function HomePage() {
     description: g.description,
     category: g.category,
   }));
+  const baskets = getBaskets();
+  const basketCity = bigCities().find((c) => c.ekatte === key) ?? bigCities()[0];
+  const basketDef = baskets?.baskets[0];
+  const basket = basketCity && basketDef ? baskets?.cities[basketCity.ekatte]?.baskets[basketDef.slug] : undefined;
   const initial = topChainsBySlug(getPlaceSummary(key), groups.map((g) => g.slug));
 
   return (
@@ -50,6 +55,10 @@ export default function HomePage() {
 
       <Container className="space-y-14 py-10">
         <BigCities tiles={bigCityTiles()} headingId="cities-heading" />
+
+        {basket && basketDef && basketCity && (
+          <BasketTeaser def={basketDef} result={basket} citySlug={basketCity.slug} cityName={basketCity.name} />
+        )}
 
         <CityProductCards
           categories={index.categories}

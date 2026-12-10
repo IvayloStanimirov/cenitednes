@@ -49,6 +49,17 @@ export interface IndexCity {
   stores: number;
 }
 
+/** A legal entity whose KZP file belongs to a chain. */
+export interface ChainEntity {
+  eik: string;
+  /** as in the KZP file name and on kolkostruva.bg, e.g. "КОМЕ СВА (КОМЕ ООД)" */
+  name: string;
+  /** file name inside the daily KZP archive */
+  file: string;
+  /** id of the entity on kolkostruva.bg/compare (&account=), when known */
+  kzp_account: string | null;
+}
+
 export interface IndexChain {
   slug: string;
   name: string;
@@ -56,6 +67,8 @@ export interface IndexChain {
   stale: boolean;
   stores: number;
   cities: number;
+  /** v2.1 (optional in older data) */
+  entities?: ChainEntity[];
 }
 
 export interface SiteIndex {
@@ -67,6 +80,17 @@ export interface SiteIndex {
   categories: IndexCategory[];
   cities: IndexCity[];
   chains: IndexChain[];
+}
+
+/** Where an offer's lowest price comes from: one row of the KZP file. */
+export interface OfferSource {
+  eik: string;
+  /** the store as written in the KZP file (field „Търговски обект“) */
+  store: string;
+  /** EKATTE of that store */
+  ekatte: string;
+  /** line number in the entity's CSV file (header = line 1) */
+  line: number;
 }
 
 export interface Offer {
@@ -82,6 +106,8 @@ export interface Offer {
   price_min: number;
   price_max: number;
   stores: number;
+  /** v2.1 (optional in older data) */
+  source?: OfferSource;
 }
 
 export interface ChainPrices {
@@ -153,4 +179,77 @@ export interface PlaceSummary {
   key: string;
   data_date: string;
   groups: Record<string, GroupInPlace>;
+}
+
+// ---------- baskets.json (v2.1) ----------
+
+export interface BasketDef {
+  slug: string;
+  name: string;
+  description: string;
+  groups: string[];
+}
+
+export interface BasketOurs {
+  chain: string;
+  name: string;
+  code: string;
+  qty_label: string;
+  price: number;
+  promo: boolean;
+  unit_price: number;
+  source: OfferSource;
+}
+
+export interface BasketKzp {
+  /** entity name as on kolkostruva.bg */
+  name: string;
+  chain: string | null;
+  eik: string | null;
+  account: string;
+  price: number;
+  promo: boolean | null;
+}
+
+export type BasketStatus = "same" | "kzp_lower" | "ours_lower" | "no_kzp" | "no_ours";
+
+export interface BasketItem {
+  group: string;
+  name: string;
+  unit_label: string;
+  kzp_category: number;
+  ours: BasketOurs | null;
+  kzp: BasketKzp | null;
+  status: BasketStatus;
+}
+
+export interface BasketChainTotal {
+  chain: string;
+  total: number;
+  items: number;
+  complete: boolean;
+}
+
+export interface BasketResult {
+  items: BasketItem[];
+  ours_total: number;
+  ours_items: number;
+  compared_items: number;
+  compared_ours_total: number;
+  compared_kzp_total: number;
+  same_items: number;
+  chains: BasketChainTotal[];
+}
+
+export interface BasketCity {
+  kzp: { fetched_at: string; column: "today" | "yesterday"; chain_prices_compared: number; chain_prices_matched: number } | null;
+  baskets: Record<string, BasketResult>;
+}
+
+export interface BasketsFile {
+  contract_version: ContractVersion;
+  generated_at: string;
+  data_date: string;
+  baskets: BasketDef[];
+  cities: Record<string, BasketCity>;
 }

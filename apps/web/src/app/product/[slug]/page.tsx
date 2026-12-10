@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductView } from "@/components/ProductView";
 import { Breadcrumbs, Container } from "@/components/ui";
-import { chainNames, defaultCityKey, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
+import { chainEntities, chainNames, defaultCityKey, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
 import { formatDate, formatUnitPrice, unitWord } from "@/lib/format";
 import { buildPlaceView } from "@/lib/product";
 import { pageMeta } from "@/lib/seo";
@@ -72,6 +72,7 @@ export default async function ProductPage({ params }: Props) {
         meta={{ slug: meta.slug, kzp_category: meta.kzp_category, name: meta.name, unit: meta.unit, unit_label: meta.unit_label }}
         initial={initial}
         chainNames={chainNames()}
+        chainEntities={chainEntities()}
         dataDate={dataDate}
       />
 

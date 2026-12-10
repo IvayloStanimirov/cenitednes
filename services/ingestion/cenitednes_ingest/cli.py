@@ -163,8 +163,13 @@ def cmd_site(args) -> None:
                           config=Path(args.config or root / "config" / "tracked_groups.json"),
                           seeds=root / "database" / "seeds",
                           overrides=Path(args.overrides or root / "config" / "size_overrides.json"),
-                          reviews=Path(args.reviews or root / "config" / "review_decisions.json"))
-    gen = sitegen.SiteGenerator(paths)
+                          reviews=Path(args.reviews or root / "config" / "review_decisions.json"),
+                          baskets=root / "config" / "baskets.json")
+    fetcher = None
+    if args.kzp_site:
+        from .sources import kzpsite
+        fetcher = kzpsite.fetch_compare
+    gen = sitegen.SiteGenerator(paths, kzp_fetcher=fetcher)
     last = gen.last_date()
     jobs: list[tuple[dt.date, Path | None, kzp.ArchiveRef | None]] = []
     if args.file:
@@ -240,6 +245,8 @@ def main(argv=None) -> None:
     s.add_argument("--config", help="default config/tracked_groups.json")
     s.add_argument("--overrides", help="per-article pack sizes (default config/size_overrides.json; optional)")
     s.add_argument("--reviews", help="admin review decisions (default config/review_decisions.json; optional)")
+    s.add_argument("--kzp-site", action="store_true",
+                   help="also read kolkostruva.bg/compare for the 10 big cities (basket cross-check; ~410 pages, once per day)")
     s.add_argument("--verbose", action="store_true", help="print per-group curation counts")
     s.set_defaults(fn=cmd_site)
     args = ap.parse_args(argv)

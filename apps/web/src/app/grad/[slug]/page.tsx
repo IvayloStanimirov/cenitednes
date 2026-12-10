@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BasketTeaser } from "@/components/Basket";
 import { CardsByCategory, CheckIcon, ExternalIcon } from "@/components/ProductCard";
 import { SelectCityOnVisit } from "@/components/SelectCityOnVisit";
 import { Container, DataDateLine } from "@/components/ui";
-import { bigCities, cardGroups, chainNames, getCityBySlug, getIndex, getPlaceSummary } from "@/lib/data";
+import { bigCities, cardGroups, chainNames, getBaskets, getCityBySlug, getIndex, getPlaceSummary } from "@/lib/data";
 import { chainsText, formatDate, inPrep, plural, regionLabel } from "@/lib/format";
 import { chainWins, topChainsBySlug } from "@/lib/selectors";
 import { pageMeta } from "@/lib/seo";
@@ -53,6 +54,9 @@ export default async function CityPage({ params }: Props) {
   const maxGroups = Math.max(1, ...wins.map((w) => w.groups));
   const others = bigCities().filter((c) => c.ekatte !== city.ekatte);
   const where = `${inPrep(city.name)} ${city.name}`;
+  const baskets = getBaskets();
+  const basketDef = baskets?.baskets[0];
+  const basket = basketDef ? baskets?.cities[city.ekatte]?.baskets[basketDef.slug] : undefined;
 
   return (
     <>
@@ -102,6 +106,8 @@ export default async function CityPage({ params }: Props) {
       </section>
 
       <Container className="space-y-14 py-10">
+        {basket && basketDef && <BasketTeaser def={basketDef} result={basket} citySlug={city.slug} cityName={city.name} />}
+
         {wins.length > 0 && (
           <section aria-labelledby="wins-heading" className="space-y-4">
             <div>

@@ -278,7 +278,8 @@ def test_aggregation(gen, tmp_path):
     assert lidl["stores"] == 2 and lidl["min_unit_price"] == 1.19 and not lidl["stale"]
     assert lidl["offers"] == [{"name": "Прясно мляко 3% 1 л", "code": "L1", "qty": 1.0, "qty_label": "1 л",
                                "price": 1.19, "regular_price": 1.35, "promo": True, "unit_price": 1.19,
-                               "price_min": 1.19, "price_max": 1.29, "stores": 2}]
+                               "price_min": 1.19, "price_max": 1.29, "stores": 2,
+                               "source": {"eik": LIDL, "store": "Лидл София 2", "ekatte": SOFIA, "line": 3}}]
     assert sofia["summary"] == {"min_unit_price": 1.19, "median_unit_price": 1.205, "max_unit_price": 1.22,
                                 "chains": 2, "offers": 2}
     nat = doc["national"]

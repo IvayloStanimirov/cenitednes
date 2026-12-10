@@ -10,6 +10,8 @@ import { chainWins, type CardGroup } from "./selectors";
 import { BIG_CITIES, productImage } from "./sources";
 import { CONTRACT_VERSION } from "./types";
 import type {
+  BasketsFile,
+  ChainEntity,
   CityPrices,
   GroupFile,
   GroupInPlace,
@@ -152,4 +154,14 @@ export function bigCityTiles(): { city: IndexCity; leader: { name: string; wins:
     const top = chainWins(getPlaceSummary(city.ekatte))[0];
     return { city, leader: top ? { name: names[top.chain] ?? top.chain, wins: top.wins } : null };
   });
+}
+
+/** baskets.json (null in older data / demo builds). */
+export function getBaskets(): BasketsFile | null {
+  return readJson<BasketsFile>("baskets.json");
+}
+
+/** chain slug -> its legal entities (for "Откъде е тази цена?"). */
+export function chainEntities(): Record<string, ChainEntity[]> {
+  return Object.fromEntries(getIndex().chains.map((c) => [c.slug, c.entities ?? []]));
 }

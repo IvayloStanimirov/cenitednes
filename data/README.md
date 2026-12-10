@@ -68,6 +68,14 @@ decisions to `config/review_decisions.json` (hand edits are fine); a push of tha
 A rejected article is never shown. An approved one comes back for review only if its unit price moves by
 more than 25% while still an outlier. Thresholds: `REVIEW_*` in `services/ingestion/cenitednes_ingest/sitegen.py`.
 
+## Baskets and the KZP site (`config/baskets.json`, `state/kzp/`)
+
+`config/baskets.json` defines the baskets on `/koshnitsa` (group slugs, or `"all"`). With `--kzp-site` the
+`site` command also reads kolkostruva.bg/compare for the 10 biggest cities (41 pages each, ~0.4 s apart,
+once per `data_date` and day) and caches the rows in `state/kzp/{ekatte}.json`, plus the entity → account ids in
+`state/kzp_accounts.json`. If the site is down the run still succeeds: baskets are published without KZP prices.
+The output is `apps/web/public/data/baskets.json` (see docs/site-data-contract.md).
+
 ## Re-running
 
 - Processing the newest date again is idempotent: its history rows are replaced and every file comes out byte-identical.

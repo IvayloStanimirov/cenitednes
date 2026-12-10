@@ -16,6 +16,7 @@ on:
       - config/review_decisions.json
       - config/size_overrides.json
       - config/tracked_groups.json
+      - config/baskets.json
   workflow_dispatch:
     inputs:
       reprocess:
@@ -33,7 +34,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -51,7 +52,7 @@ jobs:
         env:
           PYTHONPATH: services/ingestion
           TZ: Europe/Sofia
-        run: python -m cenitednes_ingest site --reprocess
+        run: python -m cenitednes_ingest site --reprocess --kzp-site
 
       - name: Build site data from new KZP archive(s)
         env:
@@ -59,7 +60,7 @@ jobs:
           TZ: Europe/Sofia
         # Processes every listed archive newer than data/state/meta.json, oldest first.
         # Exit 0 when nothing is new; non-zero on download, parse or validation errors.
-        run: python -m cenitednes_ingest site --latest
+        run: python -m cenitednes_ingest site --latest --kzp-site
 
       - name: Commit and push changes
         run: |

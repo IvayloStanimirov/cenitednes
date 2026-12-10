@@ -54,3 +54,16 @@ export const BIG_CITIES = [
 export function productImage(slug: string): string {
   return `/img/products/${slug}.svg`;
 }
+
+/** The daily KZP open-data archive that contains a chain's file for `date` (kept by KZP for 14 days). */
+export function kzpArchiveUrl(date: string): string {
+  return `https://kolkostruva.bg/opendata_files/${date}.zip`;
+}
+
+/** KZP keeps the last 14 daily archives online. */
+export const KZP_ARCHIVE_DAYS = 14;
+
+/** One chain's stores and prices for a product group in one settlement, on kolkostruva.bg. */
+export function kzpChainUrl(kzpCategory: number, placeKey: string, account: string): string {
+  return `${kzpCompareUrl(kzpCategory, placeKey)}&account=${encodeURIComponent(account)}`;
+}

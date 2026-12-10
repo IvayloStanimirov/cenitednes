@@ -5,6 +5,7 @@ import { CitySelect } from "./city";
 const NAV = [
   { href: "/products", label: "Продукти" },
   { href: "/grad", label: "Градове" },
+  { href: "/koshnitsa", label: "Кошница" },
   { href: "/stores", label: "Магазини" },
   { href: "/about", label: "Относно" },
 ];

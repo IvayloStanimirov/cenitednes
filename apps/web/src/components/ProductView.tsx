@@ -9,14 +9,14 @@ import { NATIONAL_KEY } from "@/lib/config";
 import { bestFreshUnit, buildPlaceView, chartChains, historyPath, type PlaceView } from "@/lib/product";
 import { chainsText, formatDate, formatPrice, formatUnitPrice, inPrep, offersText, rangeText, storesText } from "@/lib/format";
 import { placeLabel } from "@/lib/selectors";
-import type { ChainPrices, GroupFile, HistoryFile, Offer } from "@/lib/types";
+import type { ChainEntity, ChainPrices, GroupFile, HistoryFile, Offer } from "@/lib/types";
 import { CitySelect, useCity, type LoadStatus } from "./city";
 import { LoadNotice } from "./LoadNotice";
 import { getJson } from "./fetch-cache";
 import { PriceHistoryChart } from "./PriceHistoryChart";
 import { Badge, StaleBadge } from "./ui";
-import { ExternalIcon, KzpLink } from "./ProductCard";
-import { CHAIN_WEBSITES } from "@/lib/sources";
+import { KzpLink } from "./ProductCard";
+import { PriceSource } from "./PriceSource";
 
 export interface ProductMeta {
   slug: string;
@@ -104,16 +104,12 @@ function OffersList({ chain, offers, unitLabel }: { chain: string; offers: Offer
   );
 }
 
-function ChainSite({ chain, name }: { chain: string; name: string }) {
-  const url = CHAIN_WEBSITES[chain];
-  if (!url) return null;
-  return (
-    <a href={url} target="_blank" rel="noopener" className="mt-1 inline-flex items-center gap-1 text-sm text-primary underline">
-      сайт на веригата
-      <ExternalIcon />
-      <span className="sr-only">{name} (нов раздел)</span>
-    </a>
-  );
+interface SourceContext {
+  entities: Record<string, ChainEntity[]>;
+  buildDate: string;
+  kzpCategory: number;
+  placeKey: string;
+  cityName: (ekatte: string) => string | undefined;
 }
 
 function ChainRow({
@@ -121,11 +117,13 @@ function ChainRow({
   isBest,
   name,
   unitLabel,
+  src,
 }: {
   c: ChainPrices;
   isBest: boolean;
   name: string;
   unitLabel: string;
+  src: SourceContext;
 }) {
   const o = c.offers[0];
   if (!o) return null;
@@ -136,6 +134,19 @@ function ChainRow({
         {o.qty_label} · {rangeText(o.price_min, o.price_max, o.stores)}
       </span>
       <OffersList chain={name} offers={c.offers} unitLabel={unitLabel} />
+      <PriceSource
+        chain={c.chain}
+        chainName={name}
+        code={o.code}
+        stores={o.stores}
+        source={o.source}
+        entities={src.entities[c.chain] ?? []}
+        dataDate={c.data_date}
+        buildDate={src.buildDate}
+        kzpCategory={src.kzpCategory}
+        placeKey={src.placeKey}
+        cityName={src.cityName}
+      />
     </>
   );
   // Phones (< md): two columns — chain + article | unit price + pack price. Wider screens: four columns.
@@ -145,7 +156,6 @@ function ChainRow({
       <th scope="row" className={`py-3 pr-2 pl-2 text-left font-normal md:pr-3 ${isBest ? "border-l-4 border-l-primary" : "border-l-4 border-l-transparent"}`}>
         <span className="block font-semibold">{name}</span>
         <span className="block text-sm text-muted">{storesText(c.stores)}</span>
-        <ChainSite chain={c.chain} name={name} />
         <span className="mt-1 flex flex-wrap gap-1">
           {isBest && <Badge tone="best">Най-ниска</Badge>}
           {c.stale && <StaleBadge date={c.data_date} />}
@@ -180,11 +190,13 @@ export function ProductView({
   meta,
   initial,
   chainNames,
+  chainEntities,
   dataDate,
 }: {
   meta: ProductMeta;
   initial: PlaceView;
   chainNames: Record<string, string>;
+  chainEntities: Record<string, ChainEntity[]>;
   dataDate: string;
 }) {
   const { cities, cityName } = useCity();
@@ -300,6 +312,13 @@ export function ProductView({
                       isBest={!c.stale && bestUnit !== null && c.min_unit_price <= bestUnit}
                       name={nameOf(c.chain)}
                       unitLabel={ul}
+                      src={{
+                        entities: chainEntities,
+                        buildDate: dataDate,
+                        kzpCategory: meta.kzp_category,
+                        placeKey: view.key,
+                        cityName: (k) => cities.find((x) => x.k === k)?.n,
+                      }}
                     />
                   ))}
                 </tbody>

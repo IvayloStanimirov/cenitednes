@@ -42,12 +42,13 @@ Changes from v1: history is split into one file per group and area (`history/{sl
     { "ekatte": "68134", "slug": "sofia", "name": "София", "municipality": "SOF46", "region": "София (столица)", "chains": 24, "stores": 706 }
   ],
   "chains": [
-    { "slug": "lidl", "name": "Lidl", "data_date": "2026-12-07", "stale": false, "stores": 149, "cities": 63 }
+    { "slug": "lidl", "name": "Lidl", "data_date": "2026-12-07", "stale": false, "stores": 149, "cities": 63,
+      "entities": [ { "eik": "131071587", "name": "Лидл България", "file": "Лидл България_131071587.csv", "kzp_account": "2" } ] }
   ]
 }
 ```
 
-`cities` is sorted by number of stores (desc); only cities with at least one tracked offer are listed. `region` is the oblast name (from the first 3 letters of the EKATTE municipality code: `SOF` = "София (столица)", `SFO` = "София (област)", `RSE` = "Русе", ...), to tell settlements with the same name apart. `chains` lists every chain that has tracked offers within the last 7 days. `groups[].national` is `null` when no chain has offers in the group; its `min_unit_price`/`median_unit_price` are `null` when only stale chains have.
+`cities` is sorted by number of stores (desc); only cities with at least one tracked offer are listed. `region` is the oblast name (from the first 3 letters of the EKATTE municipality code: `SOF` = "София (столица)", `SFO` = "София (област)", `RSE` = "Русе", ...), to tell settlements with the same name apart. `chains` lists every chain that has tracked offers within the last 7 days. `chains[].entities` (added in data version 2.1, may be absent in older data) lists the legal entities whose KZP files make up the chain: `name` = the file name without the ЕИК (also the name kolkostruva.bg shows), `file` = the CSV file name inside the daily archive, `kzp_account` = the entity's id on kolkostruva.bg/compare (`&account=`), or `null` when not seen there yet. `groups[].national` is `null` when no chain has offers in the group; its `min_unit_price`/`median_unit_price` are `null` when only stale chains have.
 
 ## `groups/{slug}.json`
 
@@ -84,7 +85,8 @@ Current prices for one product group, for every city plus a national view.
               "unit_price": 1.01,
               "price_min": 1.01,
               "price_max": 1.25,
-              "stores": 98
+              "stores": 98,
+              "source": { "eik": "207064349", "store": "Минимарт, 1043 гр. София, ул. Граф Игнатиев 41", "ekatte": "68134", "line": 6840 }
             }
           ]
         }
@@ -98,6 +100,7 @@ Current prices for one product group, for every city plus a national view.
 - `chains` lists fresh chains sorted by `min_unit_price` ascending, then stale chains sorted the same way; `offers` holds the **3 cheapest articles by unit price** for that chain in that city, sorted ascending.
 - `price` = the lowest effective price of that article among the chain's stores in the city; `price_min`/`price_max` = range across those stores (equal when all stores agree); `regular_price` = regular price at the store with the lowest effective price (always a number, never `null`: KZP rows without a valid regular price are rejected); `promo` = that price is a promotion.
 - `stores` on a chain = stores of that chain in the city with at least one offer in the group; on an offer = stores carrying that article.
+- `source` (2.1, optional) = where `price` comes from: the entity's ЕИК, the store (field „Търговски обект“) and its EKATTE, and the line number in the entity's CSV file in that day's KZP archive (header = line 1). Shown on the product page under „Откъде е тази цена?“.
 - `national.chains[].offers[].stores` counts stores nationally.
 
 ## `history/{slug}/{ekatte}.json` and `history/{slug}/national.json`
@@ -153,3 +156,44 @@ The public pages do not read this file.
 - `held: true` (ratio < `hold_low` or > `hold_high`): the article is **left out of every other file** until it is approved. `held: false`: it is shown normally and only listed for a look.
 - Items are sorted held first, then by group and ratio. Items already settled by `config/review_decisions.json` are left out.
 - Decisions (`config/review_decisions.json`, key chain + group + code): `approved` shows the article; `rejected` leaves it out of every file, outlier or not.
+
+## `baskets.json`
+
+Consumer baskets (`config/baskets.json`) priced in each of the 10 biggest cities, with our data and with the
+official comparison on kolkostruva.bg/compare. Shown on `/koshnitsa` and `/koshnitsa/{city}`. Absent in older
+data; the pages are then not built.
+
+```json
+{
+  "contract_version": 2, "generated_at": "...", "data_date": "2026-12-09",
+  "baskets": [ { "slug": "malka", "name": "Малка кошница", "description": "...", "groups": ["byal-hlyab", "..."] } ],
+  "cities": {
+    "68134": {
+      "kzp": { "fetched_at": "2026-12-10T15:25:35+02:00", "column": "yesterday", "chain_prices_compared": 542, "chain_prices_matched": 485 },
+      "baskets": {
+        "malka": {
+          "items": [ {
+            "group": "prasno-mlyako", "name": "Прясно мляко", "unit_label": "л", "kzp_category": 6,
+            "ours": { "chain": "minimart", "name": "...", "code": "900007105", "qty_label": "1 л", "price": 1.01, "promo": false,
+                      "unit_price": 1.01, "source": { "eik": "...", "store": "...", "ekatte": "68134", "line": 6840 } },
+            "kzp": { "name": "КОМЕ СВА (КОМЕ ООД)", "chain": "kome-sva", "eik": "...", "account": "100", "price": 0.79, "promo": null },
+            "status": "kzp_lower"
+          } ],
+          "ours_total": 18.51, "ours_items": 15, "compared_items": 15,
+          "compared_ours_total": 18.51, "compared_kzp_total": 18.11, "same_items": 13,
+          "chains": [ { "chain": "kaufland", "total": 24.21, "items": 15, "complete": true } ]
+        }
+      }
+    }
+  }
+}
+```
+
+- Every item is **one pack**: `ours` = the cheapest pack (by pack price) of the group in the city among chains that
+  reported for `data_date`; `kzp` = the lowest price kolkostruva.bg lists for the same KZP group (`set`) and city.
+- `kzp.column`: kolkostruva.bg shows a „Вчера“ and a „Днес“ column without dates. The generator picks the one
+  that agrees more often with our per-chain cheapest pack (`chain_prices_matched` of `chain_prices_compared`).
+  `kzp.promo` is only known for „Днес“ (`null` otherwise). `kzp.chain`/`eik` are `null` for entities we do not track.
+- `status`: `same` (equal to the cent), `kzp_lower`, `ours_lower`, `no_kzp` (no KZP price read), `no_ours`.
+- `chains`: the whole basket bought in one chain; chains with every item first (cheapest first), then partial ones.
+- `cities.{ekatte}.kzp` is `null` when kolkostruva.bg could not be read for that `data_date`; then every `kzp` is `null`.
