@@ -70,7 +70,7 @@ jobs:
           TZ: Europe/Sofia
         run: python -m cenitednes_ingest eu
 
-      - name: Refresh shop prices abroad (Croatian official price lists)
+      - name: Refresh shop prices abroad (Croatian and Serbian official price lists)
         if: github.event_name != 'push'
         continue-on-error: true  # never blocks the price update; a chain that fails keeps its previous offers
         env:

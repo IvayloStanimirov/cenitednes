@@ -176,7 +176,7 @@ def cmd_eu(args) -> None:
 
 
 def cmd_europe(args) -> None:
-    """Refresh apps/web/public/data/europe.json (shop prices abroad, today Croatia). Never fails the job: a
+    """Refresh apps/web/public/data/europe.json (shop prices abroad: Croatia, Serbia). Never fails the job: a
     chain that cannot be read keeps its previous offers; the file is rewritten only when the data changed."""
     import json as _json
     from . import europe, sitegen
@@ -281,7 +281,7 @@ def main(argv=None) -> None:
     e = sub.add_parser("eu", help="refresh EU statistics (Eurostat, EC agri-food prices) for /zashto")
     e.add_argument("--out", help="contract output dir (default apps/web/public/data)")
     e.set_defaults(fn=cmd_eu)
-    x = sub.add_parser("europe", help="refresh europe.json: shop prices abroad (Croatian official price lists)")
+    x = sub.add_parser("europe", help="refresh europe.json: shop prices abroad (Croatian and Serbian official price lists)")
     x.add_argument("--out", help="output dir (default apps/web/public/data)")
     x.set_defaults(fn=cmd_europe)
     s = sub.add_parser("site", help="build static-site JSON files from KZP archive(s), no database")

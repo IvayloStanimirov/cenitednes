@@ -84,13 +84,18 @@ vegetable supply chain) for BG, DE, ES, IT, HR, RO. The workflow runs it on ever
 the job, and a source that is down keeps its previous values. What is fetched and which tracked groups each
 series explains is defined in `services/ingestion/cenitednes_ingest/sources/eustats.py`.
 
-## Shop prices abroad (`europe` command, `config/hr_groups.json`)
+## Shop prices abroad (`europe` command, `config/hr_groups.json`, `config/rs_groups.json`)
 
 `python -m cenitednes_ingest europe` refreshes `apps/web/public/data/europe.json`. Croatian retailers must
 publish a machine-readable price list per store every day; the command reads one Zagreb store each of Lidl,
 Kaufland and Konzum (3 files a day, only from pages their robots.txt allows) and matches the articles to our
 groups with the Croatian name rules in `config/hr_groups.json`. To fix a wrong match, edit the group's
 `include` / `exclude` regex there. The workflow runs it on every scheduled run and it never fails the job.
+
+Serbia (since 1 September 2026 large retailers must publish their price lists): the command reads Lidl Srbija's
+all-stores file linked from https://www.lidl.rs/ (~30 MB, one file a day), keeps the Belgrade store with the
+largest assortment, converts dinars to euros at the National Bank of Serbia's middle rate of the day and matches
+the articles with the Serbian rules in `config/rs_groups.json`.
 
 ## Re-running
 

@@ -1,11 +1,15 @@
-"""Shop prices of our tracked product groups in other EU countries -> apps/web/public/data/europe.json.
+"""Shop prices of our tracked product groups in other European countries -> apps/web/public/data/europe.json.
 
-Today: Croatia, from the chains' official daily price lists (see sources/hrprices.py). For each chain we
-read one Zagreb store, match its articles to our groups with config/hr_groups.json and keep the cheapest
-matching article per group, with the official file as the proof link.
+- Croatia: the chains' official daily price lists (sources/hrprices.py), one Zagreb store per chain, rules
+  in config/hr_groups.json.
+- Serbia: the chains' official price lists (sources/rsprices.py), today Lidl, one Belgrade store, rules in
+  config/rs_groups.json; dinars converted to euros at the National Bank of Serbia's middle rate of the day.
 
-Robustness: a chain whose file cannot be found, downloaded or parsed keeps its previous block (with its
-own, older date) instead of failing the job; the file is rewritten only when the data changed.
+For each chain we match its articles to our groups and keep the cheapest matching article per group, with
+the official file as the proof link.
+
+Robustness: a chain (or country) whose file cannot be found, downloaded or parsed keeps its previous block
+(with its own, older date) instead of failing the job; the file is rewritten only when the data changed.
 """
 
 from __future__ import annotations
@@ -19,6 +23,7 @@ from pathlib import Path
 from typing import Callable
 
 from .sources import hrprices as hr
+from .sources import rsprices as rs
 
 log = logging.getLogger(__name__)
 
@@ -37,6 +42,19 @@ HR_META = {
     },
     "method": "По един магазин на верига в Загреб; за всеки продукт — най-евтиният подходящ артикул на веригата, "
               "сравнен по цена за кг / л / брой.",
+}
+
+
+RS_META = {
+    "code": "RS",
+    "name": "Сърбия",
+    "city": "Белград",
+    "source": {
+        "name": "Официални ценови листи на веригите (задължителни в Сърбия от 1 септември 2026 г.)",
+        "url": "https://data.gov.rs/",
+    },
+    "method": "Един магазин на Lidl в Белград; за всеки продукт — най-евтиният подходящ артикул, сравнен по цена за "
+              "кг / л / брой. Цените са в динари и са превърнати в евро по официалния курс на Народната банка на Сърбия.",
 }
 
 
@@ -114,7 +132,14 @@ def build_croatia(previous: dict | None, rules: list[hr.HrRule], today: dt.date,
                 kept.append(chain)
         sleep(hr.PAUSE_SECONDS)
 
-    groups = _country_groups(matches, {r.slug: r.unit for r in rules}, reference)
+    groups = _finish_groups(_country_groups(matches, {r.slug: r.unit for r in rules}, reference), kept, prev_groups, rules)
+    dates = sorted(c["date"] for c in chains if c.get("date"))
+    doc = {**HR_META, "date": dates[-1] if dates else None, "chains": chains, "groups": dict(sorted(groups.items()))}
+    return doc, failed
+
+
+def _finish_groups(groups: dict[str, dict], kept: list[str], prev_groups: dict, rules: list[hr.HrRule]) -> dict[str, dict]:
+    """Carry the previous offers of chains that could not be read today; add notes; recompute min/median."""
     for chain in kept:  # carry the old offers of a chain whose list could not be read today
         for slug, g in prev_groups.items():
             old = [o for o in g.get("offers", []) if o["chain"] == chain]
@@ -129,19 +154,54 @@ def build_croatia(previous: dict | None, rules: list[hr.HrRule], today: dt.date,
         prices = [o["unit_price"] for o in g["offers"]]
         g["min_unit_price"] = prices[0]
         g["median_unit_price"] = round(statistics.median(prices), 4)
+    return groups
 
-    dates = sorted(c["date"] for c in chains if c.get("date"))
-    doc = {**HR_META, "date": dates[-1] if dates else None, "chains": chains, "groups": dict(sorted(groups.items()))}
-    return doc, failed
+
+def build_serbia(previous: dict | None, rules: list[hr.HrRule], today: dt.date, reference: dict[str, float],
+                 get: Callable[[str], str] = rs._get_text,
+                 get_bytes: Callable[[str], bytes] = rs._get_bytes) -> tuple[dict | None, list[str]]:
+    """Serbia today: Lidl only. On any failure the previous Serbian block is kept as it was."""
+    try:
+        url = rs.find_lidl(get)
+        store = rs.parse_stores(get_bytes(url))
+        if len(store.articles) < 500:
+            raise ValueError(f"only {len(store.articles)} articles")
+        rate = rs.eur_rate(today, get)
+        if rate is None:
+            raise ValueError("no NBS euro rate")
+        arts = [rs.to_eur(a, rate[0]) for a in store.articles]
+        matches = {"lidl": {r.slug: hr.match(arts, r) for r in rules}}
+        chains = [{"chain": "lidl", "name": "Lidl", "store": store.label, "url": url, "date": store.date,
+                   "articles": len(arts)}]
+        groups = _finish_groups(_country_groups(matches, {r.slug: r.unit for r in rules}, reference), [], {}, rules)
+    except Exception as exc:  # never fails the job
+        log.warning("RS lidl failed: %s", exc)
+        return previous, ["RS:lidl"]
+    doc = {**RS_META, "date": store.date, "currency": {"code": "RSD", "per_eur": round(rate[0], 4), "date": rate[1],
+                                                       "source": "Народна банка на Сърбия, среден курс"},
+           "chains": chains, "groups": dict(sorted(groups.items()))}
+    return doc, []
 
 
 def build_europe(previous: dict | None, generated_at: str, rules_path: Path, today: dt.date, reference: dict[str, float],
                  get: Callable[[str], str] = hr._get_text,
-                 sleep: Callable[[float], None] = time.sleep) -> EuropeResult:
+                 sleep: Callable[[float], None] = time.sleep,
+                 rs_rules_path: Path | None = None,
+                 rs_get: Callable[[str], str] = rs._get_text,
+                 rs_get_bytes: Callable[[str], bytes] = rs._get_bytes) -> EuropeResult:
+    """rules_path: config/hr_groups.json; rs_rules_path defaults to rs_groups.json next to it (Serbia is
+    skipped when that file does not exist)."""
     prev_countries = {c["code"]: c for c in (previous or {}).get("countries", [])}
     rules = hr.load_rules(rules_path)
     hr_doc, failed = build_croatia(prev_countries.get("HR"), rules, today, reference, get, sleep)
     countries = [hr_doc] if hr_doc["chains"] else ([prev_countries["HR"]] if "HR" in prev_countries else [])
+    rs_path = rs_rules_path or rules_path.with_name("rs_groups.json")
+    if rs_path.exists():
+        rs_doc, rs_failed = build_serbia(prev_countries.get("RS"), hr.load_rules(rs_path), today, reference,
+                                         rs_get, rs_get_bytes)
+        failed += rs_failed
+        if rs_doc:
+            countries.append(rs_doc)
     return EuropeResult({"generated_at": generated_at, "countries": countries}, failed)
 
 

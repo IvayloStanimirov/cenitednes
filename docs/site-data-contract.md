@@ -231,7 +231,7 @@ file when it republishes the data dir). Rewritten only when the data changed.
 
 ## `europe.json` (/evropa and the product pages)
 
-Shop prices of our tracked groups in other EU countries — today Croatia. Written by
+Shop prices of our tracked groups in other European countries — Croatia and Serbia. Written by
 `python -m cenitednes_ingest europe` (not by `site`; `site` keeps the file when it republishes the data dir).
 Rewritten only when the data changed.
 
@@ -247,12 +247,19 @@ Rewritten only when the data changed.
                           "offers": [ { "chain": "kaufland", "name": "KLC.Ulje suncokretovo 1L PET_OC", "brand": "KLC",
                                         "ean": "...", "price": 1.49, "regular_price": 1.49, "promo": false,
                                         "qty": 1.0, "unit_price": 1.49, "matches": 8 } ] } }
+  }, {
+    "code": "RS", "name": "Сърбия", "city": "Белград", "date": "2026-12-10", "source": {...}, "method": "...",
+    "currency": { "code": "RSD", "per_eur": 117.7042, "date": "2026-12-11", "source": "Народна банка на Сърбия, среден курс" },
+    "chains": [ { "chain": "lidl", ... } ], "groups": { ... }
   } ]
 }
 ```
 
-- One store per chain (Zagreb); `chains[].url` is the chain's official price list of that day — the proof link.
+- One store per chain (Zagreb, Belgrade); `chains[].url` is the chain's official price list of that day — the proof link.
 - `groups[slug].offers`: the cheapest matching article per chain, by `unit_price` (EUR per kg / l / piece, the
   unit of the group). `qty` is in that unit. `note` says what the foreign product is when it differs from ours.
 - Articles below 20 % of the group's Bulgarian national median are dropped as data errors.
-- A chain whose list cannot be read keeps its previous block and offers (with its own, older `date`).
+- A chain whose list cannot be read keeps its previous block and offers (with its own, older `date`); for Serbia
+  the whole country block is kept.
+- `currency` (only for countries without the euro): prices are already in EUR, converted at `per_eur` units of
+  the local currency per euro (the central bank's middle rate of `date`).

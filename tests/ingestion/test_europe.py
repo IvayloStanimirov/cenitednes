@@ -12,6 +12,7 @@ from cenitednes_ingest.sources import hrprices as hr
 ROOT = Path(__file__).resolve().parents[2]
 RULES = hr.load_rules(ROOT / "config" / "hr_groups.json")
 RULE = {r.slug: r for r in RULES}
+NO_RS = ROOT / "config" / "does-not-exist.json"  # Croatia-only runs (Serbia: test_rsprices.py)
 
 LIDL_HEAD = ("NAZIV_ROBE;SIFRA_ROBE;MARKA_ROBE;NETO_KOLICINA;JEDINICA_MJERE;MALOPRODAJNA_CIJENA_ROBE;"
              "MPC_ZA_VRIJEME_POSEBNOG_OBLIKA_PRODAJE;NAJNIZA_CIJENA_U_POSLJ_30_DANA;CIJENA_ZA_JEDINICIN_MJERE_ROBE;"
@@ -115,7 +116,7 @@ def test_build_europe_end_to_end_and_fallback():
     files = {"lidl": _big(LIDL), "kaufland": _big(KAUF), "konzum": _big(KONZ)}
     ref = {"morkovi": 0.975, "olio": 2.04, "yaytsa-m": 0.265, "krastavitsi": 2.55}
     res = europe.build_europe(None, "t", ROOT / "config" / "hr_groups.json", dt.date(2026, 12, 11), ref,
-                              get=_fake_get(files), sleep=lambda s: None)
+                              get=_fake_get(files), sleep=lambda s: None, rs_rules_path=NO_RS)
     assert res.failed == []
     hrc = res.doc["countries"][0]
     assert hrc["code"] == "HR" and hrc["date"] == "2026-12-11"
@@ -127,7 +128,8 @@ def test_build_europe_end_to_end_and_fallback():
 
     # next day Lidl is down: its block and offers are carried over, the others are fresh
     again = europe.build_europe(res.doc, "t2", ROOT / "config" / "hr_groups.json", dt.date(2026, 12, 11), ref,
-                                get=_fake_get(files, broken={"lidl.hr"}), sleep=lambda s: None)
+                                get=_fake_get(files, broken={"lidl.hr"}), sleep=lambda s: None,
+                                rs_rules_path=NO_RS)
     assert again.failed == ["HR:lidl"]
     hr2 = again.doc["countries"][0]
     assert {c["chain"] for c in hr2["chains"]} == {"lidl", "kaufland", "konzum"}

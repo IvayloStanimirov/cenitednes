@@ -1,10 +1,31 @@
-// Bulgaria vs other EU countries on shop prices (europe.json + our KZP group files).
+// Bulgaria vs other European countries on shop prices (europe.json + our KZP group files).
 // The fair headline compares the SAME chains in both countries: Lidl and Kaufland sell in Bulgaria and
-// in Croatia, so "the lowest price at Lidl or Kaufland" means the same thing on both sides.
+// in Croatia (in Serbia only Lidl), so "the lowest price at Lidl or Kaufland" means the same thing on both
+// sides.
 import type { ChainPrices, EuropeCountry, EuropeFile, EuropeOffer, GroupFile, Offer } from "./types";
 
 /** Chains that sell in Bulgaria and abroad; compared like for like. */
 export const SHARED_CHAINS = ["lidl", "kaufland"] as const;
+
+/** Display order of the countries, and the colour of each (validated against the Bulgarian green #166534
+ * and each other: Croatia blue, Serbia magenta; checked with the dataviz validator, worst CVD ΔE 13.2; both ≥ 3:1 on white). */
+export const COUNTRY_ORDER = ["HR", "RS"];
+export const COUNTRY_COLOR: Record<string, string> = { HR: "#257de0", RS: "#c0399a" };
+
+/** "в Хърватия", "в Сърбия" — the country names all take "в". */
+export function inCountry(c: { name: string }): string {
+  return `в ${c.name}`;
+}
+
+export function countries(file: EuropeFile | null): EuropeCountry[] {
+  const list = file?.countries ?? [];
+  return [...list].sort((a, b) => COUNTRY_ORDER.indexOf(a.code) - COUNTRY_ORDER.indexOf(b.code));
+}
+
+/** The shared chains this country has data for (Croatia: Lidl and Kaufland; Serbia: Lidl). */
+export function sharedChainsOf(c: EuropeCountry): string[] {
+  return SHARED_CHAINS.filter((ch) => c.chains.some((x) => x.chain === ch));
+}
 
 export function country(file: EuropeFile | null, code: string): EuropeCountry | null {
   return file?.countries.find((c) => c.code === code) ?? null;
@@ -36,7 +57,8 @@ export interface SameChainCompare {
 export function sameChainCompare(group: GroupFile | null, c: EuropeCountry | null, slug: string): SameChainCompare | null {
   let bg: { v: number; chain: string } | null = null;
   let ab: { v: number; chain: string } | null = null;
-  for (const ch of SHARED_CHAINS) {
+  // only the chains both countries have: with Lidl alone in Serbia, Kaufland's Bulgarian price must not count
+  for (const ch of c ? sharedChainsOf(c) : []) {
     const b = bgChainBest(group, ch);
     if (b && (!bg || b.chain.min_unit_price < bg.v)) bg = { v: b.chain.min_unit_price, chain: ch };
     const a = abroadOffer(c, slug, ch);

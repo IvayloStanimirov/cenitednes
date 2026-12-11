@@ -356,6 +356,8 @@ export interface EuropeCountry {
   source: SourceInfo;
   method: string;
   date: string | null;
+  /** countries without the euro: prices are already converted at this official rate */
+  currency?: { code: string; per_eur: number; date: string; source: string };
   chains: EuropeChain[];
   groups: Record<string, EuropeGroup>;
 }

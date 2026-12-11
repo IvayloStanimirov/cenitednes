@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "_doc": [
+    "Serbian article names -> our tracked groups, for the Serbian price lists (services/ingestion/cenitednes_ingest/sources/rsprices.py).",
+    "Same format as hr_groups.json: include/exclude are case-insensitive regexes on 'name brand'; unit as in tracked_groups.json;",
+    "min_qty/max_qty in kg or l; count: regex whose group 1 is the number of pieces (unit pc); note: shown on the site when the Serbian product differs.",
+    "Left out on purpose: tipov-hlyab (no 'polubeli' bread), prasno-mlyako (fresh milk only at 1.5 %; the rest is UHT), kolbasi-presni,",
+    "lyutenitsa and adaptirano-mlyako (no close equivalent or too few articles)."
+  ],
+  "groups": {
+    "byal-hlyab": {
+      "include": "\\b(hleb beli|beli hleb)\\b",
+      "exclude": "susam|tost|mrvic|zamrznut|pecivo|baget|sendvi",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 1.2
+    },
+    "kiselo-mlyako": {
+      "include": "\\bkiselo mleko\\b",
+      "exclude": "0[,.]5\\s*%|0[,.]1\\s*%|napitak|vo[ćc]|bez laktoze|protein",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 1.1,
+      "note": "кисело мляко 2,8–6 %"
+    },
+    "sirene-nasipno": {
+      "include": "\\b(beli sir|b\\. sir|sir u salamuri|feta)\\b",
+      "exclude": "namaz|mazanj|krem|začin|čips|cips|paprik|salata|light|lagan",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 2.5,
+      "note": "бяло сирене"
+    },
+    "sirene-paketirano": {
+      "include": "\\b(beli sir|b\\. sir)\\b",
+      "exclude": "namaz|mazanj|krem|začin|čips|cips|paprik|salata|light|lagan",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 0.6,
+      "note": "бяло сирене в опаковка"
+    },
+    "kashkaval-paketiran": {
+      "include": "\\b(gauda|gouda|edamer|trapist|ka[čc]kavalj)\\b",
+      "exclude": "list|\\blis\\.|dimlj|rendan|narib|začin|namaz|light",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 1.5,
+      "note": "кашкавал / гауда / едам / трапист"
+    },
+    "krave-maslo": {
+      "include": "\\bmaslac\\b",
+      "exclude": "namaz|keks|kokice|kikiriki|maslacem|maslaca|biljn|margarin|kroasan|ghee|tričetvrt|tricetvrt|60\\s*%|\\bmm\\b",
+      "unit": "kg",
+      "min_qty": 0.1,
+      "max_qty": 0.5
+    },
+    "tsyalo-pile": {
+      "include": "\\b(celo pile|pile celo|pileći trup|pileci trup)\\b",
+      "exclude": "pečen|pecen|grill|dimlj|panir|batak|krilc|prsa|file",
+      "unit": "kg",
+      "min_qty": 0.8,
+      "max_qty": 3.5
+    },
+    "pileshko-file": {
+      "include": "\\b(pileći file|pileci file|file pilećih prsa|pileća prsa|pileca prsa|pileće grudi|pilece grudi)\\b",
+      "exclude": "panir|dimlj|pečen|marinir|narezak|šunka|sunka|om\\.|medaljon|nuggets|salama|kobasic|sa k\\.|sa ko[sž]|kosk|kost",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 3
+    },
+    "svinska-pleshka": {
+      "include": "\\b(svinjska ple[ćc]ka|ple[ćc]ka svinjska)\\b",
+      "exclude": "gulaš|gulas|dimlj|pečen|kuvan|narezak",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 5
+    },
+    "svinski-vrat": {
+      "include": "\\b(svinjski vrat|svinj\\.\\s*vrat|vrat svinjski)\\b",
+      "exclude": "dimlj|kuvan|pečen|narezak|sušen|susen|marin",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 5
+    },
+    "kayma": {
+      "include": "\\busitnj|\\bmleveno meso\\b|\\bmlev\\.\\s*meso\\b",
+      "exclude": "pljesk|ćevap|cevap|pileć|pilec|ćureć|curec|živin|zivin",
+      "unit": "kg",
+      "min_qty": 0.25,
+      "max_qty": 3,
+      "note": "смляно свинско и телешко месо"
+    },
+    "krenvirshi": {
+      "include": "\\b(viršl|virsl|hrenovk|hot dog)",
+      "exclude": "pileć|pilec|živin|zivin|ćureć|curec|sa sirom|veg|tofu|soj|pecivo|lisn|testu",
+      "unit": "kg",
+      "min_qty": 0.1,
+      "max_qty": 2
+    },
+    "zamrazena-riba": {
+      "include": "\\b(osli[ćc]|pangasius|sku[šs]a|bakalar|papalin|\\bhek\\b)",
+      "exclude": "dimlj|u ulju|paradajz|sos|konzerv|štapić|stapic|panir|figuric|pašteta|pasteta|svež|svez|sveža riba|mač|mac\\b|pas\\b|hrana za",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 3,
+      "note": "замразена риба (хек, пангасий, скумрия)"
+    },
+    "yaytsa-m": {
+      "include": "\\bjaja\\b.*\\bM(?=\\s|\\d)",
+      "exclude": "lik\\.|liker|rum|čokolad|cokolad|boja|ukras|testenin|kuvan",
+      "unit": "pc",
+      "count": "(\\d{1,2})\\s*kom"
+    },
+    "yaytsa-l": {
+      "include": "\\bjaja\\b.*\\bL(?=\\s|\\d)",
+      "exclude": "lik\\.|liker|rum|čokolad|cokolad|boja|ukras|testenin|kuvan",
+      "unit": "pc",
+      "count": "(\\d{1,2})\\s*kom"
+    },
+    "bob": {
+      "include": "\\bpasulj\\b",
+      "exclude": "gotov|jelo|sterilis|tunjevin|slanin|konzerv|boranij|salata",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 2.5
+    },
+    "leshta": {
+      "include": "\\bso[čc]ivo\\b",
+      "exclude": "gotov|jelo|konzerv|salata|supa|čorba|namaz",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 2.5
+    },
+    "oriz": {
+      "include": "\\bpirina[čc]\\b",
+      "exclude": "kaša|kasa|hipp|terijaki|sa pov|piletin|puding|mleč|napitak|integral|basmati|jasmin|divlj|bio\\b|pretkuv|kesic|risotto|brašno",
+      "unit": "kg",
+      "min_qty": 0.4,
+      "max_qty": 5
+    },
+    "makaroni": {
+      "include": "\\b(testenin|špaget|spaget|makaroni|penne|fusilli|fusili)",
+      "exclude": "integral|bez glutena|sa jajima|jaja|sveža|sveza|gotov|jelo|bio\\b|punjen|lazanj|tortel|proteinsk",
+      "unit": "kg",
+      "min_qty": 0.4,
+      "max_qty": 1.1
+    },
+    "byala-zahar": {
+      "include": "\\b(kristal šećer|kristal secer|šećer kristal|beli šećer|beli secer)\\b",
+      "exclude": "braon|smeđ|vanil|u prahu|kock|trsk",
+      "unit": "kg",
+      "min_qty": 0.9,
+      "max_qty": 5
+    },
+    "sol": {
+      "include": "\\b(kuhinjska|morska|jodirana|sitna)\\s+so\\b|\\bso\\s+(kuhinjska|morska|jodirana)\\b",
+      "exclude": "maš|mas\\.|pr\\.\\s*pos|himalaj|kalijum|posipa|maslac|kupk",
+      "unit": "kg",
+      "min_qty": 0.4,
+      "max_qty": 3
+    },
+    "brashno-tip-500": {
+      "include": "\\bbra[šs]no\\b.*\\btip\\s*(400|500)\\b|\\bT[- ]?(400|500)\\b.*bra[šs]no",
+      "exclude": "integral|kukuruz|raž|raz\\b|spelt|heljd|bez glutena|kokos|graham|univerzal",
+      "unit": "kg",
+      "min_qty": 0.9,
+      "max_qty": 5
+    },
+    "olio": {
+      "include": "\\bsuncokretovo ulje\\b|\\bulje suncokret",
+      "exclude": "maslin|repič|sprej|aroma|hladno",
+      "unit": "l",
+      "min_qty": 0.9,
+      "max_qty": 5
+    },
+    "konservirani-domati": {
+      "include": "\\b(pasirani paradajz|paradajz pelat|pelat|seckani paradajz|paradajz\\b.*\\b(seckan|pasiran|komadić|komadic|oguljen)|passata)",
+      "exclude": "sos|supa|skuš|skus|kečap|kecap|koncentrat|sušen|susen|ljut|začin",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 1.1
+    },
+    "portokali": {
+      "include": "^(bio\\s+)?pomorand[žz]",
+      "exclude": "sok|piće|pice|nektar|napit|gazir|kand|čok|cok|cedevita",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 5
+    },
+    "banani": {
+      "include": "^(bio\\s+)?banane\\b",
+      "exclude": "baby|crvene|sok|nektar|čips|cips|sušen",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 3
+    },
+    "yabalki": {
+      "include": "^(bio\\s+|domaća\\s+|domaca\\s+)?jabuk[ae]\\b",
+      "exclude": "sok|nektar|piće|pice|čips|cips|sušen|susen|kaša|kasa|pita|komad",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 5
+    },
+    "domati": {
+      "include": "^(bio\\s+)?paradajz\\b",
+      "exclude": "čeri|ceri|cherry|sos|supa|pasir|pelat|seckan|koncentrat|sušen|susen|mix|miks",
+      "unit": "kg",
+      "min_qty": 0.25,
+      "max_qty": 5
+    },
+    "luk": {
+      "include": "\\b(crni luk|luk crni|crveni luk|luk crveni)\\b",
+      "exclude": "mladi|veza|šutka|sutka|pržen|przen|granul|u prahu|čips|cips",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 3
+    },
+    "morkovi": {
+      "include": "\\bšargarep|\\bsargarep",
+      "exclude": "smrzn|grašak|grasak|sok|kaša|kasa|salata|pire",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 3
+    },
+    "krastavitsi": {
+      "include": "^(bio\\s+)?krastavac\\b",
+      "exclude": "kisel|salata|kornišon|kornison|pasteriz|klasa",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 5
+    },
+    "kartofi": {
+      "include": "^(bio\\s+|domaći\\s+|domaci\\s+)?krompir\\b",
+      "exclude": "pire|kroket|pomfrit|čips|cips|smrzn|slatki|batat|salat",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 15
+    },
+    "mlyano-kafe": {
+      "include": "\\bmlevena kafa\\b|\\bkafa\\b.*\\bmlev",
+      "exclude": "instant|kapsul|zrn|bez kofeina|cappuccino|3u1|3 u 1|napitak",
+      "unit": "kg",
+      "min_qty": 0.1,
+      "max_qty": 1.1,
+      "note": "мляно кафе (вкл. „домаћа“ — за варене)"
+    },
+    "mineralna-voda": {
+      "include": "\\b(mineralna (ne)?gazirana voda|min\\.?\\s*neg\\w*\\.?\\s*voda|mineralna voda|negazirana voda|izvorska voda)\\b",
+      "exclude": "isotonic|micelar|demineral|aroma|ukus|limun|vitamin|za decu|sport",
+      "unit": "l",
+      "min_qty": 1.2,
+      "max_qty": 2.1
+    },
+    "preparat-za-sadove": {
+      "include": "\\b(sred\\w*\\.?\\s+za\\s+(pranje\\s+)?sud|det\\w*\\.?\\s+za\\s+pranje\\s+sud|za sudove)",
+      "exclude": "sjaj|tablet|kapsul|maš|mas\\.|sunđer|sundjer|finish|somat|so\\b",
+      "unit": "l",
+      "min_qty": 0.3,
+      "max_qty": 1.6
+    },
+    "toaletna-hartiya": {
+      "include": "\\btoalet\\w*\\s+papir\\b",
+      "exclude": "vlaž|vlaz|maramic|ubrus|biorazgrad",
+      "unit": "pc",
+      "count": "\\b(\\d{1,2})\\s*x\\s*\\d{2,3}\\b"
+    }
+  }
+}

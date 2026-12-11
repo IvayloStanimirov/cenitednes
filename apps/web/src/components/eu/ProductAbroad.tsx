@@ -1,18 +1,19 @@
-// Product page: the same product type in Croatia, next to the same chains in Bulgaria. Bars carry their
-// value and country as text; colour (Bulgaria green #166534, Croatia blue #257de0, a validated pair) only
-// repeats it. Every Croatian price links to the chain's official price list of that day.
+// Product page: the same product type in Croatia and Serbia, next to the same chains in Bulgaria. Bars carry
+// their value and country as text; colour (Bulgaria green #166534, Croatia blue #257de0, Serbia magenta
+// #c0399a; validated set, worst CVD ΔE 13.2) only repeats it. Every foreign price links to the chain's official price list.
 import Link from "next/link";
-import { abroadOffer, bgChainBest, country, sameChainCompare, signedPct } from "@/lib/europe";
+import { COUNTRY_COLOR, abroadOffer, bgChainBest, countries, inCountry, sameChainCompare, signedPct } from "@/lib/europe";
 import { formatDate, formatPrice, formatUnitPrice } from "@/lib/format";
 import type { EuropeFile, GroupFile, IndexGroup } from "@/lib/types";
 
 export const BG_COLOR = "#166534";
-export const HR_COLOR = "#257de0";
+export const HR_COLOR = COUNTRY_COLOR.HR!;
 
 interface Row {
   key: string;
   label: string;
-  flag: "BG" | "HR";
+  /** "BG" or the foreign country code */
+  flag: string;
   value: number;
   detail: string;
   promo: boolean;
@@ -27,68 +28,88 @@ function qtyText(qty: number, unit: string): string {
 }
 
 export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | null; group: GroupFile | null; meta: IndexGroup }) {
-  const hr = country(europe, "HR");
-  const hg = hr?.groups[meta.slug];
-  if (!hr || !hg) return null;
-  const chainName = Object.fromEntries(hr.chains.map((c) => [c.chain, c]));
+  const list = countries(europe).filter((c) => c.groups[meta.slug]);
+  if (list.length === 0) return null;
+  const names = list.map((c) => c.name).join(" и ");
+  // chains in a stable order: the ones present in several countries first
+  const chains: { chain: string; name: string }[] = [];
+  for (const c of list) for (const x of c.chains) if (!chains.some((y) => y.chain === x.chain)) chains.push({ chain: x.chain, name: x.name });
   const rows: Row[] = [];
-  for (const ch of ["lidl", "kaufland", "konzum"]) {
+  for (const { chain: ch, name } of chains) {
     const b = bgChainBest(group, ch);
     if (b) {
       rows.push({
         key: `bg-${ch}`,
-        label: `${chainName[ch]?.name ?? ch} · България`,
+        label: `${name} · България`,
         flag: "BG",
         value: b.chain.min_unit_price,
         detail: `${b.offer.name} — ${formatPrice(b.offer.price)}${b.offer.qty_label ? ` за ${b.offer.qty_label}` : ""}`,
         promo: b.offer.promo,
       });
     }
-    const a = abroadOffer(hr, meta.slug, ch);
-    if (a) {
-      rows.push({
-        key: `hr-${ch}`,
-        label: `${chainName[ch]?.name ?? ch} · Хърватия`,
-        flag: "HR",
-        value: a.unit_price,
-        detail: `${a.name} — ${formatPrice(a.price)} за ${qtyText(a.qty, meta.unit)}`,
-        promo: a.promo,
-        href: chainName[ch]?.url,
-        hrefLabel: `официален ценоразпис ${formatDate(chainName[ch]?.date)}`,
-      });
+    for (const c of list) {
+      const a = abroadOffer(c, meta.slug, ch);
+      const file = c.chains.find((x) => x.chain === ch);
+      if (a) {
+        rows.push({
+          key: `${c.code}-${ch}`,
+          label: `${name} · ${c.name}`,
+          flag: c.code,
+          value: a.unit_price,
+          detail: `${a.name} — ${formatPrice(a.price)} за ${qtyText(a.qty, meta.unit)}`,
+          promo: a.promo,
+          href: file?.url,
+          hrefLabel: `официален ценоразпис ${formatDate(file?.date)}`,
+        });
+      }
     }
   }
   if (rows.length === 0) return null;
   const max = Math.max(...rows.map((r) => r.value));
-  const cmp = sameChainCompare(group, hr, meta.slug);
+  const cmps = list.map((c) => ({ c, cmp: sameChainCompare(group, c, meta.slug) })).filter((x) => x.cmp);
+  const notes = list.filter((c) => c.groups[meta.slug]?.note);
 
   return (
     <section aria-labelledby="abroad" className="space-y-4 rounded-2xl border border-line p-4 sm:p-5">
       <div>
         <h2 id="abroad" className="text-xl font-bold">
-          Същият продукт в Хърватия
+          Същият продукт в {names}
         </h2>
         <p className="mt-1 text-sm text-muted">
-          Най-ниска цена за 1 {meta.unit_label} във всяка верига: в България — от всички ѝ магазини (КЗП), в Хърватия — магазин в{" "}
-          {hr.city} (официален ценоразпис).{hg.note && <> В Хърватия сравняваме с: {hg.note}.</>}
+          Най-ниска цена за 1 {meta.unit_label} във всяка верига: в България — от всички ѝ магазини (КЗП), в чужбина — един магазин в
+          столицата (официален ценоразпис{list.some((c) => c.currency) && ", сръбските цени са превърнати от динари в евро"}).
+          {notes.map((c) => (
+            <span key={c.code}>
+              {" "}
+              {inCountry(c).replace(/^в/, "В")} сравняваме с: {c.groups[meta.slug]?.note}.
+            </span>
+          ))}
         </p>
       </div>
-      {cmp && (
-        <p className="rounded-xl bg-bg2 p-3">
-          В Lidl и Kaufland {meta.name.toLowerCase()} е{" "}
-          <strong>{cmp.diff > 0.02 ? `по-евтино в България (Хърватия ${signedPct(cmp.diff)})` : cmp.diff < -0.02 ? `по-евтино в Хърватия (${signedPct(cmp.diff)})` : "на почти същата цена"}</strong>
-          : {formatUnitPrice(cmp.bg, meta.unit_label)} у нас срещу {formatUnitPrice(cmp.abroad, meta.unit_label)} в {hr.city}.
+      {cmps.map(({ c, cmp }) => (
+        <p key={c.code} className="rounded-xl bg-bg2 p-3">
+          {c.code === "RS" ? "В Lidl" : "В Lidl и Kaufland"} {meta.name.toLowerCase()} е{" "}
+          <strong>
+            {cmp!.diff > 0.02
+              ? `по-евтино в България (${c.name} ${signedPct(cmp!.diff)})`
+              : cmp!.diff < -0.02
+                ? `по-евтино ${inCountry(c)} (${signedPct(cmp!.diff)})`
+                : "на почти същата цена"}
+          </strong>
+          : {formatUnitPrice(cmp!.bg, meta.unit_label)} у нас срещу {formatUnitPrice(cmp!.abroad, meta.unit_label)} в {c.city}.
         </p>
-      )}
+      ))}
       <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Легенда">
         <li className="flex items-center gap-2">
           <span className="inline-block size-3 rounded-sm" style={{ background: BG_COLOR }} aria-hidden="true" />
           България
         </li>
-        <li className="flex items-center gap-2">
-          <span className="inline-block size-3 rounded-sm" style={{ background: HR_COLOR }} aria-hidden="true" />
-          Хърватия
-        </li>
+        {list.map((c) => (
+          <li key={c.code} className="flex items-center gap-2">
+            <span className="inline-block size-3 rounded-sm" style={{ background: COUNTRY_COLOR[c.code] ?? HR_COLOR }} aria-hidden="true" />
+            {c.name}
+          </li>
+        ))}
       </ul>
       <ul className="space-y-3">
         {rows.map((r) => (
@@ -98,7 +119,7 @@ export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | nu
               <span className="flex items-center gap-2">
                 <span
                   className="h-4 rounded-r-md"
-                  style={{ width: `${Math.max(2, (r.value / max) * 70)}%`, background: r.flag === "BG" ? BG_COLOR : HR_COLOR }}
+                  style={{ width: `${Math.max(2, (r.value / max) * 70)}%`, background: r.flag === "BG" ? BG_COLOR : (COUNTRY_COLOR[r.flag] ?? HR_COLOR) }}
                   aria-hidden="true"
                 />
                 <span className="tabular text-sm font-bold whitespace-nowrap">
@@ -122,7 +143,7 @@ export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | nu
         ))}
       </ul>
       <Link href="/evropa" className="inline-flex min-h-11 items-center font-semibold text-primary underline">
-        Всички продукти: България срещу Хърватия <span aria-hidden="true">&nbsp;→</span>
+        Всички продукти: България срещу {names} <span aria-hidden="true">&nbsp;→</span>
       </Link>
     </section>
   );
