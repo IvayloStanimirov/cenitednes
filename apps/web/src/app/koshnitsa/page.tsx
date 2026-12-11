@@ -50,7 +50,7 @@ export default function BasketsPage() {
           <h2 id="cities-heading" className="text-2xl font-bold">
             Изберете град
           </h2>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {cities.map((city) => {
               const data = baskets.cities[city.ekatte]!;
               return (

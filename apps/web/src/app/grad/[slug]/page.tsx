@@ -61,7 +61,7 @@ export default async function CityPage({ params }: Props) {
   return (
     <>
       <SelectCityOnVisit cityKey={city.ekatte} />
-      <section className="bg-gradient-to-br from-primary to-accent py-10 text-white">
+      <section className="-mt-6 bg-gradient-to-br from-primary to-accent py-10 text-white">
         <Container className="space-y-6">
           <nav aria-label="Навигационна пътека" className="text-sm">
             <ol className="flex flex-wrap items-center gap-1">

@@ -135,7 +135,7 @@ function CountrySection({ c, groups, names }: { c: EuropeCountry; groups: IndexG
 
       <div className="space-y-3">
         <h3 className="text-2xl font-bold">Една и съща верига в двете държави</h3>
-        <ul className="grid gap-3 sm:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {perChain.map((p) => (
             <li key={p.ch} className="rounded-2xl border border-line p-4">
               <p className="text-lg font-bold">{names[p.ch] ?? p.ch}</p>
@@ -217,7 +217,7 @@ export default function EuropePage() {
 
   return (
     <>
-      <section className="bg-primary text-white">
+      <section className="-mt-6 bg-primary text-white">
         <Container className="space-y-5 py-10">
           <p className="font-semibold tracking-wide uppercase">Европа · магазини</p>
           <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">Същите продукти в {countryNames}</h1>
@@ -225,7 +225,7 @@ export default function EuropePage() {
             Сравняваме едни и същи вериги у нас и в чужбина: най-ниската цена за кг, л или брой, по официалните им ценови листи, които веригите
             там са длъжни да публикуват всеки ден.
           </p>
-          <dl className="grid gap-3 sm:grid-cols-2">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             {summaries.map(({ c, s }) => (
               <Stat
                 key={c.code}

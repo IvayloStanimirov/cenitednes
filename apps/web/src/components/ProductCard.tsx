@@ -43,7 +43,7 @@ export function KzpLink({
       href={kzpCompareUrl(kzpCategory, placeKey)}
       target="_blank"
       rel="noopener"
-      className="inline-flex min-h-11 items-center gap-1.5 font-medium text-primary underline hover:text-accent"
+      className="inline-flex min-h-11 items-center gap-1.5 font-medium text-primary underline decoration-primary/40 hover:decoration-primary"
     >
       <CheckIcon />
       {label}
@@ -60,7 +60,7 @@ function RankBadge({ rank }: { rank: number }) {
     <span
       aria-hidden="true"
       className={`grid size-7 shrink-0 place-items-center rounded-full text-sm font-bold ${
-        rank === 1 ? "bg-primary text-white" : "bg-bg2 text-ink ring-1 ring-line"
+        rank === 1 ? "bg-primary text-white" : "bg-bg text-ink ring-1 ring-line"
       }`}
     >
       {rank}
@@ -90,11 +90,11 @@ export function ProductCard({
   const href = `/product/${group.slug}${citySlug ? `?city=${citySlug}` : ""}`;
   const ul = group.unit_label;
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-line bg-bg shadow-sm transition-shadow hover:shadow-md">
+    <article className="flex h-full flex-col rounded-2xl border border-line bg-bg shadow-card transition hover:border-primary/40 hover:shadow-lift">
       <div className="flex items-center gap-3 p-4 pb-3">
-        <div className="grid size-16 shrink-0 place-items-center rounded-xl bg-bg2">
+        <div className="grid size-14 shrink-0 place-items-center rounded-xl bg-soft">
           {group.image ? (
-            <Image src={group.image} alt="" width={44} height={44} className="size-11" />
+            <Image src={group.image} alt="" width={40} height={40} className="size-10" />
           ) : (
             <span aria-hidden="true" className="text-2xl font-bold text-muted">
               {group.name.slice(0, 1)}
@@ -118,9 +118,12 @@ export function ProductCard({
               <StaleBadge date={prices.top[0]!.data_date} /> <span className="text-muted">няма актуални цени</span>
             </p>
           )}
-          <ol className="flex-1 px-4" aria-label={`Най-ниски цени: ${group.name}, ${placeName}`}>
+          <ol className="flex-1 space-y-0.5 px-2" aria-label={`Най-ниски цени: ${group.name}, ${placeName}`}>
             {prices.top.map((c, i) => (
-              <li key={c.chain} className="flex items-start gap-3 border-t border-line py-2.5">
+              <li
+                key={c.chain}
+                className={`flex items-start gap-3 rounded-xl px-2 py-2 ${i === 0 && !prices.allStale ? "bg-best" : ""}`}
+              >
                 <RankBadge rank={i + 1} />
                 <div className="min-w-0 flex-1">
                   <p className="leading-tight font-semibold">
@@ -148,8 +151,8 @@ export function ProductCard({
         <p className="flex-1 border-t border-line px-4 py-4 text-sm text-muted">Няма данни за {placeName}.</p>
       )}
 
-      <div className="flex flex-wrap items-center justify-between gap-x-3 border-t border-line px-4 py-1 text-sm">
-        <Link href={href} className="inline-flex min-h-11 items-center font-semibold text-primary underline hover:text-accent">
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-3 border-t border-line px-4 py-1 text-sm">
+        <Link href={href} className="inline-flex min-h-11 items-center font-semibold text-primary no-underline hover:underline">
           {prices && prices.chains > 1 ? `Всички ${prices.chains} вериги` : "Подробно"}
           <span aria-hidden="true">&nbsp;→</span>
         </Link>
@@ -183,15 +186,16 @@ export function CardsByCategory({
   return (
     <div className="space-y-10">
       {categories.length > 1 && (
-        <nav aria-label="Категории">
-          <ul className="flex flex-wrap gap-2">
+        <nav aria-label="Категории" className="sticky top-16 z-30 -mx-4 border-b border-line bg-bg/90 px-4 py-2 backdrop-blur-md">
+          <ul className="no-scrollbar flex gap-2 overflow-x-auto lg:flex-wrap">
             {categories.map((c) => (
-              <li key={c.slug}>
+              <li key={c.slug} className="shrink-0">
                 <a
                   href={`#${idPrefix}-${c.slug}`}
-                  className="inline-flex min-h-11 items-center rounded-full border border-line bg-bg px-4 text-sm font-medium text-ink no-underline hover:border-primary hover:text-primary"
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-line bg-bg px-3.5 text-sm font-medium whitespace-nowrap text-ink no-underline transition hover:border-primary hover:bg-best hover:text-primary"
                 >
                   {c.name}
+                  <span className="tabular rounded-full bg-soft px-1.5 text-xs text-muted">{c.groups.length}</span>
                 </a>
               </li>
             ))}
@@ -199,11 +203,11 @@ export function CardsByCategory({
         </nav>
       )}
       {categories.map((c) => (
-        <section key={c.slug} aria-labelledby={`${idPrefix}-${c.slug}`} className="scroll-mt-4">
-          <h3 id={`${idPrefix}-${c.slug}`} className="mb-4 text-xl font-bold">
+        <section key={c.slug} aria-labelledby={`${idPrefix}-${c.slug}`}>
+          <h3 id={`${idPrefix}-${c.slug}`} className="mb-4 text-xl font-bold tracking-tight">
             {c.name}
           </h3>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {c.groups.map((slug) => {
               const g = bySlug.get(slug);
               if (!g) return null;

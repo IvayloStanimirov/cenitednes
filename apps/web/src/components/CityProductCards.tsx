@@ -34,7 +34,7 @@ export function CityProductCards({
     <section aria-labelledby={headingId} className="space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 id={headingId} className="text-2xl font-bold sm:text-3xl">
+          <h2 id={headingId} className="text-2xl font-bold tracking-tight sm:text-3xl">
             {title} {inPrep(shownName)} {shownName}
           </h2>
           <p className="text-muted">Трите най-евтини вериги за всеки продукт, по цена за кг, л или брой.</p>
@@ -43,7 +43,7 @@ export function CityProductCards({
           href={kzpCityUrl(key)}
           target="_blank"
           rel="noopener"
-          className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-primary px-4 text-sm font-semibold text-primary no-underline hover:bg-best"
+          className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-best px-4 text-sm font-semibold text-primary no-underline ring-1 ring-primary/30 hover:ring-primary"
         >
           <CheckIcon />
           Всички цени са от КЗП — провери

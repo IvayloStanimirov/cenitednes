@@ -152,7 +152,7 @@ export default function WhyPage() {
 
   return (
     <>
-      <section className="bg-gradient-to-br from-primary to-accent py-10 text-white">
+      <section className="-mt-6 bg-gradient-to-br from-primary to-accent py-10 text-white">
         <Container className="space-y-6">
           <div className="space-y-2">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Защо цените са такива?</h1>
@@ -161,7 +161,7 @@ export default function WhyPage() {
               колко получава производителят. По официалните данни на Евростат и Европейската комисия.
             </p>
           </div>
-          <dl className="grid gap-3 sm:grid-cols-3">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-3">
             {food?.values.BG !== undefined && (
               <Stat value={`${Math.round(food.values.BG)} %`} label="Храната в България" note={`от средното ниво в ЕС (${pli!.year})`} />
             )}

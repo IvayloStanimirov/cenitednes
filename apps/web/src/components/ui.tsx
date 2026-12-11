@@ -12,13 +12,13 @@ export function Breadcrumbs({ items }: { items: { href?: string; label: string }
       <ol className="flex flex-wrap items-center gap-1">
         {items.map((it, i) => (
           <li key={i} className="flex items-center gap-1">
-            {i > 0 && <span aria-hidden="true">/</span>}
+            {i > 0 && <span aria-hidden="true" className="text-muted">›</span>}
             {it.href ? (
-              <Link href={it.href} className="underline hover:text-primary">
+              <Link href={it.href} className="text-muted no-underline hover:text-primary hover:underline">
                 {it.label}
               </Link>
             ) : (
-              <span aria-current="page">{it.label}</span>
+              <span aria-current="page" className="font-medium text-ink">{it.label}</span>
             )}
           </li>
         ))}
@@ -30,11 +30,18 @@ export function Breadcrumbs({ items }: { items: { href?: string; label: string }
 /** „Данни към 07.12.2026 · Източник: КЗП …“ */
 export function DataDateLine({ dataDate, source }: { dataDate: string; source: SourceInfo }) {
   return (
-    <p className="text-sm text-muted">
-      Данни към <time dateTime={dataDate}>{formatDate(dataDate)}</time> · Източник:{" "}
+    <p className="flex flex-wrap items-center gap-x-1.5 text-sm text-muted">
+      <span aria-hidden="true" className="inline-block size-2 rounded-full bg-accent ring-4 ring-accent/15" />
+      <span>
+        Данни към <time dateTime={dataDate} className="font-semibold text-ink">{formatDate(dataDate)}</time>
+      </span>
+      <span aria-hidden="true">·</span>
+      <span>
+        Източник:{" "}
       <a href={source.url} className="text-primary underline" rel="noopener">
-        {source.name}
-      </a>
+          {source.name}
+        </a>
+      </span>
     </p>
   );
 }
@@ -48,12 +55,12 @@ export function Badge({
 }) {
   const cls = {
     best: "bg-primary text-white",
-    promo: "border border-up text-up bg-bg",
-    stale: "border border-muted text-ink bg-bg2",
-    neutral: "border border-line text-muted bg-bg",
+    promo: "bg-[#fef2f2] text-up ring-1 ring-inset ring-up/40",
+    stale: "bg-bg2 text-ink ring-1 ring-inset ring-muted/60",
+    neutral: "bg-bg text-muted ring-1 ring-inset ring-line",
   }[tone];
   return (
-    <span className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-1.5 py-0.5 text-xs font-semibold ${cls}`}>
+    <span className={`inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold ${cls}`}>
       {children}
     </span>
   );

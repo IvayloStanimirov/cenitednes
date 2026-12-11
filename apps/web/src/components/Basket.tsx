@@ -193,7 +193,7 @@ export function BasketSection({
         <p className="text-muted">{def.description}.</p>
       </div>
 
-      <dl className="grid gap-3 sm:grid-cols-3">
+      <dl className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         <Stat
           strong
           label="Най-ниско по нашите данни"
@@ -312,25 +312,35 @@ export function BasketTeaser({
   return (
     <section
       aria-label={`${def.name} ${inPrep(cityName)} ${cityName}`}
-      className="flex flex-col gap-4 rounded-3xl border-2 border-primary bg-best p-5 sm:flex-row sm:items-center sm:p-6"
+      className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-accent p-5 text-white shadow-lift sm:p-6"
     >
-      <div className="flex-1 space-y-1">
-        <p className="text-sm font-semibold tracking-wide text-primary uppercase">Потребителска кошница</p>
-        <p className="text-2xl font-bold">
-          {def.name} {inPrep(cityName)} {cityName}: <span className="tabular text-primary">{formatPrice(result.ours_total)}</span>
-        </p>
-        <p className="text-muted">
-          {def.description}, при най-ниските цени.
-          {result.compared_items > 0 &&
-            ` Същите ${result.compared_items} продукта на сайта на КЗП: ${formatPrice(result.compared_kzp_total)}; еднакви цени при ${result.same_items}.`}
-        </p>
+      <div aria-hidden="true" className="pointer-events-none absolute -top-16 -right-16 size-56 rounded-full bg-white/10" />
+      <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 right-40 size-40 rounded-full bg-white/5" />
+      <div className="relative flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
+        <div className="flex-1 space-y-1">
+          <p className="text-sm font-semibold tracking-wide text-white/85 uppercase">Потребителска кошница</p>
+          <p className="text-xl font-bold sm:text-2xl">
+            {def.name} {inPrep(cityName)} {cityName}
+          </p>
+          <p className="text-white/90">{def.description}, при най-ниските цени.</p>
+        </div>
+        <div className="flex flex-col gap-3 sm:items-end sm:gap-2 sm:text-right">
+          <p className="leading-none">
+            <span className="tabular block text-4xl font-extrabold sm:text-5xl">{formatPrice(result.ours_total)}</span>
+            {result.compared_items > 0 && (
+              <span className="mt-1.5 block text-sm text-white/85">
+                същите {plural(result.compared_items, "продукт", "продукта")} в КЗП: <span className="tabular font-semibold text-white">{formatPrice(result.compared_kzp_total)}</span>
+              </span>
+            )}
+          </p>
+          <Link
+            href={`/koshnitsa/${citySlug}`}
+            className="inline-flex min-h-11 w-full shrink-0 items-center justify-center rounded-full bg-white px-5 font-semibold text-primary no-underline shadow-sm transition hover:bg-best sm:w-auto"
+          >
+            Виж кошницата <span aria-hidden="true">&nbsp;→</span>
+          </Link>
+        </div>
       </div>
-      <Link
-        href={`/koshnitsa/${citySlug}`}
-        className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-full bg-primary px-5 font-semibold text-white no-underline hover:bg-accent"
-      >
-        Сравни с КЗП <span aria-hidden="true">&nbsp;→</span>
-      </Link>
     </section>
   );
 }

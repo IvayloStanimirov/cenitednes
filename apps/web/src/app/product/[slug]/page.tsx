@@ -56,16 +56,16 @@ export default async function ProductPage({ params }: Props) {
         />
         <div className="flex items-center gap-4">
           {image && (
-            <div className="grid size-20 shrink-0 place-items-center rounded-2xl bg-bg2 sm:size-24">
-              <Image src={image} alt="" width={64} height={64} className="size-14 sm:size-16" priority />
+            <div className="grid size-16 shrink-0 place-items-center rounded-2xl bg-soft sm:size-20">
+              <Image src={image} alt="" width={64} height={64} className="size-11 sm:size-14" priority />
             </div>
           )}
           <div>
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{meta.name}</h1>
-            <p className="mt-1 text-lg text-muted">{meta.description}</p>
+            <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">{meta.name}</h1>
+            <p className="mt-0.5 text-muted sm:text-lg">{meta.description}</p>
           </div>
         </div>
-        <p className="mt-1 text-sm text-muted">
+        <p className="mt-3 text-sm text-muted">
           Сравняваме по цена за 1 {meta.unit_label} ({unitWord(meta.unit)}), за да са сравними различните разфасовки.
         </p>
       </div>
@@ -82,7 +82,7 @@ export default async function ProductPage({ params }: Props) {
 
       <ProductWhy eu={getEu()} slug={slug} />
 
-      <aside aria-label="Източник и уговорки" className="space-y-2 rounded-lg border border-line bg-bg2 p-4 text-sm">
+      <aside aria-label="Източник и уговорки" className="space-y-2 rounded-2xl bg-soft p-5 text-sm">
         <p>
           <strong>Източник:</strong>{" "}
           <a href={index.source.url} className="text-primary underline" rel="noopener">

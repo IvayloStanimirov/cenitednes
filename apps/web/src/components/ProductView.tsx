@@ -76,8 +76,8 @@ function PriceCell({ offer }: { offer: Offer }) {
 function OffersList({ chain, offers, unitLabel }: { chain: string; offers: Offer[]; unitLabel: string }) {
   if (offers.length < 2) return null;
   return (
-    <details className="mt-2">
-      <summary className="inline-flex min-h-11 items-center gap-1 rounded text-sm font-medium text-primary underline">
+    <details className="open:basis-full">
+      <summary className="inline-flex min-h-10 items-center gap-1 rounded text-sm font-medium text-primary underline decoration-primary/30 hover:decoration-primary">
         <svg className="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12">
           <path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="2" />
         </svg>
@@ -133,6 +133,7 @@ function ChainRow({
       <span className="block text-sm text-muted">
         {o.qty_label} · {rangeText(o.price_min, o.price_max, o.stores)}
       </span>
+      <div className="mt-1 flex flex-wrap items-start gap-x-5">
       <OffersList chain={name} offers={c.offers} unitLabel={unitLabel} />
       <PriceSource
         chain={c.chain}
@@ -147,20 +148,21 @@ function ChainRow({
         placeKey={src.placeKey}
         cityName={src.cityName}
       />
+      </div>
     </>
   );
   // Phones (< md): two columns — chain + article | unit price + pack price. Wider screens: four columns.
   // The phone-only copies are display:none on wider screens (and vice versa), so they are never read twice.
   return (
     <tr className={`border-b border-line align-top ${isBest ? "best-row bg-best" : ""}`}>
-      <th scope="row" className={`py-3 pr-2 pl-2 text-left font-normal md:pr-3 ${isBest ? "border-l-4 border-l-primary" : "border-l-4 border-l-transparent"}`}>
+      <th scope="row" className={`py-3 pr-2 pl-3 text-left font-normal md:pr-3 ${isBest ? "border-l-4 border-l-primary" : "border-l-4 border-l-transparent"}`}>
         <span className="block font-semibold">{name}</span>
         <span className="block text-sm text-muted">{storesText(c.stores)}</span>
         <span className="mt-1 flex flex-wrap gap-1">
           {isBest && <Badge tone="best">Най-ниска</Badge>}
           {c.stale && <StaleBadge date={c.data_date} />}
         </span>
-        <span className="mt-2 block md:hidden">{article}</span>
+        <div className="mt-2 md:hidden">{article}</div>
       </th>
       <td className="hidden py-3 pr-3 md:table-cell">{article}</td>
       <td className="tabular hidden py-3 pr-3 text-right md:table-cell">
@@ -179,9 +181,9 @@ function ChainRow({
 
 function Stat({ label, value, strong }: { label: string; value: string; strong?: boolean }) {
   return (
-    <div className={`rounded-lg border px-4 py-3 ${strong ? "border-primary bg-best" : "border-line bg-bg"}`}>
+    <div className={`rounded-2xl border px-4 py-3 shadow-card ${strong ? "border-primary bg-best" : "border-line bg-bg"}`}>
       <dt className="text-sm text-muted">{label}</dt>
-      <dd className={`tabular text-2xl font-bold ${strong ? "text-primary" : "text-ink"}`}>{value}</dd>
+      <dd className={`tabular text-xl font-bold sm:text-2xl ${strong ? "text-primary" : "text-ink"}`}>{value}</dd>
     </div>
   );
 }
@@ -210,15 +212,22 @@ export function ProductView({
   const bestUnit = bestFreshUnit(prices);
   const allStale = !!prices && prices.chains.length > 0 && (s?.chains ?? 0) === 0;
   const staleCount = prices?.chains.filter((c) => c.stale).length ?? 0;
+  const bestRows = bestUnit === null ? [] : (prices?.chains ?? []).filter((c) => !c.stale && c.min_unit_price <= bestUnit);
+  const bestChains = bestRows.map((c) => c.chain);
+  const best = bestRows[0]?.offers[0] ?? null;
+  const spread =
+    s && s.min_unit_price !== null && s.max_unit_price !== null && s.max_unit_price > 0
+      ? Math.round(((s.max_unit_price - s.min_unit_price) / s.max_unit_price) * 100)
+      : null;
 
   return (
     <div className="space-y-8">
-      <div className="rounded-lg border border-line bg-bg2 px-4 py-3">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <p className="text-lg">
-            Цени <strong>{inPrep(place)} {place}</strong> към <time dateTime={dataDate}>{formatDate(dataDate)}</time>
+      <div className="rounded-2xl bg-soft px-4 py-3">
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <CitySelect id="city-product" variant="inline" label="Цени в:" />
+          <p className="text-sm text-muted">
+            Данни към <time dateTime={dataDate} className="font-semibold text-ink">{formatDate(dataDate)}</time>
           </p>
-          <CitySelect id="city-product" />
         </div>
         <LoadNotice status={status} cityName={cityName} />
       </div>
@@ -246,11 +255,41 @@ export function ProductView({
               </div>
             ) : (
               <>
-                <dl className="grid gap-3 sm:grid-cols-3">
-                  <Stat label={`Най-ниска цена за ${ul}`} value={formatUnitPrice(s.min_unit_price, ul)} strong />
-                  <Stat label={`Медиана за ${ul}`} value={formatUnitPrice(s.median_unit_price, ul)} />
-                  <Stat label={`Най-висока цена за ${ul}`} value={formatUnitPrice(s.max_unit_price, ul)} />
-                </dl>
+                <div className="grid gap-3 md:grid-cols-[1.6fr_1fr]">
+                  {best && (
+                    <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-accent p-5 text-white shadow-lift sm:p-6">
+                      <p className="text-sm font-semibold text-white/85">
+                        Най-ниска цена {inPrep(place)} {place}
+                      </p>
+                      <p className="tabular mt-1 text-4xl leading-none font-extrabold sm:text-5xl">
+                        {formatUnitPrice(s.min_unit_price, ul)}
+                      </p>
+                      <p className="mt-3 text-lg font-bold">
+                        {bestChains.map(nameOf).join(", ")}
+                      </p>
+                      <p className="text-sm text-white/90">
+                        {best.name} · {best.qty_label} · <span className="tabular">{formatPrice(best.price)}</span>
+                        {best.promo && <span className="ml-1.5 rounded-full bg-white/20 px-2 py-0.5 text-xs font-semibold">промоция</span>}
+                      </p>
+                    </div>
+                  )}
+                  <dl className="grid grid-cols-2 gap-3 md:grid-cols-1">
+                    {!best && <Stat label={`Най-ниска цена за ${ul}`} value={formatUnitPrice(s.min_unit_price, ul)} strong />}
+                    <Stat label={`Медиана за ${ul}`} value={formatUnitPrice(s.median_unit_price, ul)} />
+                    <Stat label={`Най-висока цена за ${ul}`} value={formatUnitPrice(s.max_unit_price, ul)} />
+                  </dl>
+                </div>
+                {spread !== null && spread >= 10 && (
+                  <p className="mt-3 flex items-start gap-2 rounded-2xl border border-line bg-bg px-4 py-3 text-sm sm:text-base">
+                    <span aria-hidden="true" className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-best text-sm font-bold text-primary">
+                      %
+                    </span>
+                    <span>
+                      Разликата между най-евтината и най-скъпата верига е <strong className="text-primary">{spread}%</strong>.
+                      Струва си да сравните, преди да пазарувате.
+                    </span>
+                  </p>
+                )}
                 <p className="mt-2 text-sm text-muted">
                   {chainsText(s.chains)} с данни към {formatDate(dataDate)} · {offersText(s.offers)} в групата
                   {staleCount > 0 && (
@@ -267,7 +306,7 @@ export function ProductView({
 
           <section aria-labelledby="chains-heading" aria-busy={status === "loading"}>
             <div className="mb-1 flex flex-wrap items-center justify-between gap-x-4">
-              <h2 id="chains-heading" className="text-2xl font-bold">
+              <h2 id="chains-heading" className="text-2xl font-bold tracking-tight">
                 Цени по вериги {inPrep(place)} {place}
               </h2>
               <KzpLink

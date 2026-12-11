@@ -4,11 +4,14 @@
 // Filtering is client-side over ~41 names; see src/lib/search.ts for Cyrillic/Latin tolerance.
 // Without JavaScript the form simply opens the full product list.
 import { useId, useMemo, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { searchGroups, type Searchable } from "@/lib/search";
 
-export function ProductSearch({ groups }: { groups: Searchable[] }) {
+export type SearchItem = Searchable & { image?: string | null };
+
+export function ProductSearch({ groups }: { groups: SearchItem[] }) {
   const router = useRouter();
   const uid = useId();
   const inputId = `${uid}-input`;
@@ -54,13 +57,13 @@ export function ProductSearch({ groups }: { groups: Searchable[] }) {
 
   return (
     <form action="/products" role="search" onSubmit={(e) => e.preventDefault()} className="relative">
-      <label htmlFor={inputId} className="mb-2 block text-lg font-semibold">
-        Търси продукт
+      <label htmlFor={inputId} className="mb-1.5 block text-sm font-semibold text-ink">
+        Какво търсите?
       </label>
       <div className="relative">
         <svg
           aria-hidden="true"
-          className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-muted"
+          className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-primary"
           width="22"
           height="22"
           viewBox="0 0 24 24"
@@ -83,7 +86,7 @@ export function ProductSearch({ groups }: { groups: Searchable[] }) {
           aria-describedby={hintId}
           autoComplete="off"
           spellCheck={false}
-          placeholder="напр. мляко, хляб, olio, yaytsa"
+          placeholder="мляко, хляб, яйца, олио…"
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
@@ -93,10 +96,10 @@ export function ProductSearch({ groups }: { groups: Searchable[] }) {
           onFocus={() => setOpen(true)}
           onBlur={() => setTimeout(() => setOpen(false), 150)}
           onKeyDown={onKeyDown}
-          className="min-h-14 w-full rounded-lg border-2 border-control bg-bg py-3 pl-12 pr-4 text-lg text-ink placeholder:text-muted"
+          className="min-h-14 w-full rounded-xl border border-control bg-bg py-3 pl-12 pr-4 text-lg text-ink shadow-sm placeholder:text-muted hover:border-primary focus:border-primary"
         />
       </div>
-      <p id={hintId} className="mt-1 text-sm text-muted">
+      <p id={hintId} className="sr-only">
         Пишете на кирилица или латиница. Със стрелките избирате, с Enter отваряте.
       </p>
       <ul
@@ -104,7 +107,7 @@ export function ProductSearch({ groups }: { groups: Searchable[] }) {
         role="listbox"
         aria-label="Намерени продукти"
         hidden={!expanded}
-        className="absolute z-20 mt-1 max-h-96 w-full overflow-auto rounded-lg border border-line bg-bg py-1 shadow-lg"
+        className="absolute z-30 mt-2 max-h-96 w-full overflow-auto rounded-xl border border-line bg-bg p-1.5 shadow-lift"
       >
         {results.map((g, i) => (
           <li
@@ -115,11 +118,16 @@ export function ProductSearch({ groups }: { groups: Searchable[] }) {
             onMouseDown={(e) => e.preventDefault()}
             onClick={() => go(g.slug)}
             onMouseEnter={() => setActive(i)}
-            className={`cursor-pointer px-4 py-3 ${i === active ? "bg-bg2 outline-2 -outline-offset-2 outline-accent" : ""}`}
+            className={`flex cursor-pointer items-center gap-3 rounded-lg px-3 py-2.5 ${i === active ? "bg-best outline-2 -outline-offset-2 outline-accent" : ""}`}
           >
-            <span className="block font-semibold text-ink">{g.name}</span>
-            <span className="block text-sm text-muted">
-              {g.description} · {g.category}
+            <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-lg bg-soft">
+              {g.image ? <Image src={g.image} alt="" width={28} height={28} className="size-7" /> : null}
+            </span>
+            <span className="min-w-0">
+              <span className="block font-semibold text-ink">{g.name}</span>
+              <span className="block truncate text-sm text-muted">
+                {g.description} · {g.category}
+              </span>
             </span>
           </li>
         ))}
@@ -128,7 +136,7 @@ export function ProductSearch({ groups }: { groups: Searchable[] }) {
         {expanded ? (results.length ? `${results.length} намерени продукта` : "Няма намерени продукти") : ""}
       </p>
       {expanded && results.length === 0 && (
-        <p className="absolute z-20 mt-1 w-full rounded-lg border border-line bg-bg px-4 py-3 text-muted shadow-lg">
+        <p className="absolute z-30 mt-2 w-full rounded-xl border border-line bg-bg px-4 py-3 text-muted shadow-lift">
           Няма продукт „{query}“. Вижте <Link href="/products" className="text-primary underline">всички продукти</Link>.
         </p>
       )}
