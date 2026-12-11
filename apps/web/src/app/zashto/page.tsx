@@ -20,7 +20,6 @@ export const metadata = pageMeta({
   path: "/zashto",
 });
 
-const SINCE = "2021-01";
 const CHART_FROM = "2020-01";
 /** products offered in „Тогава и сега“, in this order */
 const THEN_NOW: [code: string, label: string][] = [
@@ -86,6 +85,10 @@ export default function WhyPage() {
 
   // --- inflation
   const hicp = eu.hicp;
+  // price rises are counted from January of the current year (the year of the newest month; while that is
+  // January itself, from January a year earlier, so that there is always something to compare)
+  const lastYear = Number((hicp?.last_period ?? "").slice(0, 4));
+  const SINCE = `${hicp?.last_period?.endsWith("-01") ? lastYear - 1 : lastYear}-01`;
   const items: InflationItem[] = (hicp?.items ?? [])
     .map((it) => ({
       code: it.code,
@@ -171,9 +174,9 @@ export default function WhyPage() {
             )}
             {foodSinceBg !== null && (
               <Stat
-                value={formatPct(foodSinceBg, 0)}
+                value={formatPct(foodSinceBg, 1)}
                 label={`Поскъпване на храните от ${monthLong(SINCE)}`}
-                note={foodSinceEu !== null ? `средно в ЕС: ${formatPct(foodSinceEu, 0)}` : ""}
+                note={foodSinceEu !== null ? `средно в ЕС: ${formatPct(foodSinceEu, 1)}` : ""}
               />
             )}
           </dl>
@@ -199,7 +202,7 @@ export default function WhyPage() {
             </Simple>
           )}
           {thenNow.length > 0 && thenNowMonth && (
-            <Simple id="s-then" title={`Колко повече плащаме от ${monthLong(SINCE)}?`}>
+            <Simple id="s-then" title="Колко поскъпна храната тази година?">
               <ThenAndNow items={thenNow} sinceLabel={monthLong(SINCE)} nowLabel={monthLong(thenNowMonth)} />
             </Simple>
           )}
@@ -223,9 +226,9 @@ export default function WhyPage() {
             {foodSinceBg !== null && foodSinceEu !== null && (
               <li>
                 От {monthLong(SINCE)} до {monthLong(hicp!.last_period)} храните в България са поскъпнали с{" "}
-                <strong>{formatPct(foodSinceBg, 0)}</strong>, средно в ЕС — с {formatPct(foodSinceEu, 0)}.
+                <strong>{formatPct(foodSinceBg, 1)}</strong>, средно в ЕС — с {formatPct(foodSinceEu, 1)}.
                 {fastest.length > 0 && (
-                  <> Най-много: {fastest.map((f) => `${f.i.name.toLowerCase()} (${formatPct(f.since, 0)})`).join(", ")}.</>
+                  <> Най-много: {fastest.map((f) => `${f.i.name.toLowerCase()} (${formatPct(f.since, 1)})`).join(", ")}.</>
                 )}
               </li>
             )}
