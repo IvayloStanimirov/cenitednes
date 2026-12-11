@@ -716,8 +716,8 @@ def write_if_changed(path: Path, text: str) -> bool:
     return True
 
 
-# files in the output dir written by other commands (`eu`); publish_dir carries them over unchanged
-FOREIGN_FILES = ("eu.json",)
+# files in the output dir written by other commands (`eu`, `europe`); publish_dir carries them over unchanged
+FOREIGN_FILES = ("eu.json", "europe.json")
 
 
 def publish_dir(out: Path, files: dict[str, str]) -> int:

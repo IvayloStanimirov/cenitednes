@@ -70,6 +70,14 @@ jobs:
           TZ: Europe/Sofia
         run: python -m cenitednes_ingest eu
 
+      - name: Refresh shop prices abroad (Croatian official price lists)
+        if: github.event_name != 'push'
+        continue-on-error: true  # never blocks the price update; a chain that fails keeps its previous offers
+        env:
+          PYTHONPATH: services/ingestion
+          TZ: Europe/Sofia
+        run: python -m cenitednes_ingest europe
+
       - name: Commit and push changes
         run: |
           git add -A apps/web/public/data data/history data/state  # -A: also stage files removed by the run
@@ -81,6 +89,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           msg="data: KZP prices for $(jq -r .data_date apps/web/public/data/index.json)"
           if git diff --cached --name-only | grep -qx "apps/web/public/data/eu.json"; then msg="${msg} + EU statistics"; fi
+          if git diff --cached --name-only | grep -qx "apps/web/public/data/europe.json"; then msg="${msg} + prices abroad"; fi
           if [ "${GITHUB_EVENT_NAME}" = "push" ]; then msg="${msg} (config change ${GITHUB_SHA::7})"; fi
           git commit -m "${msg}"
           for attempt in 1 2 3; do

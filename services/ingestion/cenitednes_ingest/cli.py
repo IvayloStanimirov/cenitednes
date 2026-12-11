@@ -175,6 +175,30 @@ def cmd_eu(args) -> None:
                        "supply_chain": [c["key"] for c in res.doc["supply_chain"]]}, ensure_ascii=False))
 
 
+def cmd_europe(args) -> None:
+    """Refresh apps/web/public/data/europe.json (shop prices abroad, today Croatia). Never fails the job: a
+    chain that cannot be read keeps its previous offers; the file is rewritten only when the data changed."""
+    import json as _json
+    from . import europe, sitegen
+
+    root = repo_root()
+    out = Path(args.out or root / "apps" / "web" / "public" / "data") / "europe.json"
+    previous = _json.loads(out.read_text(encoding="utf-8")) if out.exists() else None
+    index = out.with_name("index.json")
+    reference = europe.reference_medians(_json.loads(index.read_text(encoding="utf-8")) if index.exists() else None)
+    now = dt.datetime.now(dt.timezone.utc).astimezone(sitegen.SOFIA_TZ)
+    res = europe.build_europe(previous, now.isoformat(timespec="seconds"), root / "config" / "hr_groups.json", now.date(),
+                              reference)
+    if europe.same_data(previous, res.doc):
+        log.info("europe.json: no changes")
+    else:
+        sitegen.write_if_changed(out, sitegen.dumps(res.doc, 3))
+        log.info("europe.json written (%s)", out)
+    print(_json.dumps({"failed": res.failed, "countries": [
+        {"code": c["code"], "date": c["date"], "chains": [x["chain"] for x in c["chains"]], "groups": len(c["groups"])}
+        for c in res.doc["countries"]]}, ensure_ascii=False))
+
+
 def cmd_site(args) -> None:
     """Build the static-site JSON from KZP archive(s). Exit 0 when there is nothing new to process."""
     from . import sitegen
@@ -257,6 +281,9 @@ def main(argv=None) -> None:
     e = sub.add_parser("eu", help="refresh EU statistics (Eurostat, EC agri-food prices) for /zashto")
     e.add_argument("--out", help="contract output dir (default apps/web/public/data)")
     e.set_defaults(fn=cmd_eu)
+    x = sub.add_parser("europe", help="refresh europe.json: shop prices abroad (Croatian official price lists)")
+    x.add_argument("--out", help="output dir (default apps/web/public/data)")
+    x.set_defaults(fn=cmd_europe)
     s = sub.add_parser("site", help="build static-site JSON files from KZP archive(s), no database")
     s.add_argument("--latest", action="store_true", help="every listed archive newer than the processed state")
     s.add_argument("--backfill", action="store_true", help="every listed archive, oldest first")

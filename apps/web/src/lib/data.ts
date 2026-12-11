@@ -12,6 +12,7 @@ import { CONTRACT_VERSION } from "./types";
 import type {
   BasketsFile,
   EuFile,
+  EuropeFile,
   ChainEntity,
   CityPrices,
   GroupFile,
@@ -170,4 +171,8 @@ export function chainEntities(): Record<string, ChainEntity[]> {
 /** eu.json: EU statistics for /zashto (null when the `eu` command has not run yet). */
 export function getEu(): EuFile | null {
   return readJson<EuFile>("eu.json");
+}
+
+export function getEurope(): EuropeFile | null {
+  return readJson<EuropeFile>("europe.json");
 }

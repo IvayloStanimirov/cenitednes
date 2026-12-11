@@ -313,3 +313,54 @@ export interface EuFile {
   farm: EuFarmItem[];
   supply_chain: EuSupplyItem[];
 }
+
+// europe.json — shop prices of our groups abroad (docs/site-data-contract.md)
+export interface EuropeOffer {
+  chain: string;
+  name: string;
+  brand: string | null;
+  ean: string | null;
+  price: number;
+  regular_price: number;
+  promo: boolean;
+  /** in the group's unit: kg, l or pieces */
+  qty: number;
+  unit_price: number;
+  /** matching articles of this chain (the cheapest is shown) */
+  matches: number;
+}
+
+export interface EuropeGroup {
+  unit: Unit;
+  offers: EuropeOffer[];
+  min_unit_price: number;
+  median_unit_price: number;
+  /** what the foreign product is when it differs from ours, e.g. "гауда / едам" */
+  note?: string;
+}
+
+export interface EuropeChain {
+  chain: string;
+  name: string;
+  store: string;
+  /** the official price list file: the proof link */
+  url: string;
+  date: string;
+  articles: number;
+}
+
+export interface EuropeCountry {
+  code: string;
+  name: string;
+  city: string;
+  source: SourceInfo;
+  method: string;
+  date: string | null;
+  chains: EuropeChain[];
+  groups: Record<string, EuropeGroup>;
+}
+
+export interface EuropeFile {
+  generated_at: string;
+  countries: EuropeCountry[];
+}

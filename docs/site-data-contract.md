@@ -228,3 +228,31 @@ file when it republishes the data dir). Rewritten only when the data changed.
   (weekly prices are averaged). Values can lag; the site hides values more than 6 months older than the
   newest month of the same series.
 - A section that cannot be fetched keeps its previous content; `hicp`/`pli` may be `null` on the first run.
+
+## `europe.json` (/evropa and the product pages)
+
+Shop prices of our tracked groups in other EU countries — today Croatia. Written by
+`python -m cenitednes_ingest europe` (not by `site`; `site` keeps the file when it republishes the data dir).
+Rewritten only when the data changed.
+
+```json
+{
+  "generated_at": "...",
+  "countries": [ {
+    "code": "HR", "name": "Хърватия", "city": "Загреб", "date": "2026-12-11",
+    "source": { "name": "...", "url": "..." }, "method": "...",
+    "chains": [ { "chain": "lidl", "name": "Lidl", "store": "Ulica Julija Knifera 10, 10020 Zagreb",
+                  "url": "https://www.lidl.hr/.../cjenik....csv", "date": "2026-12-11", "articles": 5401 } ],
+    "groups": { "olio": { "unit": "l", "min_unit_price": 1.49, "median_unit_price": 1.49, "note": "...",
+                          "offers": [ { "chain": "kaufland", "name": "KLC.Ulje suncokretovo 1L PET_OC", "brand": "KLC",
+                                        "ean": "...", "price": 1.49, "regular_price": 1.49, "promo": false,
+                                        "qty": 1.0, "unit_price": 1.49, "matches": 8 } ] } }
+  } ]
+}
+```
+
+- One store per chain (Zagreb); `chains[].url` is the chain's official price list of that day — the proof link.
+- `groups[slug].offers`: the cheapest matching article per chain, by `unit_price` (EUR per kg / l / piece, the
+  unit of the group). `qty` is in that unit. `note` says what the foreign product is when it differs from ours.
+- Articles below 20 % of the group's Bulgarian national median are dropped as data errors.
+- A chain whose list cannot be read keeps its previous block and offers (with its own, older `date`).

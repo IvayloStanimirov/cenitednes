@@ -84,6 +84,14 @@ vegetable supply chain) for BG, DE, ES, IT, HR, RO. The workflow runs it on ever
 the job, and a source that is down keeps its previous values. What is fetched and which tracked groups each
 series explains is defined in `services/ingestion/cenitednes_ingest/sources/eustats.py`.
 
+## Shop prices abroad (`europe` command, `config/hr_groups.json`)
+
+`python -m cenitednes_ingest europe` refreshes `apps/web/public/data/europe.json`. Croatian retailers must
+publish a machine-readable price list per store every day; the command reads one Zagreb store each of Lidl,
+Kaufland and Konzum (3 files a day, only from pages their robots.txt allows) and matches the articles to our
+groups with the Croatian name rules in `config/hr_groups.json`. To fix a wrong match, edit the group's
+`include` / `exclude` regex there. The workflow runs it on every scheduled run and it never fails the job.
+
 ## Re-running
 
 - Processing the newest date again is idempotent: its history rows are replaced and every file comes out byte-identical.

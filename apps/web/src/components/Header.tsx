@@ -7,6 +7,7 @@ const NAV = [
   { href: "/grad", label: "Градове" },
   { href: "/koshnitsa", label: "Кошница" },
   { href: "/zashto", label: "Защо?" },
+  { href: "/evropa", label: "Европа" },
   { href: "/stores", label: "Магазини" },
   { href: "/about", label: "Относно" },
 ];

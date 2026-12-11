@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ProductAbroad } from "@/components/eu/ProductAbroad";
 import { ProductWhy } from "@/components/eu/ProductWhy";
 import { ProductView } from "@/components/ProductView";
 import { Breadcrumbs, Container } from "@/components/ui";
-import { chainEntities, chainNames, defaultCityKey, getEu, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
+import { chainEntities, chainNames, defaultCityKey, getEu, getEurope, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
 import { formatDate, formatUnitPrice, unitWord } from "@/lib/format";
 import { buildPlaceView } from "@/lib/product";
 import { pageMeta } from "@/lib/seo";
@@ -76,6 +77,8 @@ export default async function ProductPage({ params }: Props) {
         chainEntities={chainEntities()}
         dataDate={dataDate}
       />
+
+      <ProductAbroad europe={getEurope()} group={group} meta={meta} />
 
       <ProductWhy eu={getEu()} slug={slug} />
 
