@@ -1,7 +1,7 @@
 {
   "chain": "bratya-nedelevi",
   "name": "Братя Неделеви",
-  "data_date": "2026-12-09",
+  "data_date": "2026-12-10",
   "eiks": [
     "160084452"
   ],
@@ -235,7 +235,7 @@
       "price_max": 1.43,
       "stores": 2,
       "source": {"eik":"160084452","store":"Супермаркет Братя Неделеви , гр. Стамболийски, ул.Заводска 2","ekatte":"51980","line":618},
-      "median_unit_price": 23.96,
+      "median_unit_price": 23.92,
       "ratio": 0.3,
       "reason": "low",
       "held": false,
