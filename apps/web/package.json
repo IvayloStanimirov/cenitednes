@@ -8,9 +8,7 @@
   },
   "scripts": {
     "prepare-data": "node scripts/prepare-data.mjs",
-    "predev": "node scripts/prepare-data.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/prepare-data.mjs",
     "build": "next build",
     "start": "node scripts/serve-out.mjs",
     "lint": "eslint .",

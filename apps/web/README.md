@@ -8,8 +8,8 @@ No server, database, API, analytics or third-party scripts.
 
 ```sh
 npm ci            # install exact pinned versions
-npm run dev       # http://localhost:3000 (runs scripts/prepare-data.mjs first)
-npm run build     # prepare-data + next build → static site in out/
+npm run dev       # http://localhost:3000 (next.config.ts runs scripts/prepare-data.mjs first)
+npm run build     # next build (runs prepare-data via next.config.ts) → static site in out/
 npm start         # preview out/ on http://localhost:3000 (tiny Node static server, clean URLs + 404)
 npm run lint      # eslint
 npm run typecheck # tsc --noEmit
@@ -43,7 +43,7 @@ web build generates goes to `public/site-data/`.
   `Disallow: /` robots.txt, so they can never pass for real prices.
 - `SITE_DATA_SOURCE=fixture npm run build` forces the fixture even when real data exists (testing).
 
-`scripts/prepare-data.mjs` runs before every build/dev and writes the git-ignored `public/site-data/`:
+`scripts/prepare-data.mjs` runs before every build/dev (called from `next.config.ts`, so any `next build` command works) and writes the git-ignored `public/site-data/`:
 
 - `cities/{ekatte}.json` and `cities/bg.json` — for one place, every group's cheapest offer per chain (derived from
   the group files). Used by the home, category and store pages when the visitor switches city.
