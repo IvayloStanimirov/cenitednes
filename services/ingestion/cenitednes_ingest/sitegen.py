@@ -716,8 +716,12 @@ def write_if_changed(path: Path, text: str) -> bool:
     return True
 
 
+# files in the output dir written by other commands (`eu`); publish_dir carries them over unchanged
+FOREIGN_FILES = ("eu.json",)
+
+
 def publish_dir(out: Path, files: dict[str, str]) -> int:
-    """Make ``out`` contain exactly ``files`` (relative POSIX path -> text), all at once.
+    """Make ``out`` contain exactly ``files`` (relative POSIX path -> text) plus FOREIGN_FILES, all at once.
 
     The new tree is built next to ``out`` and swapped in with two renames, so readers never see
     index.json from one run and group/history files from another. Nothing is touched when the
@@ -727,6 +731,10 @@ def publish_dir(out: Path, files: dict[str, str]) -> int:
     if not out.exists() and old.exists():  # an earlier run stopped between the two renames
         old.rename(out)
     existing = {p.relative_to(out).as_posix(): p for p in out.rglob("*") if p.is_file()} if out.exists() else {}
+    files = dict(files)
+    for rel in FOREIGN_FILES:
+        if rel in existing and rel not in files:
+            files[rel] = existing[rel].read_text(encoding="utf-8")
     changed = sum(1 for rel, text in files.items()
                   if rel not in existing or existing[rel].read_bytes() != text.encode("utf-8"))
     changed += len(set(existing) - set(files))

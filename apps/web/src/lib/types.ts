@@ -253,3 +253,63 @@ export interface BasketsFile {
   baskets: BasketDef[];
   cities: Record<string, BasketCity>;
 }
+
+// ---------------------------------------------------------------- eu.json (/zashto)
+/** country code -> [["YYYY-MM", value], ...] oldest first */
+export type EuSeries = Record<string, [string, number][]>;
+
+export interface EuCountry {
+  code: string;
+  name: string;
+}
+
+export interface EuHicpItem {
+  code: string;
+  name: string;
+  groups: string[];
+  /** HICP index, 2015 = 100 */
+  series: EuSeries;
+}
+
+export interface EuPliCategory {
+  code: string;
+  name: string;
+  /** price level, EU27 = 100 */
+  values: Record<string, number>;
+  previous: Record<string, number>;
+}
+
+export interface EuFarmItem {
+  key: string;
+  name: string;
+  stage: string;
+  groups: string[];
+  note: string;
+  unit_label: string;
+  /** EUR per kg, monthly average */
+  series: EuSeries;
+}
+
+export interface EuSupplyStage {
+  stage: string;
+  name: string;
+  series: EuSeries;
+}
+
+export interface EuSupplyItem {
+  key: string;
+  name: string;
+  groups: string[];
+  stages: EuSupplyStage[];
+}
+
+export interface EuFile {
+  contract_version: ContractVersion;
+  generated_at: string;
+  countries: EuCountry[];
+  sources: { name: string; url: string }[];
+  hicp: { source: string; base: string; last_period: string; items: EuHicpItem[] } | null;
+  pli: { source: string; year: string; previous_year: string | null; categories: EuPliCategory[] } | null;
+  farm: EuFarmItem[];
+  supply_chain: EuSupplyItem[];
+}

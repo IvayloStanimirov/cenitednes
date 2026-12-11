@@ -197,3 +197,34 @@ data; the pages are then not built.
 - `status`: `same` (equal to the cent), `kzp_lower`, `ours_lower`, `no_kzp` (no KZP price read), `no_ours`.
 - `chains`: the whole basket bought in one chain; chains with every item first (cheapest first), then partial ones.
 - `cities.{ekatte}.kzp` is `null` when kolkostruva.bg could not be read for that `data_date`; then every `kzp` is `null`.
+
+## `eu.json` (/zashto and the product pages)
+
+Official EU statistics for Bulgaria and five comparison countries (DE, ES, IT, HR, RO; `EU27_2020` = EU
+average where Eurostat has it). Written by `python -m cenitednes_ingest eu` (not by `site`; `site` keeps the
+file when it republishes the data dir). Rewritten only when the data changed.
+
+```json
+{
+  "contract_version": 2, "generated_at": "...",
+  "countries": [ { "code": "BG", "name": "България" }, "...", { "code": "EU27_2020", "name": "ЕС (средно)" } ],
+  "sources": [ { "name": "...", "url": "..." } ],
+  "hicp": { "source": "Eurostat prc_hicp_minr", "base": "2015=100", "last_period": "2026-10",
+            "items": [ { "code": "CP011131", "name": "Хляб", "groups": ["byal-hlyab", "tipov-hlyab"],
+                         "series": { "BG": [["2019-01", 120.5], "..."], "EU27_2020": ["..."] } } ] },
+  "pli": { "source": "Eurostat prc_ppp_ind", "year": "2024", "previous_year": "2023",
+           "categories": [ { "code": "A01010104", "name": "Мляко, сирене и яйца", "values": { "BG": 125.7, "DE": 97.1 }, "previous": { } } ] },
+  "farm": [ { "key": "raw-milk", "name": "Сурово краве мляко", "stage": "изкупна цена от фермера", "groups": ["prasno-mlyako"],
+              "note": "...", "unit_label": "кг", "series": { "BG": [["2026-11", 0.4476]] } } ],
+  "supply_chain": [ { "key": "tomatoes", "name": "Домати", "groups": ["domati"],
+                      "stages": [ { "stage": "Retail selling price", "name": "магазинът продава", "series": { "BG": [["2026-10", 2.09]] } } ] } ]
+}
+```
+
+- `hicp.items[].series`: monthly HICP index (2015 = 100) from 2019; the site derives year-on-year and
+  cumulative changes. `groups` = tracked groups the item explains (product page box).
+- `pli`: price level index, EU27 = 100, newest year with Bulgarian data.
+- `farm[].series`, `supply_chain[].stages[].series`: EUR per kg, monthly averages of the EC agri-food portal
+  (weekly prices are averaged). Values can lag; the site hides values more than 6 months older than the
+  newest month of the same series.
+- A section that cannot be fetched keeps its previous content; `hicp`/`pli` may be `null` on the first run.

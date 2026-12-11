@@ -11,6 +11,7 @@ import { BIG_CITIES, productImage } from "./sources";
 import { CONTRACT_VERSION } from "./types";
 import type {
   BasketsFile,
+  EuFile,
   ChainEntity,
   CityPrices,
   GroupFile,
@@ -164,4 +165,9 @@ export function getBaskets(): BasketsFile | null {
 /** chain slug -> its legal entities (for "Откъде е тази цена?"). */
 export function chainEntities(): Record<string, ChainEntity[]> {
   return Object.fromEntries(getIndex().chains.map((c) => [c.slug, c.entities ?? []]));
+}
+
+/** eu.json: EU statistics for /zashto (null when the `eu` command has not run yet). */
+export function getEu(): EuFile | null {
+  return readJson<EuFile>("eu.json");
 }

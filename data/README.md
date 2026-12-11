@@ -76,6 +76,14 @@ once per `data_date` and day) and caches the rows in `state/kzp/{ekatte}.json`, 
 `state/kzp_accounts.json`. If the site is down the run still succeeds: baskets are published without KZP prices.
 The output is `apps/web/public/data/baskets.json` (see docs/site-data-contract.md).
 
+## EU statistics (`eu` command)
+
+`python -m cenitednes_ingest eu` refreshes `apps/web/public/data/eu.json` from Eurostat (food inflation by
+product type, price levels vs the EU) and the European Commission agri-food portal (producer prices, fruit &
+vegetable supply chain) for BG, DE, ES, IT, HR, RO. The workflow runs it on every scheduled run; it never fails
+the job, and a source that is down keeps its previous values. What is fetched and which tracked groups each
+series explains is defined in `services/ingestion/cenitednes_ingest/sources/eustats.py`.
+
 ## Re-running
 
 - Processing the newest date again is idempotent: its history rows are replaced and every file comes out byte-identical.

@@ -153,6 +153,28 @@ def cmd_kzp(args) -> None:
     sys.exit(1 if failures else 0)
 
 
+def cmd_eu(args) -> None:
+    """Refresh apps/web/public/data/eu.json (EU statistics for /zashto). Never fails the job: a section that
+    cannot be fetched keeps its previous values; the file is rewritten only when the data changed."""
+    import json as _json
+    from . import sitegen
+    from .sources import eustats
+
+    root = repo_root()
+    out = Path(args.out or root / "apps" / "web" / "public" / "data") / "eu.json"
+    previous = _json.loads(out.read_text(encoding="utf-8")) if out.exists() else None
+    generated_at = dt.datetime.now(dt.timezone.utc).astimezone(sitegen.SOFIA_TZ).isoformat(timespec="seconds")
+    res = eustats.build_eu(previous, generated_at)
+    if eustats.same_data(previous, res.doc):
+        log.info("eu.json: no changes")
+    else:
+        sitegen.write_if_changed(out, sitegen.dumps(res.doc, 3))
+        log.info("eu.json written (%s)", out)
+    print(_json.dumps({"failed": res.failed, "hicp_items": len((res.doc.get("hicp") or {}).get("items", [])),
+                       "farm": [f["key"] for f in res.doc["farm"]],
+                       "supply_chain": [c["key"] for c in res.doc["supply_chain"]]}, ensure_ascii=False))
+
+
 def cmd_site(args) -> None:
     """Build the static-site JSON from KZP archive(s). Exit 0 when there is nothing new to process."""
     from . import sitegen
@@ -232,6 +254,9 @@ def main(argv=None) -> None:
     k.add_argument("--file")
     k.add_argument("--force", action="store_true", help="re-import even if this exact file was imported")
     k.set_defaults(fn=cmd_kzp)
+    e = sub.add_parser("eu", help="refresh EU statistics (Eurostat, EC agri-food prices) for /zashto")
+    e.add_argument("--out", help="contract output dir (default apps/web/public/data)")
+    e.set_defaults(fn=cmd_eu)
     s = sub.add_parser("site", help="build static-site JSON files from KZP archive(s), no database")
     s.add_argument("--latest", action="store_true", help="every listed archive newer than the processed state")
     s.add_argument("--backfill", action="store_true", help="every listed archive, oldest first")

@@ -1,9 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ProductWhy } from "@/components/eu/ProductWhy";
 import { ProductView } from "@/components/ProductView";
 import { Breadcrumbs, Container } from "@/components/ui";
-import { chainEntities, chainNames, defaultCityKey, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
+import { chainEntities, chainNames, defaultCityKey, getEu, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
 import { formatDate, formatUnitPrice, unitWord } from "@/lib/format";
 import { buildPlaceView } from "@/lib/product";
 import { pageMeta } from "@/lib/seo";
@@ -75,6 +76,8 @@ export default async function ProductPage({ params }: Props) {
         chainEntities={chainEntities()}
         dataDate={dataDate}
       />
+
+      <ProductWhy eu={getEu()} slug={slug} />
 
       <aside aria-label="Източник и уговорки" className="space-y-2 rounded-lg border border-line bg-bg2 p-4 text-sm">
         <p>
