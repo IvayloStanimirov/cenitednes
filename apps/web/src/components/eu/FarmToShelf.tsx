@@ -17,16 +17,28 @@ export interface FarmShelfLink {
   unit: string;
   /** what the producer-side number means */
   explain: string;
+  /** short name for a choice button: "Мляко" */
+  short: string;
+  /** the shelf product in a sentence: "прясно мляко" */
+  what: string;
+  /** what the producer sells, in a sentence: "суровото мляко" */
+  producer: string;
 }
 
 export const FARM_SHELF: FarmShelfLink[] = [
-  { farm: "raw-milk", group: "prasno-mlyako", factor: 1.03, unit: "1 л прясно мляко", explain: "1 л сурово мляко от фермата" },
-  { farm: "eggs", group: "yaytsa-m", factor: 0.058, unit: "1 яйце (M)", explain: "1 яйце (58 г) от фермата" },
-  { farm: "broiler", group: "tsyalo-pile", factor: 1, unit: "1 кг цяло пиле", explain: "1 кг пиле от кланицата" },
-  { farm: "pig", group: "svinska-pleshka", factor: 1, unit: "1 кг свинска плешка", explain: "1 кг свински труп от кланицата" },
-  { farm: "wheat", group: "brashno-tip-500", factor: 1 / 0.75, unit: "1 кг брашно", explain: "пшеницата за 1 кг брашно (≈ 1,33 кг)" },
-  { farm: "crude-sunflower-oil", group: "olio", factor: 0.92, unit: "1 л олио", explain: "1 л сурово слънчогледово масло" },
+  { farm: "raw-milk", group: "prasno-mlyako", factor: 1.03, unit: "1 л прясно мляко", explain: "1 л сурово мляко от фермата", short: "Мляко", what: "прясно мляко", producer: "суровото мляко" },
+  { farm: "eggs", group: "yaytsa-m", factor: 0.058, unit: "1 яйце (M)", explain: "1 яйце (58 г) от фермата", short: "Яйца", what: "яйца", producer: "яйцата" },
+  { farm: "broiler", group: "tsyalo-pile", factor: 1, unit: "1 кг цяло пиле", explain: "1 кг пиле от кланицата", short: "Пиле", what: "цяло пиле", producer: "пилето от кланицата" },
+  { farm: "pig", group: "svinska-pleshka", factor: 1, unit: "1 кг свинска плешка", explain: "1 кг свински труп от кланицата", short: "Свинско", what: "свинска плешка", producer: "свинското от кланицата" },
+  { farm: "wheat", group: "brashno-tip-500", factor: 1 / 0.75, unit: "1 кг брашно", explain: "пшеницата за 1 кг брашно (≈ 1,33 кг)", short: "Брашно", what: "брашно", producer: "пшеницата" },
+  { farm: "crude-sunflower-oil", group: "olio", factor: 0.92, unit: "1 л олио", explain: "1 л сурово слънчогледово масло", short: "Олио", what: "олио", producer: "суровото слънчогледово масло" },
 ];
+
+/** Producer cost of one shelf unit in Bulgaria, from the newest month (null when Bulgaria has no recent value). */
+export function farmCost(link: FarmShelfLink, farm: EuFarmItem): { month: string; value: number } | null {
+  const bg = latest(farm.series[BG], newestMonth(farm.series));
+  return bg ? { month: bg.month, value: bg.value * link.factor } : null;
+}
 
 const RAMP = ["#74b88d", "#2f8f58", "#14532d"];
 
@@ -55,13 +67,14 @@ export function FarmToShelfCard({
 }) {
   const ref = newestMonth(farm.series);
   const bg = latest(farm.series[BG], ref);
-  if (!bg) return null;
-  const farmCost = bg.value * link.factor;
+  const cost = farmCost(link, farm);
+  if (!bg || !cost) return null;
+  const farmValue = cost.value;
   const shelfMin = group?.national?.min_unit_price ?? null;
   const shelfMed = group?.national?.median_unit_price ?? null;
-  const max = Math.max(farmCost, shelfMin ?? 0, shelfMed ?? 0);
+  const max = Math.max(farmValue, shelfMin ?? 0, shelfMed ?? 0);
   const yoy = changeSince(farm.series[BG], shiftMonth(bg.month, -12));
-  const share = shelfMed ? (farmCost / shelfMed) * 100 : null;
+  const share = shelfMed ? (farmValue / shelfMed) * 100 : null;
   const others = Object.entries(farm.series)
     .map(([code, pts]) => ({ code, l: latest(pts, ref) }))
     .filter((r): r is { code: string; l: { month: string; value: number } } => r.l !== null)
@@ -87,7 +100,7 @@ export function FarmToShelfCard({
 
       <div className="space-y-2" role="group" aria-label={`${link.unit}: от фермата до рафта`}>
         <p className="text-xs font-semibold tracking-wide text-muted uppercase">Цена за {link.unit}</p>
-        <Bar label={link.explain} value={farmCost} max={max} color={RAMP[0]!} />
+        <Bar label={link.explain} value={farmValue} max={max} color={RAMP[0]!} />
         {shelfMin !== null && <Bar label="Най-евтино в магазина" value={shelfMin} max={max} color={RAMP[1]!} />}
         {shelfMed !== null && <Bar label="Средно в магазина" value={shelfMed} max={max} color={RAMP[2]!} strong />}
       </div>

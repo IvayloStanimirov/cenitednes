@@ -1,8 +1,12 @@
 import Link from "next/link";
-import { FARM_SHELF, FarmToShelfCard } from "@/components/eu/FarmToShelf";
+import { BasketCompare, type BasketCategory } from "@/components/eu/BasketCompare";
+import { CheaperPricier } from "@/components/eu/CheaperPricier";
+import { EuroSplit, type EuroSplitItem } from "@/components/eu/EuroSplit";
+import { FARM_SHELF, FarmToShelfCard, farmCost } from "@/components/eu/FarmToShelf";
 import { InflationExplorer, type InflationItem } from "@/components/eu/InflationExplorer";
 import { PriceLevelChart } from "@/components/eu/PriceLevelChart";
 import { SupplyChainTable } from "@/components/eu/SupplyChain";
+import { ThenAndNow, type ThenNowItem } from "@/components/eu/ThenAndNow";
 import { Container } from "@/components/ui";
 import { getEu, getIndex } from "@/lib/data";
 import { BG, EU, annualChange, annualSeries, changeSince, countryNames, formatPct, latest, monthLong, newestMonth } from "@/lib/eu";
@@ -18,6 +22,31 @@ export const metadata = pageMeta({
 
 const SINCE = "2021-01";
 const CHART_FROM = "2020-01";
+/** products offered in „Тогава и сега“, in this order */
+const THEN_NOW: [code: string, label: string][] = [
+  ["CP011", "Всички храни"],
+  ["CP011131", "Хляб"],
+  ["CP01141", "Прясно мляко"],
+  ["CP01148", "Яйца"],
+  ["CP01145", "Сирене"],
+  ["CP01151", "Олио"],
+  ["CP011222", "Свинско"],
+  ["CP011224", "Пилешко"],
+  ["CP011751", "Картофи"],
+  ["CP01181", "Захар"],
+  ["CP01220", "Кафе"],
+];
+
+function Simple({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+  return (
+    <section aria-labelledby={id} className="space-y-4 rounded-3xl border border-line p-5 shadow-sm sm:p-7">
+      <h3 id={id} className="text-2xl font-bold">
+        {title}
+      </h3>
+      {children}
+    </section>
+  );
+}
 
 function Stat({ value, label, note }: { value: string; label: string; note: string }) {
   return (
@@ -93,6 +122,31 @@ export default function WhyPage() {
     (x): x is { l: (typeof FARM_SHELF)[number]; farm: NonNullable<typeof x.farm> } => !!x.farm,
   );
 
+  // --- simple widgets
+  const levelRows = (pli?.categories ?? [])
+    .filter((c) => (c.code.length > 7 || c.code === "A010102") && c.values.BG !== undefined)
+    .map((c) => ({ name: c.name, bg: c.values.BG! }));
+  const basket: BasketCategory[] = (pli?.categories ?? []).map((c) => ({
+    code: c.code,
+    label: c.code === "A010101" ? "Цялата храна" : c.name,
+    values: c.values,
+  }));
+  const thenNow: ThenNowItem[] = THEN_NOW.flatMap(([code, label]) => {
+    const it = hicp?.items.find((i) => i.code === code);
+    const bgSince = changeSince(it?.series[BG], SINCE);
+    const euSince = changeSince(it?.series[EU], SINCE);
+    return bgSince === null ? [] : [{ code, label, bg: 10 * (1 + bgSince / 100), eu: euSince === null ? null : 10 * (1 + euSince / 100) }];
+  });
+  const thenNowMonth = foodHicp?.series[BG]?.at(-1)?.[0] ?? hicp?.last_period ?? null;
+  const euroSplit: EuroSplitItem[] = cards.flatMap(({ l, farm }) => {
+    const cost = farmCost(l, farm);
+    const med = groupsBySlug.get(l.group)?.national?.median_unit_price;
+    const cents = cost && med ? Math.round((cost.value / med) * 100) : null;
+    return cents !== null && cents >= 1 && cents <= 99
+      ? [{ key: l.farm, label: l.short, what: l.what, producer: l.producer, cents }]
+      : [];
+  });
+
   return (
     <>
       <section className="bg-gradient-to-br from-primary to-accent py-10 text-white">
@@ -127,6 +181,40 @@ export default function WhyPage() {
       </section>
 
       <Container className="space-y-14 py-10">
+        <section aria-labelledby="short-heading" className="space-y-6">
+          <div>
+            <h2 id="short-heading" className="text-2xl font-bold sm:text-3xl">
+              Накратко
+            </h2>
+            <p className="text-muted">Четири прости отговора. Подробните графики и таблици са по-долу.</p>
+          </div>
+          {levelRows.length > 0 && (
+            <Simple id="s-level" title="Кое е по-евтино и кое по-скъпо от Европа?">
+              <CheaperPricier rows={levelRows} year={pli!.year} />
+            </Simple>
+          )}
+          {basket.length > 0 && (
+            <Simple id="s-basket" title="Една и съща кошница в различните държави">
+              <BasketCompare categories={basket} countries={countries} year={pli!.year} />
+            </Simple>
+          )}
+          {thenNow.length > 0 && thenNowMonth && (
+            <Simple id="s-then" title={`Колко повече плащаме от ${monthLong(SINCE)}?`}>
+              <ThenAndNow items={thenNow} sinceLabel={monthLong(SINCE)} nowLabel={monthLong(thenNowMonth)} />
+            </Simple>
+          )}
+          {euroSplit.length > 0 && (
+            <Simple id="s-euro" title="Колко от 1 евро стига до производителя?">
+              <EuroSplit items={euroSplit} />
+            </Simple>
+          )}
+        </section>
+
+        <div className="border-t-2 border-line pt-10">
+          <h2 className="text-3xl font-bold sm:text-4xl">Подробно</h2>
+          <p className="text-muted">Всички данни, графики и таблици по държави.</p>
+        </div>
+
         <section aria-labelledby="facts-heading" className="space-y-3">
           <h2 id="facts-heading" className="text-2xl font-bold sm:text-3xl">
             Какво показват данните
