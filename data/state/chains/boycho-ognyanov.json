@@ -1,7 +1,7 @@
 {
   "chain": "boycho-ognyanov",
   "name": "Бойчо Огнянов",
-  "data_date": "2026-12-10",
+  "data_date": "2026-12-11",
   "eiks": [
     "113549797"
   ],
@@ -170,8 +170,8 @@
       "price_max": 0.4,
       "stores": 5,
       "source": {"eik":"113549797","store":"Магазин Батенберг","ekatte":"61577","line":652},
-      "median_unit_price": 1.68,
-      "ratio": 0.24,
+      "median_unit_price": 1.63,
+      "ratio": 0.25,
       "reason": "low",
       "held": true,
       "cities": 1,

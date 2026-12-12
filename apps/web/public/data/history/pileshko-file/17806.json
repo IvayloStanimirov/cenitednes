@@ -9,7 +9,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "min": [
     null,
@@ -18,9 +19,10 @@
     null,
     null,
     null,
+    7.69,
     7.69
   ],
   "chains": {
-    "billa": [null,null,null,null,null,null,7.69]
+    "billa": [null,null,null,null,null,null,7.69,7.69]
   }
 }

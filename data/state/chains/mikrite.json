@@ -1,7 +1,7 @@
 {
   "chain": "mikrite",
   "name": "Микрите",
-  "data_date": "2026-12-10",
+  "data_date": "2026-12-11",
   "eiks": [
     "204475992"
   ],
@@ -232,7 +232,7 @@
       "price_max": 2.89,
       "stores": 3,
       "source": {"eik":"204475992","store":"СМЕСЕН МАГАЗИН","ekatte":"23672","line":304},
-      "median_unit_price": 23.92,
+      "median_unit_price": 23.96,
       "ratio": 0.32,
       "reason": "low",
       "held": false,
@@ -255,7 +255,7 @@
       "price_max": 1.94,
       "stores": 3,
       "source": {"eik":"204475992","store":"СМЕСЕН МАГАЗИН","ekatte":"23672","line":492},
-      "median_unit_price": 23.92,
+      "median_unit_price": 23.96,
       "ratio": 0.26,
       "reason": "low",
       "held": false,
@@ -278,8 +278,8 @@
       "price_max": 3.68,
       "stores": 3,
       "source": {"eik":"204475992","store":"СУПЕРМАРКЕТ ДИМАКС","ekatte":"03616","line":1365},
-      "median_unit_price": 11.6,
-      "ratio": 0.28,
+      "median_unit_price": 11.56,
+      "ratio": 0.29,
       "reason": "low",
       "held": false,
       "cities": 2,
