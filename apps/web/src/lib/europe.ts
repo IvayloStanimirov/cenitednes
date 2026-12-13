@@ -1,6 +1,6 @@
 // Bulgaria vs other European countries on shop prices (europe.json + our KZP group files).
 // The fair headline compares the SAME chains in both countries: Lidl and Kaufland sell in Bulgaria and
-// in Croatia (in Serbia only Lidl), so "the lowest price at Lidl or Kaufland" means the same thing on both
+// in Croatia (in Serbia and Romania we have Lidl only), so "the lowest price at Lidl or Kaufland" means the same thing on both
 // sides.
 import type { ChainPrices, EuropeCountry, EuropeFile, EuropeOffer, GroupFile, Offer } from "./types";
 
@@ -8,11 +8,32 @@ import type { ChainPrices, EuropeCountry, EuropeFile, EuropeOffer, GroupFile, Of
 export const SHARED_CHAINS = ["lidl", "kaufland"] as const;
 
 /** Display order of the countries, and the colour of each (validated against the Bulgarian green #166534
- * and each other: Croatia blue, Serbia magenta; checked with the dataviz validator, worst CVD ΔE 13.2; both ≥ 3:1 on white). */
-export const COUNTRY_ORDER = ["HR", "RS"];
-export const COUNTRY_COLOR: Record<string, string> = { HR: "#257de0", RS: "#c0399a" };
+ * and each other: Croatia blue, Serbia magenta, Romania orange; dataviz validator over all pairs: worst CVD
+ * ΔE 13.2, worst normal-vision ΔE 23.4, all ≥ 3:1 on white). */
+export const COUNTRY_ORDER = ["HR", "RS", "RO"];
+export const COUNTRY_COLOR: Record<string, string> = { HR: "#257de0", RS: "#c0399a", RO: "#d9730d" };
 
-/** "в Хърватия", "в Сърбия" — the country names all take "в". */
+/** A country whose list holds one price for every store (Romania: Lidl's national list), not one capital-city store. */
+export function isNational(c: { city: string }): boolean {
+  return c.city === "цялата страна";
+}
+
+/** Where the foreign price is from: "в Загреб", "в Белград"; a national list: the country ("в Румъния"). */
+export function placeOf(c: { city: string; name: string }): string {
+  return isNational(c) ? inCountry(c) : `в ${c.city}`;
+}
+
+const CURRENCIES: Record<string, { many: string; per: string }> = {
+  RSD: { many: "динари", per: "динара" },
+  RON: { many: "леи", per: "леи" },
+};
+
+/** "динари" / "леи" (prices are in …); per: after a number ("1 € = 117,7 динара"). */
+export function currencyName(code: string, form: "many" | "per" = "many"): string {
+  return CURRENCIES[code]?.[form] ?? code;
+}
+
+/** "в Хърватия", "в Сърбия", "в Румъния" — the country names all take "в". */
 export function inCountry(c: { name: string }): string {
   return `в ${c.name}`;
 }
@@ -22,7 +43,7 @@ export function countries(file: EuropeFile | null): EuropeCountry[] {
   return [...list].sort((a, b) => COUNTRY_ORDER.indexOf(a.code) - COUNTRY_ORDER.indexOf(b.code));
 }
 
-/** The shared chains this country has data for (Croatia: Lidl and Kaufland; Serbia: Lidl). */
+/** The shared chains this country has data for (Croatia: Lidl and Kaufland; Serbia and Romania: Lidl). */
 export function sharedChainsOf(c: EuropeCountry): string[] {
   return SHARED_CHAINS.filter((ch) => c.chains.some((x) => x.chain === ch));
 }

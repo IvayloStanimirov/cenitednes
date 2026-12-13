@@ -97,6 +97,11 @@ all-stores file linked from https://www.lidl.rs/ (~30 MB, one file a day), keeps
 largest assortment, converts dinars to euros at the National Bank of Serbia's middle rate of the day and matches
 the articles with the Serbian rules in `config/rs_groups.json`.
 
+Romania: Lidl Romania publishes its national daily price list (the same in every store) as a PDF linked from
+https://www.lidl.ro/c/preturile-la-zi/s10019622 (~0.3 MB, one file a day). The command reads it with pypdf,
+converts lei to euros at the ECB reference rate of the list date (or the newest before it) and matches the
+articles with the Romanian rules in `config/ro_groups.json`.
+
 ## Re-running
 
 - Processing the newest date again is idempotent: its history rows are replaced and every file comes out byte-identical.

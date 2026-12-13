@@ -5,7 +5,7 @@ export const NAV = [
   { href: "/grad", label: "Градове", hint: "Цените по градове" },
   { href: "/koshnitsa", label: "Кошница", hint: "Колко струва кошницата" },
   { href: "/zashto", label: "Защо?", hint: "Защо цените са такива" },
-  { href: "/evropa", label: "Европа", hint: "Сравнение с Хърватия" },
+  { href: "/evropa", label: "Европа", hint: "Хърватия, Сърбия, Румъния" },
   { href: "/stores", label: "Магазини", hint: "Веригите и обектите" },
   { href: "/about", label: "Относно", hint: "За проекта" },
 ];

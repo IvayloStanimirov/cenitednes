@@ -4,6 +4,8 @@
   in config/hr_groups.json.
 - Serbia: the chains' official price lists (sources/rsprices.py), today Lidl, one Belgrade store, rules in
   config/rs_groups.json; dinars converted to euros at the National Bank of Serbia's middle rate of the day.
+- Romania: Lidl Romania's published daily national price list (sources/roprices.py, a PDF), rules in
+  config/ro_groups.json; lei converted to euros at the European Central Bank's reference rate.
 
 For each chain we match its articles to our groups and keep the cheapest matching article per group, with
 the official file as the proof link.
@@ -23,6 +25,7 @@ from pathlib import Path
 from typing import Callable
 
 from .sources import hrprices as hr
+from .sources import roprices as ro
 from .sources import rsprices as rs
 
 log = logging.getLogger(__name__)
@@ -55,6 +58,19 @@ RS_META = {
     },
     "method": "Един магазин на Lidl в Белград; за всеки продукт — най-евтиният подходящ артикул, сравнен по цена за "
               "кг / л / брой. Цените са в динари и са превърнати в евро по официалния курс на Народната банка на Сърбия.",
+}
+
+
+RO_META = {
+    "code": "RO",
+    "name": "Румъния",
+    "city": "цялата страна",
+    "source": {
+        "name": "Дневният ценоразпис, който Lidl Румъния публикува на сайта си (еднакъв за всички магазини)",
+        "url": "https://www.lidl.ro/c/preturile-la-zi/s10019622",
+    },
+    "method": "Националните цени на Lidl в Румъния; за всеки продукт — най-евтиният подходящ артикул, сравнен по цена за "
+              "кг / л / брой. Цените са в леи и са превърнати в евро по референтния курс на Европейската централна банка.",
 }
 
 
@@ -183,14 +199,43 @@ def build_serbia(previous: dict | None, rules: list[hr.HrRule], today: dt.date, 
     return doc, []
 
 
+def build_romania(previous: dict | None, rules: list[hr.HrRule], today: dt.date, reference: dict[str, float],
+                  get: Callable[[str], str] = ro._get_text,
+                  get_bytes: Callable[[str], bytes] = ro._get_bytes) -> tuple[dict | None, list[str]]:
+    """Romania today: Lidl's national list. On any failure the previous Romanian block is kept as it was."""
+    try:
+        url = ro.find_lidl(get)
+        lst = ro.parse_pdf(get_bytes(url))
+        if len(lst.articles) < 500:
+            raise ValueError(f"only {len(lst.articles)} articles")
+        day = lst.date or today.isoformat()
+        rate = ro.eur_rate(dt.date.fromisoformat(day), get)
+        if rate is None:
+            raise ValueError("no ECB lei rate")
+        arts = [ro.to_eur(a, rate[0]) for a in lst.articles]
+        matches = {"lidl": {r.slug: hr.match(arts, r) for r in rules}}
+        chains = [{"chain": "lidl", "name": "Lidl", "store": ro.STORE, "url": url, "date": day, "articles": len(arts)}]
+        groups = _finish_groups(_country_groups(matches, {r.slug: r.unit for r in rules}, reference), [], {}, rules)
+    except Exception as exc:  # never fails the job
+        log.warning("RO lidl failed: %s", exc)
+        return previous, ["RO:lidl"]
+    doc = {**RO_META, "date": day, "currency": {"code": "RON", "per_eur": round(rate[0], 4), "date": rate[1],
+                                                "source": "Европейска централна банка, референтен курс"},
+           "chains": chains, "groups": dict(sorted(groups.items()))}
+    return doc, []
+
+
 def build_europe(previous: dict | None, generated_at: str, rules_path: Path, today: dt.date, reference: dict[str, float],
                  get: Callable[[str], str] = hr._get_text,
                  sleep: Callable[[float], None] = time.sleep,
                  rs_rules_path: Path | None = None,
                  rs_get: Callable[[str], str] = rs._get_text,
-                 rs_get_bytes: Callable[[str], bytes] = rs._get_bytes) -> EuropeResult:
-    """rules_path: config/hr_groups.json; rs_rules_path defaults to rs_groups.json next to it (Serbia is
-    skipped when that file does not exist)."""
+                 rs_get_bytes: Callable[[str], bytes] = rs._get_bytes,
+                 ro_rules_path: Path | None = None,
+                 ro_get: Callable[[str], str] = ro._get_text,
+                 ro_get_bytes: Callable[[str], bytes] = ro._get_bytes) -> EuropeResult:
+    """rules_path: config/hr_groups.json; rs_rules_path / ro_rules_path default to rs_groups.json /
+    ro_groups.json next to it (a country is skipped when its file does not exist)."""
     prev_countries = {c["code"]: c for c in (previous or {}).get("countries", [])}
     rules = hr.load_rules(rules_path)
     hr_doc, failed = build_croatia(prev_countries.get("HR"), rules, today, reference, get, sleep)
@@ -202,6 +247,13 @@ def build_europe(previous: dict | None, generated_at: str, rules_path: Path, tod
         failed += rs_failed
         if rs_doc:
             countries.append(rs_doc)
+    ro_path = ro_rules_path or rules_path.with_name("ro_groups.json")
+    if ro_path.exists():
+        ro_doc, ro_failed = build_romania(prev_countries.get("RO"), hr.load_rules(ro_path), today, reference,
+                                          ro_get, ro_get_bytes)
+        failed += ro_failed
+        if ro_doc:
+            countries.append(ro_doc)
     return EuropeResult({"generated_at": generated_at, "countries": countries}, failed)
 
 

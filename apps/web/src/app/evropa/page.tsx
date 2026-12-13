@@ -2,15 +2,26 @@ import Link from "next/link";
 import { DiffChart, type DiffRow } from "@/components/eu/DiffChart";
 import { Container } from "@/components/ui";
 import { chainNames, getEurope, getGroup, getIndex } from "@/lib/data";
-import { abroadOffer, bgChainBest, countries, inCountry, median, sameChainCompare, sharedChainsOf, signedPct } from "@/lib/europe";
+import {
+  abroadOffer,
+  bgChainBest,
+  countries,
+  currencyName,
+  inCountry,
+  isNational,
+  median,
+  sameChainCompare,
+  sharedChainsOf,
+  signedPct,
+} from "@/lib/europe";
 import { formatDate, formatUnitPrice } from "@/lib/format";
 import type { EuropeCountry, GroupFile, IndexGroup } from "@/lib/types";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "Същите продукти в Хърватия и Сърбия — сравнение на цените в магазините",
+  title: "Същите продукти в Хърватия, Сърбия и Румъния — сравнение на цените в магазините",
   description:
-    "Хляб, мляко, яйца, олио, месо и още: най-ниската цена в Lidl и Kaufland в България, Хърватия и Сърбия, по официалните ценови листи на веригите и данните на КЗП.",
+    "Хляб, мляко, яйца, олио, месо и още: най-ниската цена в Lidl и Kaufland в България, Хърватия, Сърбия и Румъния, по официалните ценови листи на веригите и данните на КЗП.",
   path: "/evropa",
 });
 
@@ -24,7 +35,13 @@ function Stat({ value, label, note }: { value: string; label: string; note: stri
   );
 }
 
-const ABBR: Record<string, string> = { HR: "ХР", RS: "СР" };
+const ABBR: Record<string, string> = { HR: "ХР", RS: "СР", RO: "РО" };
+
+/** "CSV", "PDF" … from the file's address, for the link text. */
+function fileKind(url: string): string {
+  const ext = url.split(/[?#]/)[0]!.split(".").pop()?.toUpperCase() ?? "";
+  return ["CSV", "PDF", "XML", "XLSX", "ZIP"].includes(ext) ? ` (${ext})` : "";
+}
 
 interface Row {
   g: IndexGroup;
@@ -89,13 +106,13 @@ function CountrySection({ c, groups, names }: { c: EuropeCountry; groups: IndexG
           България и {c.name}
         </h2>
         <p className="text-lg">
-          Най-ниската цена в {sharedNames} у нас и {inCountry(c)} ({c.city}), по официалните ценови листи от {formatDate(c.date)}.
+          Най-ниската цена в {sharedNames} у нас и {inCountry(c)} ({isNational(c) ? "цени за цялата страна" : c.city}), по официалните ценови листи от {formatDate(c.date)}.
           {c.currency && (
             <>
               {" "}
-              Цените {inCountry(c)} са в {c.currency.code === "RSD" ? "динари" : c.currency.code}, превърнати в евро по официалния курс от{" "}
+              Цените {inCountry(c)} са в {currencyName(c.currency.code)}, превърнати в евро по официалния курс от{" "}
               {formatDate(c.currency.date)}: 1 € = {c.currency.per_eur.toLocaleString("bg-BG", { maximumFractionDigits: 4 })}{" "}
-              {c.currency.code === "RSD" ? "динара" : c.currency.code}.
+              {currencyName(c.currency.code, "per")}.
             </>
           )}
         </p>
@@ -223,9 +240,9 @@ export default function EuropePage() {
           <h1 className="max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">Същите продукти в {countryNames}</h1>
           <p className="max-w-3xl text-lg">
             Сравняваме едни и същи вериги у нас и в чужбина: най-ниската цена за кг, л или брой, по официалните им ценови листи, които веригите
-            там са длъжни да публикуват всеки ден.
+            там публикуват всеки ден.
           </p>
-          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {summaries.map(({ c, s }) => (
               <Stat
                 key={c.code}
@@ -260,7 +277,8 @@ export default function EuropePage() {
           </h2>
           <p>
             В Хърватия (от 2025 г.) и в Сърбия (от 1 септември 2026 г.) големите вериги са длъжни да публикуват на сайта си пълния ценоразпис на
-            всеки свой магазин. Всеки ден четем по един такъв файл на верига:
+            всеки свой магазин. В Румъния Lidl сам публикува всеки ден националния си ценоразпис, еднакъв за всички магазини. Всеки ден
+            четем по един такъв файл на верига:
           </p>
           <ul className="space-y-2">
             {list.flatMap((c) =>
@@ -271,7 +289,7 @@ export default function EuropePage() {
                   </strong>
                   , {ch.store} — {ch.articles.toLocaleString("bg-BG")} артикула, {formatDate(ch.date)}.{" "}
                   <a href={ch.url} target="_blank" rel="noopener noreferrer" className="underline">
-                    Официален ценоразпис (CSV) ↗
+                    Официален ценоразпис{fileKind(ch.url)} ↗
                   </a>
                 </li>
               )),
@@ -280,14 +298,18 @@ export default function EuropePage() {
           <ul className="list-disc space-y-1 pl-5 text-muted">
             <li>
               Българските цени са най-ниските във веригата от всички нейни магазини в страната (данни на КЗП „Колко струва“ от {formatDate(index.data_date)}).
-              Чуждите са от един магазин в столицата; големите вериги имат почти еднакви цени в цялата страна.
+              Чуждите са от един магазин в столицата (в Румъния — националните цени на Lidl); големите вериги имат почти еднакви цени в цялата
+              страна.
             </li>
             <li>Сравняваме един и същ вид продукт по цена за кг, л или брой — не непременно една и съща марка или разфасовка.</li>
             <li>
-              Сравняваме само веригите, които продават и в двете държави. В Сърбия това е Lidl (Kaufland няма магазини там), затова сравнението
-              със Сърбия е само по Lidl.
+              Сравняваме само веригите, които продават и в двете държави. В Сърбия това е Lidl (Kaufland няма магазини там). В Румъния
+              Kaufland не публикува ценоразпис, затова и там сравняваме само Lidl.
             </li>
-            <li>Сръбските цени са в динари; превръщаме ги в евро по средния курс на Народната банка на Сърбия за деня.</li>
+            <li>
+              Сръбските цени са в динари, румънските — в леи. Превръщаме ги в евро по официалния курс за деня: средния курс на Народната банка на
+              Сърбия и референтния курс на Европейската централна банка.
+            </li>
             <li>Чуждите имена на продуктите се разпознават по наши правила; ако видите грешно съпоставен продукт, пишете ни.</li>
           </ul>
           <p>

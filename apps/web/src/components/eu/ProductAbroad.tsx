@@ -1,8 +1,20 @@
-// Product page: the same product type in Croatia and Serbia, next to the same chains in Bulgaria. Bars carry
-// their value and country as text; colour (Bulgaria green #166534, Croatia blue #257de0, Serbia magenta
-// #c0399a; validated set, worst CVD ΔE 13.2) only repeats it. Every foreign price links to the chain's official price list.
+// Product page: the same product type in Croatia, Serbia and Romania, next to the same chains in Bulgaria. Bars
+// carry their value and country as text; colour (Bulgaria green #166534, Croatia blue #257de0, Serbia magenta
+// #c0399a, Romania orange #d9730d; validated set, worst CVD ΔE 13.2) only repeats it. Every foreign price links to the chain's official price list.
 import Link from "next/link";
-import { COUNTRY_COLOR, abroadOffer, bgChainBest, countries, inCountry, sameChainCompare, signedPct } from "@/lib/europe";
+import {
+  COUNTRY_COLOR,
+  abroadOffer,
+  bgChainBest,
+  countries,
+  currencyName,
+  inCountry,
+  isNational,
+  placeOf,
+  sameChainCompare,
+  sharedChainsOf,
+  signedPct,
+} from "@/lib/europe";
 import { formatDate, formatPrice, formatUnitPrice } from "@/lib/format";
 import type { EuropeFile, GroupFile, IndexGroup } from "@/lib/types";
 
@@ -30,7 +42,8 @@ function qtyText(qty: number, unit: string): string {
 export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | null; group: GroupFile | null; meta: IndexGroup }) {
   const list = countries(europe).filter((c) => c.groups[meta.slug]);
   if (list.length === 0) return null;
-  const names = list.map((c) => c.name).join(" и ");
+  const n = list.map((c) => c.name);
+  const names = n.length > 1 ? `${n.slice(0, -1).join(", ")} и ${n[n.length - 1]}` : n[0];
   // chains in a stable order: the ones present in several countries first
   const chains: { chain: string; name: string }[] = [];
   for (const c of list) for (const x of c.chains) if (!chains.some((y) => y.chain === x.chain)) chains.push({ chain: x.chain, name: x.name });
@@ -68,6 +81,9 @@ export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | nu
   const max = Math.max(...rows.map((r) => r.value));
   const cmps = list.map((c) => ({ c, cmp: sameChainCompare(group, c, meta.slug) })).filter((x) => x.cmp);
   const notes = list.filter((c) => c.groups[meta.slug]?.note);
+  const national = list.filter(isNational).map((c) => c.name);
+  const converted = [...new Set(list.flatMap((c) => (c.currency ? [currencyName(c.currency.code)] : [])))];
+  const chainName = (c: (typeof list)[number], ch: string) => c.chains.find((x) => x.chain === ch)?.name ?? ch;
 
   return (
     <section aria-labelledby="abroad" className="space-y-4 rounded-2xl border border-line p-4 sm:p-5">
@@ -76,8 +92,10 @@ export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | nu
           Същият продукт в {names}
         </h2>
         <p className="mt-1 text-sm text-muted">
-          Най-ниска цена за 1 {meta.unit_label} във всяка верига: в България — от всички ѝ магазини (КЗП), в чужбина — един магазин в
-          столицата (официален ценоразпис{list.some((c) => c.currency) && ", сръбските цени са превърнати от динари в евро"}).
+          Най-ниска цена за 1 {meta.unit_label} във всяка верига: в България — от всички ѝ магазини (КЗП), в чужбина — официалният
+          ценоразпис на един магазин в столицата
+          {national.length > 0 && ` (${inCountry({ name: national.join(" и ") })} — националните цени на веригата)`}
+          {converted.length > 0 && `; цените в ${converted.join(" и ")} са превърнати в евро`}.
           {notes.map((c) => (
             <span key={c.code}>
               {" "}
@@ -88,7 +106,7 @@ export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | nu
       </div>
       {cmps.map(({ c, cmp }) => (
         <p key={c.code} className="rounded-xl bg-bg2 p-3">
-          {c.code === "RS" ? "В Lidl" : "В Lidl и Kaufland"} {meta.name.toLowerCase()} е{" "}
+          В {sharedChainsOf(c).map((ch) => chainName(c, ch)).join(" и ")} {meta.name.toLowerCase()} е{" "}
           <strong>
             {cmp!.diff > 0.02
               ? `по-евтино в България (${c.name} ${signedPct(cmp!.diff)})`
@@ -96,7 +114,7 @@ export function ProductAbroad({ europe, group, meta }: { europe: EuropeFile | nu
                 ? `по-евтино ${inCountry(c)} (${signedPct(cmp!.diff)})`
                 : "на почти същата цена"}
           </strong>
-          : {formatUnitPrice(cmp!.bg, meta.unit_label)} у нас срещу {formatUnitPrice(cmp!.abroad, meta.unit_label)} в {c.city}.
+          : {formatUnitPrice(cmp!.bg, meta.unit_label)} у нас срещу {formatUnitPrice(cmp!.abroad, meta.unit_label)} {placeOf(c)}.
         </p>
       ))}
       <ul className="flex flex-wrap gap-x-5 gap-y-1 text-sm" aria-label="Легенда">

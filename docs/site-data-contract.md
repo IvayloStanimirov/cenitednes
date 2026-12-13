@@ -231,7 +231,7 @@ file when it republishes the data dir). Rewritten only when the data changed.
 
 ## `europe.json` (/evropa and the product pages)
 
-Shop prices of our tracked groups in other European countries — Croatia and Serbia. Written by
+Shop prices of our tracked groups in other European countries — Croatia, Serbia and Romania. Written by
 `python -m cenitednes_ingest europe` (not by `site`; `site` keeps the file when it republishes the data dir).
 Rewritten only when the data changed.
 
@@ -251,15 +251,19 @@ Rewritten only when the data changed.
     "code": "RS", "name": "Сърбия", "city": "Белград", "date": "2026-12-10", "source": {...}, "method": "...",
     "currency": { "code": "RSD", "per_eur": 117.7042, "date": "2026-12-11", "source": "Народна банка на Сърбия, среден курс" },
     "chains": [ { "chain": "lidl", ... } ], "groups": { ... }
+  }, {
+    "code": "RO", "name": "Румъния", "city": "цялата страна", "date": "2026-12-11", "source": {...}, "method": "...",
+    "currency": { "code": "RON", "per_eur": 5.3491, "date": "2026-12-11", "source": "Европейска централна банка, референтен курс" },
+    "chains": [ { "chain": "lidl", "store": "Национален ценоразпис ...", "url": ".../preturiZilniceLidl.pdf", ... } ], "groups": { ... }
   } ]
 }
 ```
 
-- One store per chain (Zagreb, Belgrade); `chains[].url` is the chain's official price list of that day — the proof link.
+- One store per chain (Zagreb, Belgrade); Romania: Lidl's national list (`city` is "цялата страна"); `chains[].url` is the chain's official price list of that day — the proof link.
 - `groups[slug].offers`: the cheapest matching article per chain, by `unit_price` (EUR per kg / l / piece, the
   unit of the group). `qty` is in that unit. `note` says what the foreign product is when it differs from ours.
 - Articles below 20 % of the group's Bulgarian national median are dropped as data errors.
-- A chain whose list cannot be read keeps its previous block and offers (with its own, older `date`); for Serbia
-  the whole country block is kept.
+- A chain whose list cannot be read keeps its previous block and offers (with its own, older `date`); for Serbia and
+  Romania the whole country block is kept.
 - `currency` (only for countries without the euro): prices are already in EUR, converted at `per_eur` units of
-  the local currency per euro (the central bank's middle rate of `date`).
+  the local currency per euro (Serbia: the National Bank of Serbia's middle rate; Romania: the ECB reference rate, of `date`).

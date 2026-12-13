@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "_doc": [
+    "Romanian article names -> our tracked groups, for Lidl Romania's daily price list (services/ingestion/cenitednes_ingest/sources/roprices.py).",
+    "Same format as hr_groups.json: include/exclude are case-insensitive regexes on the name, which carries the brand in front and the pack size",
+    "('500g', '1,5l', '10buc', '8x200Foi') at the end; 'per kg' items have no pack size. unit as in tracked_groups.json; min_qty/max_qty in kg or l;",
+    "count: regex whose group 1 is the number of pieces (unit pc); note: shown on the site when the Romanian product differs.",
+    "Left out on purpose: tipov-hlyab, tsyalo-pile, bob, leshta, krastavitsi (only mini cucumbers or per piece), kolbasi-presni, lyutenitsa and",
+    "adaptirano-mlyako (no close equivalent in the list)."
+  ],
+  "groups": {
+    "byal-hlyab": {
+      "include": "\\bfranzela alba\\b",
+      "exclude": "graham|integral|secara",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 1.2
+    },
+    "prasno-mlyako": {
+      "include": "\\blapte\\b.*\\b3[,.][56]\\s*%",
+      "exclude": "batut|\\buht\\b|praf|condensat|cocos|cafea|ciocolat|cacao|\\bbio\\b|fara lactoza|capra",
+      "unit": "l",
+      "min_qty": 0.9,
+      "max_qty": 2,
+      "note": "прясно мляко 3,5 % (вкл. ESL)"
+    },
+    "kiselo-mlyako": {
+      "include": "\\biaurt natur\\w*\\s+3([,.]\\d)?\\s*%",
+      "exclude": "grecesc|bifidus|\\bbio\\b|de baut|cremos",
+      "unit": "kg",
+      "min_qty": 0.12,
+      "max_qty": 1.1,
+      "note": "кисело мляко 3–3,5 %"
+    },
+    "sirene-nasipno": {
+      "include": "\\btelemea\\b",
+      "exclude": "capra|oaie|rasa|\\bbio\\b",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 2.5,
+      "note": "телемеа (краве бяло сирене)"
+    },
+    "sirene-paketirano": {
+      "include": "\\btelemea\\b",
+      "exclude": "capra|oaie|rasa|\\bbio\\b",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 0.6,
+      "note": "телемеа в опаковка"
+    },
+    "kashkaval-paketiran": {
+      "include": "\\bcascaval\\b",
+      "exclude": "afumat|feliat|\\bras\\b|impletit|topit|cu cascaval|pizza|sunca|chips|snack|crackers|covrig|biscui|pufuleti",
+      "unit": "kg",
+      "min_qty": 0.15,
+      "max_qty": 1.5
+    },
+    "krave-maslo": {
+      "include": "\\bunt\\b.*\\b8[0-4]\\s*%",
+      "exclude": "\\bbio\\b|arahide|tart|cu sare|margarin",
+      "unit": "kg",
+      "min_qty": 0.1,
+      "max_qty": 0.5
+    },
+    "pileshko-file": {
+      "include": "\\bpiept (de )?pui dez",
+      "exclude": "feliat|\\bbio\\b|nuggets|afumat|pane",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 3
+    },
+    "svinska-pleshka": {
+      "include": "\\bspata de porc\\b",
+      "exclude": "afumat|feliat|fiart",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 5
+    },
+    "svinski-vrat": {
+      "include": "\\bceafa (de )?porc\\b",
+      "exclude": "feliat|afumat|cu os|marinat",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 5
+    },
+    "kayma": {
+      "include": "\\bcarne tocata (porc-vita|vita-porc)\\b",
+      "unit": "kg",
+      "min_qty": 0.25,
+      "max_qty": 3,
+      "note": "смляно свинско и телешко месо"
+    },
+    "krenvirshi": {
+      "include": "\\bcrenvurst",
+      "exclude": "pasare|curcan|\\bpui\\b|foitaj|piticel",
+      "unit": "kg",
+      "min_qty": 0.1,
+      "max_qty": 2
+    },
+    "zamrazena-riba": {
+      "include": "\\b(pangasius|file cod|merluciu|hake)\\b",
+      "exclude": "afumat|\\bsos\\b|ulei|pane|panad|batoane",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 3,
+      "note": "замразена риба (пангасий, треска)"
+    },
+    "yaytsa-m": {
+      "include": "\\boua M\\b",
+      "exclude": "prepelita|ciocolat|fierte",
+      "unit": "pc",
+      "count": "\\b(\\d{1,2})\\s*buc\\b"
+    },
+    "yaytsa-l": {
+      "include": "\\boua L\\b",
+      "exclude": "prepelita|ciocolat|fierte",
+      "unit": "pc",
+      "count": "\\b(\\d{1,2})\\s*buc\\b"
+    },
+    "oriz": {
+      "include": "\\borez bob (mediu|rotund|lung)\\b",
+      "exclude": "colosal|prefiert|\\bbio\\b|basmati|integral",
+      "unit": "kg",
+      "min_qty": 0.4,
+      "max_qty": 5
+    },
+    "makaroni": {
+      "include": "\\b(paste|spaghete|penne|fusilli|farfalle|macaroane|melci)\\b",
+      "exclude": "\\bsos\\b|tomat|lasagna|igp|trefilat|ecologic|\\bbio\\b|fara gluten|cu ou|salata|\\bbol\\b|alfabet|integral",
+      "unit": "kg",
+      "min_qty": 0.4,
+      "max_qty": 1.1
+    },
+    "byala-zahar": {
+      "include": "^zahar\\b|\\bzahar (alb|tos|cristal)\\b",
+      "exclude": "pudra|vanil|brun",
+      "unit": "kg",
+      "min_qty": 0.9,
+      "max_qty": 5
+    },
+    "sol": {
+      "include": "\\bsare (iodata|de mare|gema)\\b",
+      "exclude": "masina|spalat|crackers|foi\\b",
+      "unit": "kg",
+      "min_qty": 0.4,
+      "max_qty": 3
+    },
+    "brashno-tip-500": {
+      "include": "\\bfaina\\b",
+      "exclude": "integral|cozonac|\\bbio\\b|650|lipii|protein|porumb|secara|fara gluten",
+      "unit": "kg",
+      "min_qty": 0.9,
+      "max_qty": 5,
+      "note": "бяло брашно (тип 000)"
+    },
+    "olio": {
+      "include": "\\bulei (de )?(floarea|fl\\.?)[- ]?-?soarelui\\b",
+      "exclude": "presat|\\bton\\b|seminte|halva",
+      "unit": "l",
+      "min_qty": 0.9,
+      "max_qty": 5
+    },
+    "konservirani-domati": {
+      "include": "\\brosii tocate\\b",
+      "exclude": "condim|\\bbio\\b|busuioc|usturoi",
+      "unit": "kg",
+      "min_qty": 0.2,
+      "max_qty": 1.1
+    },
+    "portokali": {
+      "include": "^(bio\\s+)?portocale\\b",
+      "exclude": "suc|nectar",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 5
+    },
+    "banani": {
+      "include": "^(bio\\s+)?banane\\b",
+      "exclude": "baby|chips|uscate",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 3
+    },
+    "yabalki": {
+      "include": "^(bio\\s+)?mere\\b",
+      "exclude": "cal\\.?\\s*ii|suc|chips|uscate",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 5
+    },
+    "domati": {
+      "include": "^(bio\\s+)?rosii\\b",
+      "exclude": "cherry|cocktail|prunisoare|ciorchine|uscate|tocate",
+      "unit": "kg",
+      "min_qty": 0.25,
+      "max_qty": 5
+    },
+    "luk": {
+      "include": "^(bio\\s+)?ceapa (galbena|alba|rosie)\\b",
+      "exclude": "verde|legatura|esalot",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 3
+    },
+    "morkovi": {
+      "include": "^(bio\\s+)?morcovi\\b",
+      "exclude": "mini|frunze",
+      "unit": "kg",
+      "min_qty": 0.3,
+      "max_qty": 3
+    },
+    "kartofi": {
+      "include": "^cartofi (albi|rosii|noi)\\b",
+      "exclude": "dulci|salata|piure|prajit|spalati",
+      "unit": "kg",
+      "min_qty": 0.5,
+      "max_qty": 5
+    },
+    "mlyano-kafe": {
+      "include": "\\bcafea macinata\\b",
+      "exclude": "decaf|fara cofeina|capsul",
+      "unit": "kg",
+      "min_qty": 0.1,
+      "max_qty": 1.1
+    },
+    "mineralna-voda": {
+      "include": "\\bapa minerala plata\\b",
+      "exclude": "sports|aroma",
+      "unit": "l",
+      "min_qty": 1.2,
+      "max_qty": 2.1
+    },
+    "preparat-za-sadove": {
+      "include": "\\bdetergent (de )?vase\\b",
+      "exclude": "masina|capsul|tablet|pastil",
+      "unit": "l",
+      "min_qty": 0.3,
+      "max_qty": 1.6
+    },
+    "toaletna-hartiya": {
+      "include": "\\bhartie ig",
+      "exclude": "umed",
+      "unit": "pc",
+      "count": "\\b(\\d{1,2})\\s*x\\s*\\d{2,4}\\s*foi\\b"
+    }
+  }
+}
