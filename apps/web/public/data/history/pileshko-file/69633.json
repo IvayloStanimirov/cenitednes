@@ -11,7 +11,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "min": [
     null,
@@ -22,9 +23,10 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "burleks": [null,7.79,7.79,7.79,null,null,null,null,null]
+    "burleks": [null,7.79,7.79,7.79,null,null,null,null,null,null]
   }
 }
