@@ -296,7 +296,7 @@ export default function WhyPage() {
                 рафта е от данните на КЗП към {formatDate(index.data_date)}.
               </p>
             </div>
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
               {cards.map(({ l, farm }) => (
                 <FarmToShelfCard key={l.farm} link={l} farm={farm} group={groupsBySlug.get(l.group)} countryNames={names} />
               ))}
@@ -315,7 +315,7 @@ export default function WhyPage() {
                 държавата подава такива данни на Европейската комисия.
               </p>
             </div>
-            <div className="grid gap-4 lg:grid-cols-2">
+            <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
               {chain.map((it) => (
                 <SupplyChainTable key={it.key} item={it} countries={countries.filter((c) => c.code !== EU)} />
               ))}

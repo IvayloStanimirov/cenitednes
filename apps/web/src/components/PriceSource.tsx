@@ -21,6 +21,7 @@ export function PriceSource({
   kzpCategory,
   placeKey,
   cityName,
+  bare,
 }: {
   chain: string;
   chainName: string;
@@ -36,6 +37,8 @@ export function PriceSource({
   placeKey: string;
   /** EKATTE -> settlement name */
   cityName: (ekatte: string) => string | undefined;
+  /** only the panel, without its own <details> (the caller wraps it) */
+  bare?: boolean;
 }) {
   const entity = source ? entities.find((e) => e.eik === source.eik) : entities[0];
   // KZP shows a chain's stores per settlement: use the store's own settlement (needed for "Цяла България")
@@ -45,15 +48,8 @@ export function PriceSource({
   const website = CHAIN_WEBSITES[chain];
   const storeCity = source?.ekatte ? cityName(source.ekatte) : undefined;
 
-  return (
-    <details className="text-sm open:basis-full">
-      <summary className="inline-flex min-h-10 items-center gap-1 rounded font-medium text-primary underline decoration-primary/30 hover:decoration-primary">
-        <svg className="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12">
-          <path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="2" />
-        </svg>
-        Откъде е тази цена?
-      </summary>
-      <div className="mt-1 mb-2 space-y-2 rounded-xl border border-line bg-bg p-3">
+  const panel = (
+      <div className="space-y-2 rounded-xl border border-line bg-bg p-3 text-sm">
         <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
           <dt className="text-muted">Подадена от</dt>
           <dd>
@@ -117,6 +113,17 @@ export function PriceSource({
           )}
         </ul>
       </div>
+  );
+  if (bare) return panel;
+  return (
+    <details className="text-sm">
+      <summary className="inline-flex min-h-10 items-center gap-1 rounded font-medium text-primary underline decoration-primary/30 hover:decoration-primary">
+        <svg className="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12">
+          <path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="2" />
+        </svg>
+        Откъде е тази цена?
+      </summary>
+      <div className="mt-1 mb-2">{panel}</div>
     </details>
   );
 }

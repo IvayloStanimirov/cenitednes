@@ -6,6 +6,7 @@ import Link from "next/link";
 import { formatPrice, formatUnitPrice } from "@/lib/format";
 import type { CardGroup, CardMap, CardPrices } from "@/lib/selectors";
 import { kzpCompareUrl } from "@/lib/sources";
+import { AddToListButton } from "./list";
 import { StaleBadge } from "./ui";
 
 export function ExternalIcon() {
@@ -108,6 +109,9 @@ export function ProductCard({
             </Link>
           </H>
           <p className="text-sm text-muted">{group.description}</p>
+        </div>
+        <div className="ml-auto self-start">
+          <AddToListButton slug={group.slug} name={group.name} />
         </div>
       </div>
 

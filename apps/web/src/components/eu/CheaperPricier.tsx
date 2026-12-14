@@ -29,7 +29,7 @@ export function CheaperPricier({ rows, year }: { rows: LevelRow[]; year: string 
   const same = rows.filter((r) => Math.abs(r.bg - 100) <= SAME);
   return (
     <div className="space-y-3">
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         <div className="rounded-2xl bg-best p-4 sm:p-5">
           <h3 className="flex items-center gap-2 text-lg font-bold text-primary">
             <span aria-hidden="true">↓</span> По-евтино в България

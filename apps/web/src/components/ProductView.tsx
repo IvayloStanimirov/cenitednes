@@ -7,7 +7,7 @@
 import { useEffect, useState } from "react";
 import { NATIONAL_KEY } from "@/lib/config";
 import { bestFreshUnit, buildPlaceView, chartChains, historyPath, type PlaceView } from "@/lib/product";
-import { chainsText, formatDate, formatPrice, formatUnitPrice, inPrep, offersText, rangeText, storesText } from "@/lib/format";
+import { chainsText, formatDate, formatPrice, formatUnitPrice, inPrep, offersText, percentAbove, rangeText, storesText } from "@/lib/format";
 import { placeLabel } from "@/lib/selectors";
 import type { ChainEntity, ChainPrices, GroupFile, HistoryFile, Offer } from "@/lib/types";
 import { CitySelect, useCity, type LoadStatus } from "./city";
@@ -73,34 +73,47 @@ function PriceCell({ offer }: { offer: Offer }) {
   );
 }
 
+/** The same article reported by several legal entities of one chain is shown once, with its stores added up. */
+export function mergeOffers(offers: Offer[]): Offer[] {
+  const out: Offer[] = [];
+  for (const o of offers) {
+    const same = out.find(
+      (x) => x.code === o.code && x.name === o.name && x.price === o.price && x.regular_price === o.regular_price,
+    );
+    if (same) {
+      same.stores += o.stores;
+      same.price_min = Math.min(same.price_min, o.price_min);
+      same.price_max = Math.max(same.price_max, o.price_max);
+    } else out.push({ ...o });
+  }
+  return out;
+}
+
 function OffersList({ chain, offers, unitLabel }: { chain: string; offers: Offer[]; unitLabel: string }) {
-  if (offers.length < 2) return null;
   return (
-    <details className="open:basis-full">
-      <summary className="inline-flex min-h-10 items-center gap-1 rounded text-sm font-medium text-primary underline decoration-primary/30 hover:decoration-primary">
-        <svg className="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12">
-          <path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="2" />
-        </svg>
-        {offers.length} най-евтини артикула в {chain}
-      </summary>
-      <ol className="mt-2 space-y-2 border-l-2 border-line pl-3 text-sm">
-        {offers.map((o) => (
-          <li key={o.code}>
-            <span className="block text-ink">{o.name}</span>
-            <span className="tabular block text-muted">
-              {formatPrice(o.price)}
-              {o.promo && o.regular_price > o.price && (
-                <>
-                  {" "}
-                  (промоция, редовна <s>{formatPrice(o.regular_price)}</s>)
-                </>
-              )}{" "}
-              · {formatUnitPrice(o.unit_price, unitLabel)} · {rangeText(o.price_min, o.price_max, o.stores)}
+    <div className="space-y-2">
+      <p className="text-sm font-semibold">Най-евтините артикули в {chain}</p>
+      <ol className="space-y-2 rounded-xl border border-line bg-bg p-3 text-sm">
+        {offers.map((o, i) => (
+          <li key={`${o.code}-${i}`} className="flex gap-3">
+            <span aria-hidden="true" className="tabular w-4 shrink-0 text-muted">{i + 1}.</span>
+            <span className="min-w-0">
+              <span className="block text-ink">{o.name}</span>
+              <span className="tabular block text-muted">
+                {formatPrice(o.price)}
+                {o.promo && o.regular_price > o.price && (
+                  <>
+                    {" "}
+                    (промоция, редовна <s>{formatPrice(o.regular_price)}</s>)
+                  </>
+                )}{" "}
+                · {formatUnitPrice(o.unit_price, unitLabel)} · {o.qty_label} · {rangeText(o.price_min, o.price_max, o.stores)}
+              </span>
             </span>
           </li>
         ))}
       </ol>
-    </details>
+    </div>
   );
 }
 
@@ -112,43 +125,86 @@ interface SourceContext {
   cityName: (ekatte: string) => string | undefined;
 }
 
+/** „+12 %“ against the cheapest fresh chain, coloured by how big the gap is (the text carries the meaning). */
+function GapToBest({ unit, best, max, unitLabel }: { unit: number; best: number | null; max: number | null; unitLabel: string }) {
+  if (best === null) return null;
+  const pct = percentAbove(unit, best);
+  const p = best > 0 ? ((unit - best) / best) * 100 : 0;
+  const tone = p < 10 ? "text-muted" : p < 30 ? "text-amber-700" : "text-up";
+  const bar = max && max > best ? Math.max(4, Math.min(100, ((unit - best) / (max - best)) * 100)) : 0;
+  return (
+    <span className="mt-1 flex items-center justify-end gap-2">
+      {max && max > best && (
+        <span aria-hidden="true" className="hidden h-1.5 w-14 overflow-hidden rounded-full bg-soft sm:block">
+          <span className={`block h-full rounded-full ${p < 10 ? "bg-accent/50" : p < 30 ? "bg-amber-500" : "bg-up"}`} style={{ width: `${bar}%` }} />
+        </span>
+      )}
+      <span className={`text-xs font-semibold whitespace-nowrap ${tone}`}>
+        {pct ? (
+          <>
+            {pct}
+            <span className="sr-only"> спрямо най-ниската цена за {unitLabel}</span>
+          </>
+        ) : (
+          "като най-ниската"
+        )}
+      </span>
+    </span>
+  );
+}
+
 function ChainRow({
   c,
   isBest,
   name,
   unitLabel,
+  bestUnit,
+  maxUnit,
   src,
 }: {
   c: ChainPrices;
   isBest: boolean;
   name: string;
   unitLabel: string;
+  bestUnit: number | null;
+  maxUnit: number | null;
   src: SourceContext;
 }) {
-  const o = c.offers[0];
+  const offers = mergeOffers(c.offers);
+  const o = offers[0];
   if (!o) return null;
+  const more = offers.length - 1;
   const article = (
     <>
       <span className="block break-words">{o.name}</span>
       <span className="block text-sm text-muted">
         {o.qty_label} · {rangeText(o.price_min, o.price_max, o.stores)}
       </span>
-      <div className="mt-1 flex flex-wrap items-start gap-x-5">
-      <OffersList chain={name} offers={c.offers} unitLabel={unitLabel} />
-      <PriceSource
-        chain={c.chain}
-        chainName={name}
-        code={o.code}
-        stores={o.stores}
-        source={o.source}
-        entities={src.entities[c.chain] ?? []}
-        dataDate={c.data_date}
-        buildDate={src.buildDate}
-        kzpCategory={src.kzpCategory}
-        placeKey={src.placeKey}
-        cityName={src.cityName}
-      />
-      </div>
+      <details className="mt-1">
+        <summary className="inline-flex min-h-10 items-center gap-1 rounded text-sm font-medium text-primary underline decoration-primary/30 hover:decoration-primary">
+          <svg className="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12">
+            <path d="M4 2l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="2" />
+          </svg>
+          {more > 0 ? `Още ${more} ${more === 1 ? "артикул" : "артикула"} и източник` : "Откъде е тази цена?"}
+        </summary>
+        <div className="mt-1 mb-2 space-y-3">
+          {more > 0 && <OffersList chain={name} offers={offers} unitLabel={unitLabel} />}
+          <PriceSource
+            bare
+            chain={c.chain}
+            chainName={name}
+            code={o.code}
+            stores={o.stores}
+            source={o.source}
+            entities={src.entities[c.chain] ?? []}
+            dataDate={c.data_date}
+            buildDate={src.buildDate}
+            kzpCategory={src.kzpCategory}
+            placeKey={src.placeKey}
+            cityName={src.cityName}
+          />
+        </div>
+      </details>
     </>
   );
   // Phones (< md): two columns — chain + article | unit price + pack price. Wider screens: four columns.
@@ -168,8 +224,11 @@ function ChainRow({
       <td className="tabular hidden py-3 pr-3 text-right md:table-cell">
         <PriceCell offer={o} />
       </td>
-      <td className="tabular py-3 pr-1 text-right md:pr-2">
-        <span className="whitespace-nowrap text-base font-bold md:text-lg">{formatUnitPrice(o.unit_price, unitLabel)}</span>
+      <td className="tabular py-3 pr-2 text-right md:pr-3">
+        <span className={`whitespace-nowrap text-base font-bold md:text-lg ${isBest ? "text-primary" : ""}`}>
+          {formatUnitPrice(o.unit_price, unitLabel)}
+        </span>
+        {!isBest && !c.stale && <GapToBest unit={o.unit_price} best={bestUnit} max={maxUnit} unitLabel={unitLabel} />}
         {/* on phones the separate "Цена" column is hidden; the pack price is shown here instead */}
         <span className="mt-1 block text-sm md:hidden">
           <PriceCell offer={o} />
@@ -255,7 +314,7 @@ export function ProductView({
               </div>
             ) : (
               <>
-                <div className="grid gap-3 md:grid-cols-[1.6fr_1fr]">
+                <div className="grid grid-cols-1 gap-3 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
                   {best && (
                     <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-accent p-5 text-white shadow-lift sm:p-6">
                       <p className="text-sm font-semibold text-white/85">
@@ -351,6 +410,8 @@ export function ProductView({
                       isBest={!c.stale && bestUnit !== null && c.min_unit_price <= bestUnit}
                       name={nameOf(c.chain)}
                       unitLabel={ul}
+                      bestUnit={bestUnit}
+                      maxUnit={s.max_unit_price}
                       src={{
                         entities: chainEntities,
                         buildDate: dataDate,

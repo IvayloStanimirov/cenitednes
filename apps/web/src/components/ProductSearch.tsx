@@ -11,7 +11,18 @@ import { searchGroups, type Searchable } from "@/lib/search";
 
 export type SearchItem = Searchable & { image?: string | null };
 
-export function ProductSearch({ groups }: { groups: SearchItem[] }) {
+export function ProductSearch({
+  groups,
+  onPick,
+  label = "Какво търсите?",
+  placeholder = "мляко, хляб, яйца, олио…",
+}: {
+  groups: SearchItem[];
+  /** instead of opening the product page (e.g. add to the shopping list); the field is cleared afterwards */
+  onPick?: (slug: string) => void;
+  label?: string;
+  placeholder?: string;
+}) {
   const router = useRouter();
   const uid = useId();
   const inputId = `${uid}-input`;
@@ -26,6 +37,12 @@ export function ProductSearch({ groups }: { groups: SearchItem[] }) {
 
   const go = (slug: string) => {
     setOpen(false);
+    if (onPick) {
+      onPick(slug);
+      setQuery("");
+      setActive(-1);
+      return;
+    }
     router.push(`/product/${slug}`);
   };
 
@@ -58,7 +75,7 @@ export function ProductSearch({ groups }: { groups: SearchItem[] }) {
   return (
     <form action="/products" role="search" onSubmit={(e) => e.preventDefault()} className="relative">
       <label htmlFor={inputId} className="mb-1.5 block text-sm font-semibold text-ink">
-        Какво търсите?
+        {label}
       </label>
       <div className="relative">
         <svg
@@ -86,7 +103,7 @@ export function ProductSearch({ groups }: { groups: SearchItem[] }) {
           aria-describedby={hintId}
           autoComplete="off"
           spellCheck={false}
-          placeholder="мляко, хляб, яйца, олио…"
+          placeholder={placeholder}
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
@@ -100,7 +117,7 @@ export function ProductSearch({ groups }: { groups: SearchItem[] }) {
         />
       </div>
       <p id={hintId} className="sr-only">
-        Пишете на кирилица или латиница. Със стрелките избирате, с Enter отваряте.
+        Пишете на кирилица или латиница. Със стрелките избирате, с Enter {onPick ? "добавяте" : "отваряте"}.
       </p>
       <ul
         id={listId}

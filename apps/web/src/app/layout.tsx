@@ -1,13 +1,20 @@
 import type { Metadata, Viewport } from "next";
+import { preload } from "react-dom";
 import "./globals.css";
 import { CityProvider, type CityOption } from "@/components/city";
 import { DemoBanner } from "@/components/DemoBanner";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { ListFloatingBar } from "@/components/list";
 import { SITE_NAME, SITE_URL } from "@/lib/config";
 import { regionLabel } from "@/lib/format";
 import { BIG_CITIES } from "@/lib/sources";
 import { CLIENT_DATA_BASE, IS_DEMO, dataVersion, defaultCityKey, getIndex } from "@/lib/data";
+
+// Sofia Sans (Lettersoup, OFL — public/fonts/OFL.txt) has proper Bulgarian Cyrillic forms, used automatically with
+// lang="bg". The variable woff2 files live in public/fonts (declared in globals.css): no third-party request, and
+// the build does not depend on Google Fonts being reachable.
+const FONT_FILES = ["/fonts/sofia-sans-v20-cyrillic.woff2", "/fonts/sofia-sans-v20-latin.woff2"];
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -55,6 +62,7 @@ function cityOptions(): CityOption[] {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  for (const href of FONT_FILES) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   const index = getIndex();
   return (
     <html lang="bg">
@@ -77,6 +85,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             {children}
           </main>
           <Footer dataDate={index.data_date} />
+          <ListFloatingBar />
         </CityProvider>
       </body>
     </html>

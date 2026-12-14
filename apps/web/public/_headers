@@ -15,6 +15,11 @@
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
+# Self-hosted fonts: the file names carry the font version, so they never change in place
+/fonts/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
 # Daily data (written by the data job) and derived per-city summaries: short cache
 /data/*
   ! Cache-Control

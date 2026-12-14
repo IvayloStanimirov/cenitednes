@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/grad", 0.7, "daily"),
     ...bigCities().map((c) => page(`/grad/${c.slug}`, 0.8, "daily")),
     page("/koshnitsa", 0.8, "daily"),
+    page("/spisak", 0.6, "monthly"),
     page("/zashto", 0.8, "monthly"),
     page("/evropa", 0.8, "daily"),
     ...bigCities()

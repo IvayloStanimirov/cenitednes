@@ -4,6 +4,7 @@ import { formatDate } from "@/lib/format";
 import { LogoMark, NAV } from "./nav";
 
 const MORE = [
+  { href: "/spisak", label: "Моят списък" },
   { href: "/methodology", label: "Методология" },
   { href: "/about", label: "Относно" },
 ];

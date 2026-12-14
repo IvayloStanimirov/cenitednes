@@ -10,6 +10,7 @@ import { bigCities, bigCityTiles, cardGroups, chainNames, defaultCityKey, getBas
 import { formatTimestamp } from "@/lib/format";
 import { topChainsBySlug } from "@/lib/selectors";
 import { pageMeta } from "@/lib/seo";
+import { POPULAR_GROUPS } from "@/lib/sources";
 
 export const metadata = pageMeta({
   description:
@@ -17,8 +18,6 @@ export const metadata = pageMeta({
   path: "/",
 });
 
-/** One-tap shortcuts under the search box (shown only when the group exists in the data). */
-const POPULAR = ["prasno-mlyako", "byal-hlyab", "yaytsa-m", "olio", "sirene-nasipno", "krave-maslo", "pileshko-file", "banani", "domati"];
 
 export default function HomePage() {
   const index = getIndex();
@@ -31,7 +30,7 @@ export default function HomePage() {
     category: index.groups.find((x) => x.slug === g.slug)?.category ?? "",
     image: g.image,
   }));
-  const popular = POPULAR.map((slug) => groups.find((g) => g.slug === slug)).filter((g) => !!g);
+  const popular = POPULAR_GROUPS.map((slug) => groups.find((g) => g.slug === slug)).filter((g) => !!g);
   const baskets = getBaskets();
   const basketCity = bigCities().find((c) => c.ekatte === key) ?? bigCities()[0];
   const basketDef = baskets?.baskets[0];

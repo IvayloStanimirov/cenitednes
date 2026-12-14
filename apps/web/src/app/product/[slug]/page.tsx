@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ProductAbroad } from "@/components/eu/ProductAbroad";
 import { ProductWhy } from "@/components/eu/ProductWhy";
+import { AddToListButton } from "@/components/list";
 import { ProductView } from "@/components/ProductView";
 import { Breadcrumbs, Container } from "@/components/ui";
 import { chainEntities, chainNames, defaultCityKey, getEu, getEurope, getGroup, getGroupMeta, getHistory, getIndex, productImageFor } from "@/lib/data";
@@ -54,7 +55,7 @@ export default async function ProductPage({ params }: Props) {
             { label: meta.name },
           ]}
         />
-        <div className="flex items-center gap-4">
+        <div className="flex flex-wrap items-center gap-4">
           {image && (
             <div className="grid size-16 shrink-0 place-items-center rounded-2xl bg-soft sm:size-20">
               <Image src={image} alt="" width={64} height={64} className="size-11 sm:size-14" priority />
@@ -63,6 +64,9 @@ export default async function ProductPage({ params }: Props) {
           <div>
             <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">{meta.name}</h1>
             <p className="mt-0.5 text-muted sm:text-lg">{meta.description}</p>
+          </div>
+          <div className="w-full sm:ml-auto sm:w-auto">
+            <AddToListButton slug={meta.slug} name={meta.name} variant="full" />
           </div>
         </div>
         <p className="mt-3 text-sm text-muted">

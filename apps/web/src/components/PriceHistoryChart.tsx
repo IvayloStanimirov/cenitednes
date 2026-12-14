@@ -263,8 +263,8 @@ export function PriceHistoryChart({
           role="img"
           aria-labelledby={`${uid}-t ${uid}-d`}
         >
-          <title id={`${uid}-t`}>Графика на цената за {unitLabel}</title>
-          <desc id={`${uid}-d`}>{summary} Пълните данни са в таблицата под графиката.</desc>
+          <title id={`${uid}-t`}>{`Графика на цената за ${unitLabel}`}</title>
+          <desc id={`${uid}-d`}>{`${summary} Пълните данни са в таблицата под графиката.`}</desc>
           {ticks.map((t) => (
             <g key={t}>
               <line x1={M.left} x2={W - M.right} y1={y(t)} y2={y(t)} stroke="#e5e7eb" strokeWidth="1" />

@@ -51,6 +51,9 @@ export const BIG_CITIES = [
  * Product-group illustration (Microsoft Fluent Emoji, MIT licence — see public/img/products/LICENSE.txt).
  * Illustrations only: they do not show the actual article or brand.
  */
+/** Product groups offered as one-tap shortcuts (home page, shopping list); missing ones are skipped. */
+export const POPULAR_GROUPS = ["prasno-mlyako", "byal-hlyab", "yaytsa-m", "olio", "sirene-nasipno", "krave-maslo", "pileshko-file", "banani", "domati"];
+
 export function productImage(slug: string): string {
   return `/img/products/${slug}.svg`;
 }

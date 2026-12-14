@@ -157,7 +157,7 @@ export function InflationExplorer({
 
       <figure ref={boxRef} className="relative m-0">
         <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} className="h-auto w-full touch-pan-y select-none" role="img" aria-labelledby={`${uid}-t ${uid}-d`}>
-          <title id={`${uid}-t`}>Годишно поскъпване: {item.name}, България и ЕС</title>
+          <title id={`${uid}-t`}>{`Годишно поскъпване: ${item.name}, България и ЕС`}</title>
           <desc id={`${uid}-d`}>{summary} Данните са в таблицата под графиката.</desc>
           {ticks.map((t) => (
             <g key={t}>
