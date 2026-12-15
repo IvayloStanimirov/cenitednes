@@ -1,7 +1,7 @@
 {
   "chain": "zhizel",
   "name": "Жизел",
-  "data_date": "2026-12-13",
+  "data_date": "2026-12-14",
   "eiks": [
     "111017831"
   ],
@@ -18,9 +18,9 @@
   },
   "groups": {
     "banani": {
-      "44238": {"stores":1,"min_unit_price":0.99,"offers":[{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty":1.0,"qty_label":"1 кг","price":0.99,"regular_price":1.73,"promo":true,"unit_price":0.99,"price_min":0.99,"price_max":0.99,"stores":1,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2835}}],"unit_prices":[0.99],"min_pack":{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty_label":"1 кг","price":0.99,"promo":true,"unit_price":0.99,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2835}}},
-      "48489": {"stores":3,"min_unit_price":0.99,"offers":[{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty":1.0,"qty_label":"1 кг","price":0.99,"regular_price":1.73,"promo":true,"unit_price":0.99,"price_min":0.99,"price_max":0.99,"stores":3,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}],"unit_prices":[0.99],"min_pack":{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty_label":"1 кг","price":0.99,"promo":true,"unit_price":0.99,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}},
-      "BG": {"stores":4,"min_unit_price":0.99,"offers":[{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty":1.0,"qty_label":"1 кг","price":0.99,"regular_price":1.73,"promo":true,"unit_price":0.99,"price_min":0.99,"price_max":0.99,"stores":4,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}],"unit_prices":[0.99],"min_pack":{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty_label":"1 кг","price":0.99,"promo":true,"unit_price":0.99,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}}
+      "44238": {"stores":1,"min_unit_price":1.56,"offers":[{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty":1.0,"qty_label":"1 кг","price":1.56,"regular_price":1.56,"promo":false,"unit_price":1.56,"price_min":1.56,"price_max":1.56,"stores":1,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2835}}],"unit_prices":[1.56],"min_pack":{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty_label":"1 кг","price":1.56,"promo":false,"unit_price":1.56,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2835}}},
+      "48489": {"stores":3,"min_unit_price":1.56,"offers":[{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty":1.0,"qty_label":"1 кг","price":1.56,"regular_price":1.56,"promo":false,"unit_price":1.56,"price_min":1.56,"price_max":1.56,"stores":3,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}],"unit_prices":[1.56],"min_pack":{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty_label":"1 кг","price":1.56,"promo":false,"unit_price":1.56,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}},
+      "BG": {"stores":4,"min_unit_price":1.56,"offers":[{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty":1.0,"qty_label":"1 кг","price":1.56,"regular_price":1.56,"promo":false,"unit_price":1.56,"price_min":1.56,"price_max":1.56,"stores":4,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}],"unit_prices":[1.56],"min_pack":{"name":"БАНАН - БОНИТА ЕКВАДОР КЛ 1","code":"00605","qty_label":"1 кг","price":1.56,"promo":false,"unit_price":1.56,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":27}}}
     },
     "bob": {
       "44238": {"stores":1,"min_unit_price":1.82,"offers":[{"name":"БОБ РИБЕЛЕ 1 кг","code":"23071","qty":1.0,"qty_label":"1 кг","price":1.82,"regular_price":1.82,"promo":false,"unit_price":1.82,"price_min":1.82,"price_max":1.82,"stores":1,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2851}},{"name":"БОБ БЪЛГАРСКИ КРИНА 1 кг.","code":"5222","qty":1.0,"qty_label":"1 кг","price":2.54,"regular_price":2.54,"promo":false,"unit_price":2.54,"price_min":2.54,"price_max":2.54,"stores":1,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2843}},{"name":"БОБ ЕКСТРА КРЪСТЕВ 1 кг.","code":"6607","qty":1.0,"qty_label":"1 кг","price":2.66,"regular_price":2.66,"promo":false,"unit_price":2.66,"price_min":2.66,"price_max":2.66,"stores":1,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2847}}],"unit_prices":[1.82,2.54,2.66,2.67,2.75],"min_pack":{"name":"БОБ РИБЕЛЕ 1 кг","code":"23071","qty_label":"1 кг","price":1.82,"promo":false,"unit_price":1.82,"source":{"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ ЛОМ","ekatte":"44238","line":2851}}},
@@ -230,8 +230,8 @@
       "price_max": 0.45,
       "stores": 4,
       "source": {"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":71},
-      "median_unit_price": 3.0667,
-      "ratio": 0.29,
+      "median_unit_price": 3.05,
+      "ratio": 0.3,
       "reason": "low",
       "held": false,
       "cities": 2,
@@ -253,8 +253,8 @@
       "price_max": 0.45,
       "stores": 4,
       "source": {"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":72},
-      "median_unit_price": 3.0667,
-      "ratio": 0.29,
+      "median_unit_price": 3.05,
+      "ratio": 0.3,
       "reason": "low",
       "held": false,
       "cities": 2,
