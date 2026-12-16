@@ -13,7 +13,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "min": [
     21.45,
@@ -26,9 +27,10 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "via-trakia": [21.45,21.45,21.45,21.45,null,null,null,null,null,null,null]
+    "via-trakia": [21.45,21.45,21.45,21.45,null,null,null,null,null,null,null,null]
   }
 }
