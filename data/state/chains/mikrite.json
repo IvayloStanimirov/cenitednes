@@ -1,7 +1,7 @@
 {
   "chain": "mikrite",
   "name": "Микрите",
-  "data_date": "2026-12-15",
+  "data_date": "2026-12-16",
   "eiks": [
     "204475992"
   ],
@@ -278,7 +278,7 @@
       "price_max": 3.68,
       "stores": 3,
       "source": {"eik":"204475992","store":"СУПЕРМАРКЕТ ДИМАКС","ekatte":"03616","line":1365},
-      "median_unit_price": 11.6444,
+      "median_unit_price": 11.625,
       "ratio": 0.3,
       "reason": "low",
       "held": false,

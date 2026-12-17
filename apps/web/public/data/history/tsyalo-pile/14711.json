@@ -14,7 +14,8 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "min": [
     3.57,
@@ -28,10 +29,11 @@
     2.49,
     2.49,
     2.49,
+    2.49,
     2.49
   ],
   "chains": {
-    "billa": [3.57,null,null,null,null,3.57,2.49,2.49,2.49,2.49,2.49,2.49],
-    "t-market": [null,null,null,null,null,null,null,null,null,null,null,4.6]
+    "billa": [3.57,null,null,null,null,3.57,2.49,2.49,2.49,2.49,2.49,2.49,2.49],
+    "t-market": [null,null,null,null,null,null,null,null,null,null,null,4.6,4.6]
   }
 }

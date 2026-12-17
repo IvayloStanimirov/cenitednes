@@ -1,7 +1,7 @@
 {
   "chain": "bravo",
   "name": "Браво",
-  "data_date": "2026-12-15",
+  "data_date": "2026-12-16",
   "eiks": [
     "122044801"
   ],
@@ -168,7 +168,7 @@
       "price_max": 0.4,
       "stores": 1,
       "source": {"eik":"122044801","store":"БУРГАС","ekatte":"07079","line":410},
-      "median_unit_price": 2.87,
+      "median_unit_price": 2.88,
       "ratio": 0.35,
       "reason": "low",
       "held": false,
