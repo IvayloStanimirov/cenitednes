@@ -1,7 +1,7 @@
 {
   "chain": "tarita",
   "name": "Тарита",
-  "data_date": "2026-12-16",
+  "data_date": "2026-12-17",
   "eiks": [
     "822132610"
   ],
@@ -97,8 +97,8 @@
       "BG": {"stores":3,"min_unit_price":11.92,"offers":[{"name":"Кафе Wiener Extra 250g","code":"30874","qty":0.25,"qty_label":"250 г","price":2.98,"regular_price":2.98,"promo":false,"unit_price":11.92,"price_min":2.98,"price_max":2.98,"stores":3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":59}}],"unit_prices":[11.92],"min_pack":{"name":"Кафе Wiener Extra 250g","code":"30874","qty_label":"250 г","price":2.98,"promo":false,"unit_price":11.92,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":59}}}
     },
     "morkovi": {
-      "55155": {"stores":3,"min_unit_price":0.98,"offers":[{"name":"Морков кг.","code":"333","qty":1.0,"qty_label":"1 кг","price":0.98,"regular_price":0.98,"promo":false,"unit_price":0.98,"price_min":0.98,"price_max":0.98,"stores":3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}],"unit_prices":[0.98],"min_pack":{"name":"Морков кг.","code":"333","qty_label":"1 кг","price":0.98,"promo":false,"unit_price":0.98,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}},
-      "BG": {"stores":3,"min_unit_price":0.98,"offers":[{"name":"Морков кг.","code":"333","qty":1.0,"qty_label":"1 кг","price":0.98,"regular_price":0.98,"promo":false,"unit_price":0.98,"price_min":0.98,"price_max":0.98,"stores":3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}],"unit_prices":[0.98],"min_pack":{"name":"Морков кг.","code":"333","qty_label":"1 кг","price":0.98,"promo":false,"unit_price":0.98,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}}
+      "55155": {"stores":3,"min_unit_price":1.3,"offers":[{"name":"Морков кг.","code":"333","qty":1.0,"qty_label":"1 кг","price":1.3,"regular_price":1.3,"promo":false,"unit_price":1.3,"price_min":1.3,"price_max":1.3,"stores":3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}],"unit_prices":[1.3],"min_pack":{"name":"Морков кг.","code":"333","qty_label":"1 кг","price":1.3,"promo":false,"unit_price":1.3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}},
+      "BG": {"stores":3,"min_unit_price":1.3,"offers":[{"name":"Морков кг.","code":"333","qty":1.0,"qty_label":"1 кг","price":1.3,"regular_price":1.3,"promo":false,"unit_price":1.3,"price_min":1.3,"price_max":1.3,"stores":3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}],"unit_prices":[1.3],"min_pack":{"name":"Морков кг.","code":"333","qty_label":"1 кг","price":1.3,"promo":false,"unit_price":1.3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":18}}}
     },
     "olio": {
       "55155": {"stores":3,"min_unit_price":1.7,"offers":[{"name":"ОЛИО КАРИНА 1л.","code":"3444","qty":1.0,"qty_label":"1 л","price":1.7,"regular_price":1.7,"promo":false,"unit_price":1.7,"price_min":1.7,"price_max":1.7,"stores":3,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":12}}],"unit_prices":[1.7],"min_pack":{"name":"ОЛИО КАРИНА 1л.","code":"3444","qty_label":"1 л","price":1.7,"promo":false,"unit_price":1.7,"source":{"eik":"822132610","store":"Супермаркет \"ТАРИТА\" №001, гр.Пазарджик ,ул.Болнична 416","ekatte":"55155","line":12}}},

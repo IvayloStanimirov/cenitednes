@@ -15,7 +15,8 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "min": [
     null,
@@ -30,9 +31,10 @@
     0.89,
     null,
     0.89,
+    null,
     null
   ],
   "chains": {
-    "kome-sva": [null,null,null,null,null,null,null,null,0.89,0.89,null,0.89,null]
+    "kome-sva": [null,null,null,null,null,null,null,null,0.89,0.89,null,0.89,null,null]
   }
 }
