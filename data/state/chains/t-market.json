@@ -1,7 +1,7 @@
 {
   "chain": "t-market",
   "name": "T Market",
-  "data_date": "2026-12-19",
+  "data_date": "2026-12-20",
   "eiks": [
     "131324923"
   ],
@@ -2829,7 +2829,7 @@
       "price_max": 5.15,
       "stores": 21,
       "source": {"eik":"131324923","store":"гр. Пловдив, кв. Христо Смирненски, бул. Пещерско шосе № 133 /КОРОНА/","ekatte":"56784","line":1019},
-      "median_unit_price": 14.7225,
+      "median_unit_price": 14.725,
       "ratio": 0.35,
       "reason": "low",
       "held": false,
