@@ -19,7 +19,8 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "min": [
     5.74,
@@ -38,9 +39,10 @@
     5.89,
     null,
     5.89,
-    5.89
+    5.89,
+    null
   ],
   "chains": {
-    "absolyut": [5.74,5.74,null,null,null,null,null,null,null,null,null,null,null,5.89,null,5.89,5.89]
+    "absolyut": [5.74,5.74,null,null,null,null,null,null,null,null,null,null,null,5.89,null,5.89,5.89,null]
   }
 }
