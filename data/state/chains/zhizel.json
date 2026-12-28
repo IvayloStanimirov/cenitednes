@@ -1,7 +1,7 @@
 {
   "chain": "zhizel",
   "name": "Жизел",
-  "data_date": "2026-12-26",
+  "data_date": "2026-12-27",
   "eiks": [
     "111017831"
   ],
@@ -230,7 +230,7 @@
       "price_max": 0.51,
       "stores": 4,
       "source": {"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":71},
-      "median_unit_price": 3.1,
+      "median_unit_price": 3.0635,
       "ratio": 0.33,
       "reason": "low",
       "held": false,
@@ -253,7 +253,7 @@
       "price_max": 0.51,
       "stores": 4,
       "source": {"eik":"111017831","store":"МАГАЗИН ЖИЗЕЛ 1","ekatte":"48489","line":72},
-      "median_unit_price": 3.1,
+      "median_unit_price": 3.0635,
       "ratio": 0.33,
       "reason": "low",
       "held": false,
