@@ -26,7 +26,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "min": [
     2.49,
@@ -52,10 +53,11 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "boycho-ognyanov": [8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,null,null,null,null,null,null],
-    "t-market": [2.49,2.49,2.49,2.49,3.49,3.49,3.49,3.49,3.49,3.49,3.49,null,null,null,null,null,null,null,null,null,null,null,null,null]
+    "boycho-ognyanov": [8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,null,null,null,null,null,null,null],
+    "t-market": [2.49,2.49,2.49,2.49,3.49,3.49,3.49,3.49,3.49,3.49,3.49,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
   }
 }

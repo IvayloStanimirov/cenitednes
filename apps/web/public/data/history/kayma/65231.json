@@ -26,7 +26,8 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "min": [
     7.55,
@@ -52,9 +53,10 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "billa": [7.55,null,null,null,null,7.55,7.55,7.55,7.55,7.55,7.55,8.07,8.07,null,null,null,null,null,null,null,null,null,null,null]
+    "billa": [7.55,null,null,null,null,7.55,7.55,7.55,7.55,7.55,7.55,8.07,8.07,null,null,null,null,null,null,null,null,null,null,null,null]
   }
 }
