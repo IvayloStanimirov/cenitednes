@@ -28,7 +28,8 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "min": [
     7.59,
@@ -56,10 +57,11 @@
     8.6,
     8.6,
     8.6,
+    3.49,
     3.49
   ],
   "chains": {
-    "burleks": [7.59,7.59,7.59,7.59,7.59,7.59,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6],
-    "t-market": [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.49]
+    "burleks": [7.59,7.59,7.59,7.59,7.59,7.59,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6,8.6],
+    "t-market": [null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,3.49,3.49]
   }
 }
