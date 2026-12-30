@@ -27,7 +27,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "min": [
     0.229,
@@ -54,10 +55,11 @@
     0.249,
     0.249,
     0.249,
+    0.249,
     0.249
   ],
   "chains": {
-    "billa": [0.229,null,null,null,null,0.229,0.229,0.229,0.229,0.229,0.229,0.229,0.229,0.249,0.249,0.229,0.229,0.249,0.249,0.249,0.249,0.249,0.249,0.249,0.249],
-    "t-market": [0.28,0.28,0.28,0.28,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
+    "billa": [0.229,null,null,null,null,0.229,0.229,0.229,0.229,0.229,0.229,0.229,0.229,0.249,0.249,0.229,0.229,0.249,0.249,0.249,0.249,0.249,0.249,0.249,0.249,0.249],
+    "t-market": [0.28,0.28,0.28,0.28,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,0.28]
   }
 }

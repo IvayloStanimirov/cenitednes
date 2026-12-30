@@ -27,7 +27,8 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "min": [
     null,
@@ -54,9 +55,10 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "t-market": [null,null,null,null,2.29,2.29,2.29,2.29,2.29,2.29,2.29,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
+    "t-market": [null,null,null,null,2.29,2.29,2.29,2.29,2.29,2.29,2.29,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
   }
 }
