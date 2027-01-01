@@ -1,7 +1,7 @@
 {
   "chain": "bogat-beden",
   "name": "Богат Беден",
-  "data_date": "2026-12-30",
+  "data_date": "2026-12-31",
   "eiks": [
     "111031788"
   ],
@@ -326,7 +326,7 @@
       "price_max": 3.03,
       "stores": 10,
       "source": {"eik":"111031788","store":"МАГАЗИН ББ 1","ekatte":"48489","line":632},
-      "median_unit_price": 2.88,
+      "median_unit_price": 2.87,
       "ratio": 0.34,
       "reason": "low",
       "held": false,

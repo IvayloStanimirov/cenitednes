@@ -29,7 +29,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "min": [
     3.18,
@@ -58,9 +59,10 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "lidl": [3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
+    "lidl": [3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,3.18,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
   }
 }
