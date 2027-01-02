@@ -1,7 +1,7 @@
 {
   "chain": "maks",
   "name": "Макс",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "eiks": [
     "201151879"
   ],
@@ -194,8 +194,8 @@
       "price_max": 1.1,
       "stores": 1,
       "source": {"eik":"201151879","store":"МАКС ДРУЖБА","ekatte":"68134","line":1989},
-      "median_unit_price": 6.3846,
-      "ratio": 0.32,
+      "median_unit_price": 6.4808,
+      "ratio": 0.31,
       "reason": "low",
       "held": false,
       "cities": 1,

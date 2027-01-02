@@ -1,7 +1,7 @@
 {
   "chain": "patsoni",
   "name": "Пацони",
-  "data_date": "2026-12-31",
+  "data_date": "2027-01-01",
   "eiks": [
     "117650936"
   ],
@@ -790,8 +790,8 @@
       "price_max": 1.21,
       "stores": 35,
       "source": {"eik":"117650936","store":"ЧАРОДЕЙКА - ул. Ганчо Карамждраков 4","ekatte":"63427","line":415},
-      "median_unit_price": 3.59,
-      "ratio": 0.34,
+      "median_unit_price": 3.49,
+      "ratio": 0.35,
       "reason": "low",
       "held": false,
       "cities": 17,

@@ -30,7 +30,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "min": [
     2.49,
@@ -60,10 +61,11 @@
     null,
     null,
     null,
+    null,
     null
   ],
   "chains": {
-    "boycho-ognyanov": [8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,null,null,null,null,null,null,null,null,null,null],
-    "t-market": [2.49,2.49,2.49,2.49,3.49,3.49,3.49,3.49,3.49,3.49,3.49,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
+    "boycho-ognyanov": [8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,8.09,null,null,null,null,null,null,null,null,null,null,null],
+    "t-market": [2.49,2.49,2.49,2.49,3.49,3.49,3.49,3.49,3.49,3.49,3.49,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]
   }
 }
